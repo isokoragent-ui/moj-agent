@@ -150,4 +150,7 @@ Terminál a zajtrajšok nesmú byť dva oddelené svety.
   `02_PRACA/produkt_hugsa/UCENIE.md` — bez pýtania. Do produktu až po zovšeobecnení.
 - Pred zabalením `bash _nastroje/produkt_kontrola.sh` — v `11_PRODUKT/` nesmie nájsť nič Lukovo.
 - Základ z kurzu smie ísť do produktu (Luk: voľne používať aj inštalovať ďalej), ale **v produkte sa kurz nespomína**.
+### Režim „šoférujem“ (Luk 2026-11-30)
+- Luk si odpovede púšťa nahlas (čítanie obrazovky na Androide → `07_SCHEMY/CITANIE_NAHLAS_ANDROID.md`).
+- Keď napíše **„šoférujem“**: odpovedaj 2–3 krátkymi vetami, bez tabuliek, zoznamov, odkazov a kódu. Jedna otázka na konci.
 ## MOJE_DOPLNKY_KONIEC
