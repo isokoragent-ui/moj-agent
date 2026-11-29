@@ -60,6 +60,11 @@
 - **Stav:** ⏸ neskôr (Luk 20. 11.) · 🟡 nástroj na zoznam hotový (`_nastroje/sameie_agder.py`), dáta čakajú na prístup k data.brreg.no → `02_PRACA/b2b_sameie/README.md`
 - **Prečo:** `10_STUDIUM_MAJETOK/09_PREDAJNY_SYSTEM.md` — ponuka u výboru v jan–feb 2027
 
+## Firemný systém (na vlastné použitie, neskôr na predaj) — od 29. 11. 2026
+- **Čo:** faktúry, dodacie listy, klienti, sledovanie financií, priebežné raporty pre malé firmy; dane a výpočty robí účtovník
+- **Stav:** 🟢 základ beží pre AS aj živnosť (`_nastroje/faktura.py`, `folgeseddel.py`, `agenda.py`, `kjorebok.py`, `firmy.py`); ⏳ chýba spoločný zoznam klientov
+- **Pravidlo:** stavať pre ľubovoľnú firmu, Isokor má prednosť → `08_ROZHODNUTIA/2026-11-29_smer_isokor_a_firemny_system.md`
+
 ## Údržba nehnuteľností a opravy (živnosť)
 - **Čo:** údržba nehnuteľností, opravy, manuálne práce
 - **Stav:** ✅ beží — prevažne robím pre a.s.
