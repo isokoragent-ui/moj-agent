@@ -142,4 +142,10 @@ Terminál a zajtrajšok nesmú byť dva oddelené svety.
 - Zmeny v repozitári agent **zlúči do `main` rovno, bez pýtania** (PR z
   pracovnej vetvy → hneď merge). Navonok (zverejnenie, pošta, e-shop,
   platby) stále až po „áno“. → `08_ROZHODNUTIA/2026-11-19_zlucovanie_do_main.md`
+### Produkt sa učí — `11_PRODUKT/` (Luk 2026-11-29)
+- `11_PRODUKT/` = firemný mozog na predaj iným firmám: **bez Lukových dát, funkčne nastavený**.
+- Keď pri práci vznikne niečo **všeobecné** (nový kód, schéma, nástroj, pasca), agent pridá riadok
+  do `11_PRODUKT/UCENIE.md` — bez pýtania, je to vnútorná vec. Prenos do `SABLONA/` až po zovšeobecnení.
+- Do `SABLONA/` nikdy mená, firmy, čísla, účty, adresy. Pred zabalením `bash _nastroje/produkt_kontrola.sh`.
+- Základ z kurzu (kódy, skilly, hooky) do produktu nedávať, kým Luk neoverí podmienky kurzu.
 ## MOJE_DOPLNKY_KONIEC
