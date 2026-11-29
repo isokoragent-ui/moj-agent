@@ -9,7 +9,7 @@
 | `faktura.py` | ✅ v HUGSA | vzhľad podľa Lukovej šablóny, údaje firmy natvrdo → brať z nastavenia firmy |
 | `folgeseddel.py` | ✅ v HUGSA | to isté; z podpísaného listu faktúra — silná funkcia |
 | `agenda.py` | ✅ v HUGSA | príjmy/výdavky, raporty, oblasť + hodiny, rozpočet |
-| `kjorebok.py` | ⏸ | nórska kniha jázd — pre NO firmy |
+| `kjorebok.py` | ✖ | nórska kniha jázd — pre NO firmy |
 | `tilsynslogg.py` | 🔧 | výklenok (chaty) — voliteľný modul |
 | `klienti.py` | ✅ v HUGSA | postavený všeobecne 29. 11. — preniesť spolu s faktúrami |
 | `sameie_agder.py` | ❌ | Lukov obchodný zoznam |
@@ -36,4 +36,5 @@
 ## Prenos firemných nástrojov — 29. 11. 2026
 V HUGSA nové, všeobecné verzie: `firmy.py` (priečinok na firmu), `doklady.py` (písmo pre Mac/Win/Linux, texty sk/no/en),
 `klienti.py`, `faktura.py`, `dodaci_list.py` (= folgeseddel), `agenda.py` (obdobie DPH 1/2/3 mesiace, bez knihy jázd).
-Lukove nástroje v `_nastroje/` ostávajú bez zmeny. Kniha jázd a Tilsynslogg = neskôr ako voliteľné moduly.
+Lukove nástroje v `_nastroje/` ostávajú bez zmeny. Kniha jázd do HUGSA nepatrí (firmy majú GPS, účtovník dáta) — Luk 29. 11. Tilsynslogg = možno neskôr ako voliteľný modul.
+**Ďalší doplnok: evidencia pracovného času** (začiatok/koniec, projekt, pauzy, raport).

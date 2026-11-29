@@ -110,7 +110,9 @@ def kresli(d, n, cesta, prazdny=False):
         c.drawString(L + 8, y(zac + 13 + i * 10.5), r)
 
     # nadpis + číslo / dátum / vystavil
-    c.setFont("AB", 24); c.drawRightString(P, y(68), T["dodaci_list"])
+    farba = (n.get("vzhlad") or {}).get("farba")
+    c.setFillColor(colors.HexColor(farba) if farba else colors.black)
+    c.setFont("AB", 24); c.drawRightString(P, y(68), T["dodaci_list"]); c.setFillColor(colors.black)
     bx, bw = P - 200, 200
     c.setLineWidth(0.8); c.rect(bx, y(160), bw, 72)
     for i, (nad, hod) in enumerate(((T["cislo"], "" if prazdny else str(d["cislo"])),

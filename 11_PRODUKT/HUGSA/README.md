@@ -44,12 +44,14 @@ potom každý týždeň jedna. Prvé dva týždne budeš pomalší. Potom dvojn�
 
 ## Čo agent vie robiť pre firmu od prvého dňa
 - **Klienti** — zoznam, história, kto koľko dlží
-- **Faktúry** — z jednej vety PDF faktúra (slovensky, nórsky alebo anglicky), stráži splatnosť
+- **Faktúry** — z jednej vety PDF faktúra (slovensky, nórsky alebo anglicky), stráži splatnosť.
+  Stačí odfotiť doterajšiu faktúru — agent prenesie údaje, logo, farbu a texty
 - **Dodacie listy** — podpis zákazníka a z neho faktúra jedným krokom
 - **Agenda a raporty** — výdavky, príjmy, deň / týždeň / mesiac / obdobie DPH, čo chýba účtovníkovi
 - Ukážky dokladov: `_ukazky/`. Dane a priznania robí účtovník — agent pripravuje podklady.
 
-**Potrebné raz:** Python 3 a knižnica na PDF — v termináli `pip install reportlab`.
+**Potrebné raz:** Python 3. Knižnicu na PDF doklady (reportlab) si agent pri `/nastav` overí
+a po tvojom „áno“ nainštaluje sám.
 
 ## Kde má byť tento priečinok
 

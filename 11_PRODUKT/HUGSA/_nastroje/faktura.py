@@ -29,6 +29,13 @@ DÁTA  02_PRACA/firmy/<kľúč>/faktury/data/<číslo>.json:
      "stav": "vystavená",                     # vystavená / odoslaná / zaplatená
      "oblast": "", "hodiny": 0,               # nepovinné — pre raport zárobku na hodinu (agenda.py)
      "poznamka": ""}                          # len pre nás, na faktúru nejde
+
+VZHĽAD  (firma.json → "vzhlad", všetko nepovinné — agent ho nastaví podľa fotky klientovej faktúry):
+    {"farba": "#1F4D36",                      # nadpis, hlavička tabuľky, čiara pod súčtom
+     "nadpis": "Faktúra – daňový doklad",     # inak podľa jazyka („Faktúra“, „Faktura“, „Invoice“)
+     "platba_riadky": ["IBAN: SK…", "SWIFT: …", "Variabilný symbol: {cislo}"],   # {cislo} = číslo faktúry
+     "pata_riadky": ["Zapísaná v OR OS Žilina, odd. Sro, vl. č. 123/L"],
+     "poznamka_faktura": "Ďakujeme za spoluprácu."}                              # text pod súčtom
 """
 import json, sys
 from datetime import date, timedelta
@@ -94,13 +101,23 @@ def prepocitaj(f, n):
     return chyby
 
 
+def svetla(farba, podiel=0.85):
+    """Svetlý odtieň farby (pozadie hlavičky tabuľky)."""
+    return colors.Color(farba.red + (1 - farba.red) * podiel, farba.green + (1 - farba.green) * podiel,
+                        farba.blue + (1 - farba.blue) * podiel)
+
+
 def kresli(f, n, cesta):
     T = D.texty(n)
+    V = n.get("vzhlad") or {}
+    FARBA = colors.HexColor(V["farba"]) if V.get("farba") else colors.black
+    POZADIE = svetla(FARBA) if V.get("farba") else SEDA
+    nadpis = V.get("nadpis") or T["faktura"]
     mena = n.get("mena", "")
     dph_ano = D.platca_dph(f["datum"], n)
     W, H = A4
     c = canvas.Canvas(str(cesta), pagesize=A4)
-    c.setTitle(f"{T['faktura']} {f['cislo']}"); c.setAuthor(n["nazov"])
+    c.setTitle(f"{nadpis} {f['cislo']}"); c.setAuthor(n["nazov"])
     y = lambda top: H - top
     L, P, R = 35, 560, 325
 
@@ -108,8 +125,9 @@ def kresli(f, n, cesta):
     logo = firmy.cesty(KLUC)["logo"]
     if logo.exists():
         c.drawImage(str(logo), L + 10, y(95), width=220, height=50, preserveAspectRatio=True, anchor="w", mask="auto")
-    c.setFont("AB", 18); c.drawRightString(P, y(37), f"{T['faktura']}   {f['cislo']}")
-    c.setLineWidth(0.8); c.line(R, y(46), P, y(46))
+    c.setFillColor(FARBA); c.setFont("AB", 18 if len(nadpis) < 16 else 14)
+    c.drawRightString(P, y(37), f"{nadpis}   {f['cislo']}"); c.setFillColor(colors.black)
+    c.setStrokeColor(FARBA); c.setLineWidth(0.8); c.line(R, y(46), P, y(46)); c.setStrokeColor(colors.black)
     c.setFont("AB", 11); c.drawString(R, y(61), n["nazov"])
     c.setFont("A", 9.5)
     for i, r in enumerate(D.hlavicka_firmy(n)):
@@ -140,7 +158,7 @@ def kresli(f, n, cesta):
     # tabuľka
     stl = {"cena": 352, "mnozstvo": 405, "dph": 455, "suma": 522}
     top = 245
-    c.setFillColor(SEDA); c.rect(L - 5, y(top + 15), P - L + 5, 15, stroke=0, fill=1)
+    c.setFillColor(POZADIE); c.rect(L - 5, y(top + 15), P - L + 5, 15, stroke=0, fill=1)
     c.setFillColor(colors.black); c.setFont("AB", 7.5)
     c.drawString(L + 10, y(top + 10.5), T["popis"])
     for kl in ("cena", "mnozstvo", "dph", "suma"):
@@ -156,7 +174,7 @@ def kresli(f, n, cesta):
         c.drawCentredString(stl["dph"], y(ry), (D.suma(r["dph"]) + " %") if dph_ano else "—")
         c.drawCentredString(stl["suma"], y(ry), D.suma(r["suma"]))
         ry += 11 * len(rr) + 6
-    c.setFillColor(SEDA); c.rect(L - 5, y(ry + 1), P - L + 5, 4, stroke=0, fill=1); c.setFillColor(colors.black)
+    c.setFillColor(POZADIE); c.rect(L - 5, y(ry + 1), P - L + 5, 4, stroke=0, fill=1); c.setFillColor(colors.black)
 
     # súčty
     s = ry + 20
@@ -165,27 +183,32 @@ def kresli(f, n, cesta):
         c.drawString(R, y(s), T["bez_dph"]); c.drawRightString(P - 10, y(s), f"{D.suma(f['bez_dph'])} {mena}")
         c.drawString(R, y(s + 19), T["dph_spolu"]); c.drawRightString(P - 10, y(s + 19), f"{D.suma(f['dph_spolu'])} {mena}")
         s += 19
-    c.setLineWidth(0.8); c.line(R, y(s + 8), P, y(s + 8))
+    c.setStrokeColor(FARBA); c.setLineWidth(0.8); c.line(R, y(s + 8), P, y(s + 8)); c.setStrokeColor(colors.black)
     c.setFont("AB", 13.5)
     c.drawString(R, y(s + 26), T["na_uhradu"]); c.drawRightString(P - 10, y(s + 26), f"{D.suma(f['spolu'])} {mena}")
     if not dph_ano:
         c.setFont("A", 8.5); c.drawString(R, y(s + 42), T["neplatca"])
+    if V.get("poznamka_faktura"):
+        c.setFont("A", 9)
+        for i, t in enumerate(simpleSplit(V["poznamka_faktura"], "A", 9, P - R)):
+            c.drawString(R, y(s + 58 + i * 11), t)
 
     # platba
     p = max(s + 85, 420)
     c.setFont("AB", 10.5)
     c.drawString(L, y(p), T["pokyn"])
     c.drawString(L, y(p + 20), f"{T['ucet']}  {n['ucet']}")
-    if n.get("banka"):
-        c.setFont("A", 9); c.drawString(L, y(p + 36), n["banka"])
+    c.setFont("A", 9)
+    for i, t in enumerate(([n["banka"]] if n.get("banka") else []) + [r.replace("{cislo}", str(f["cislo"])) for r in V.get("platba_riadky", [])]):
+        c.drawString(L, y(p + 36 + i * 12), t)
 
     # pätička
     c.setFont("A", 8.5); c.setFillColor(colors.HexColor("#444444"))
     pata = "  ·  ".join(x for x in [n["nazov"]] + [r for r in n.get("identifikacia", []) if r and not r.rstrip().endswith(":")] if x)
     kontakt = "  ·  ".join(x for x in [f"{T['tel']} {n['telefon']}" if n.get("telefon") else "", n.get("email", ""), n.get("web", "")] if x)
-    c.drawCentredString(W / 2, y(795), pata)
-    if kontakt:
-        c.drawCentredString(W / 2, y(807), kontakt)
+    riadky_paty = [pata] + ([kontakt] if kontakt else []) + list(V.get("pata_riadky", []))
+    for i, t in enumerate(riadky_paty):
+        c.drawCentredString(W / 2, y(807 - (len(riadky_paty) - 1 - i) * 12), t)
     c.showPage(); c.save()
 
 

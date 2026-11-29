@@ -27,6 +27,9 @@ Najprv sa pozri, či firma už nemá iné poznámky pre agenta (napr. starší
 priečinok s `AGENT.md` alebo `CLAUDE.md` v `~`, `~/Desktop`, `~/Documents`,
 max. hĺbka 3). Ak áno, povedz mi to a spýtaj sa, či z neho mám preniesť
 obsah do tohto priečinka. Nič nemaž.
+Over, či je pripravená knižnica na PDF doklady: `python3 -c "import reportlab"`.
+Ak chýba, povedz jednou vetou, čo to je („knižnica, ktorou vyrábam faktúry v PDF“), a po
+„áno“ ju nainštaluj sám: `python3 -m pip install reportlab`. Človek nemusí nič vedieť.
 Potom mi v troch bodoch napíš, čo v tomto prostredí vieš (súbory? príkazy?
 internet?) a nesľubuj, čo tu nevieš. Spýtaj sa, ako mi máš hovoriť.
 Potom sa spýtaj (po jednej): **ako sa máš volať ty** (navrhni dve mená, ak
@@ -69,7 +72,10 @@ Potom po jednej a hneď zapisuj do `02_PRACA/firmy/<kľúč>/firma.json`:
 10. Kto mu robí účtovníctvo, ako často chce podklady a v akej forme?
 11. Mesačný cieľ čistého zisku (ak ho má) → `ciel_mesacne_cisty`; `agenda_od` = dnes.
 Na konci `python3 _nastroje/firmy.py kontrola --firma <kľúč>` — čo chýba, dopýtaj.
-Potom si **vypýtaj dokumenty** — nech ich nahrá do `_inbox/` (po jednom alebo naraz):
+**Najjednoduchšie pre človeka:** „Odfoť mi svoju poslednú faktúru a pošli ju sem.“ Z fotky
+vyčítaš väčšinu údajov aj vzhľad — postup a pasce: `07_SCHEMY/FAKTURA_PODLA_FOTKY.md`.
+Otázky vyššie potom kladieš len na to, čo na fotke nie je.
+Potom si **vypýtaj ďalšie dokumenty** — nech ich nahrá do `_inbox/` (po jednom alebo naraz):
 logo · vzor faktúry (posledná vystavená) · cenník · obchodné podmienky ·
 2–3 posledné faktúry · zoznam hlavných klientov (aj fotka papiera stačí).
 Každý dokument prečítaj, podstatu zapíš na správne miesto: logo → `firmy/<kľúč>/logo.png`,
