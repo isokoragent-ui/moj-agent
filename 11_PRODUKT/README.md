@@ -19,10 +19,20 @@ pravidlá bezpečnosti a odovzdávania. Dane a uzávierky robí účtovník (hra
 |---|---|
 | `INVENTAR.md` | čo z Lukovho mozgu ide do produktu, v akom stave |
 | `UCENIE.md` | denník učenia — čo pribudlo a či je prenesené |
-| `SABLONA/` | samotný produkt (to, čo sa skopíruje novej firme) |
+| `SABLONA/` | samotný produkt „FIREMNÝ MOZOG“ v1.0 návrh (to, čo sa skopíruje novej firme) |
 
 ## ⚠️ Otvorené pred predajom
 - **Základ mozgu je z plateného kurzu (Leo Prema)** — Luk 29. 11.: **smie sa voľne používať aj inštalovať ďalej**,
   overiteľné v kurze. ⏳ Uložiť sem znenie podmienok (text alebo snímka z kurzu) ako dôkaz pre klientov.
   Bezpečnostné prvky kurzu (strážca tajomstiev, zákaz nebezpečných príkazov, pravidlá) idú do produktu.
 - Zmluva s klientom, zodpovednosť, GDPR (spracovanie údajov klientov firmy) → právnik.
+
+## Stav šablóny (29. 11. 2026)
+- ✅ **Mozog prenesený** (Luk: „uprav, daj mu našu identitu“): pravidlá, duša (prázdna), skilly, strážcovia, nástroje
+  na overovanie, kostra priečinkov s prázdnymi súbormi „(zatiaľ nevyplnené)“.
+- ✅ **Bez zmienky o kurze**: názov MOJ-AGENT → FIREMNÝ MOZOG (`~/FIREMNY-MOZOG`), odstránená migrácia „z lekcie 2.2“,
+  nové README a VERZIA (1.0 návrh). Kontrola: grep na kurz/lekcia/štartovací = 0, `produkt_kontrola.sh` = čisté.
+- ✅ **Otestované na čistej kópii**: štart (hook ukáže prázdne odovzdanie + „spusti /nastav“), sprievodca (deň 1, míľnik 1/16),
+  `over.py`, `preveruj.sh`, strážca commitu zastavil testovací kľúč.
+- ⏳ Firemné nástroje (klienti, faktúry, dodacie listy, agenda) — ďalší krok, treba ich zovšeobecniť.
+- ⏳ Identita výrobcu: názov produktu je pracovný, chýba „kto ho dodáva“ (firma, kontakt) — rozhodne Luk.
