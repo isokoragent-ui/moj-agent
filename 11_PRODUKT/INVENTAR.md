@@ -1,6 +1,6 @@
 # Inventár — čo ide do produktu
 
-✅ = všeobecné, dá sa preniesť · 🔧 = treba zovšeobecniť (sú v tom Lukove údaje) · ❌ = osobné, nikdy · ❓ = z kurzu, overiť práva
+✅ = všeobecné, dá sa preniesť · 🔧 = treba zovšeobecniť (sú v tom Lukove údaje) · ❌ = osobné, nikdy · ❓ = z kurzu — **smie sa inštalovať ďalej** (Luk 29. 11.), preniesť, len odstrániť Lukove úpravy
 
 ## Nástroje (`_nastroje/`) — naše
 | Nástroj | Stav | Poznámka |

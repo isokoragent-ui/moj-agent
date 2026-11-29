@@ -147,5 +147,5 @@ Terminál a zajtrajšok nesmú byť dva oddelené svety.
 - Keď pri práci vznikne niečo **všeobecné** (nový kód, schéma, nástroj, pasca), agent pridá riadok
   do `11_PRODUKT/UCENIE.md` — bez pýtania, je to vnútorná vec. Prenos do `SABLONA/` až po zovšeobecnení.
 - Do `SABLONA/` nikdy mená, firmy, čísla, účty, adresy. Pred zabalením `bash _nastroje/produkt_kontrola.sh`.
-- Základ z kurzu (kódy, skilly, hooky) do produktu nedávať, kým Luk neoverí podmienky kurzu.
+- Základ z kurzu (Leo Prema: kódy, skilly, hooky, strážcovia) **smie ísť do produktu** — Luk 29. 11.: voľne používať aj inštalovať ďalej.
 ## MOJE_DOPLNKY_KONIEC
