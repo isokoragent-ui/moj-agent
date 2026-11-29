@@ -1,6 +1,6 @@
-# HUGSA vs. AI agenti na stiahnutie (Wingman, Runable) — 2026-11-30
+# HUGSA vs. AI agenti na stiahnutie (Wingman, Runable) — 2026-11-29
 
-*Zdroje: App Store, stránky výrobcov, Findstack, SiliconANGLE (overené vyhľadaním 30. 11. 2026; ceny overiť pred ponukou).*
+*Zdroje: App Store, stránky výrobcov, Findstack, SiliconANGLE (overené vyhľadaním 29. 11. 2026; ceny overiť pred ponukou).*
 
 | | Wingman (Emergent, od 4/2026) | Runable | HUGSA |
 |---|---|---|---|

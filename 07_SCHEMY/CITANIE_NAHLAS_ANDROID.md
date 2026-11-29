@@ -1,6 +1,6 @@
 # Schéma: odpovede agenta čítané nahlas (Android / Xiaomi)
 
-*Prvýkrát sa podarilo: 2026-11-30 (Luk, tablet Xiaomi). Slovenský hlas funguje.*
+*Prvýkrát sa podarilo: 2026-11-29 (Luk, tablet Xiaomi). Slovenský hlas funguje.*
 
 ## Prečo
 Claude Code (toto okno) nevie odpovede čítať nahlas. Hlasový režim v appke Claude nevidí našu pamäť.
