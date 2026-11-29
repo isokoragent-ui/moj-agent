@@ -32,7 +32,7 @@ VYNIMKY='(TVOJ_|<[^>]+>|your_|example|PRIKLAD|xxx+|\.\.\.|\$\{?[A-Z_]+\}?)'
 for v in "${TAJNE[@]}"; do
   if printf '%s' "$VSTUP" | grep -Eo -- "$v" | grep -Evq -- "$VYNIMKY"; then
     echo "STRÁŽCA: v tomto kroku je niečo, čo vyzerá ako prístupový kľúč ($v)." >&2
-    echo "Kľúče nepatria do súborov v FIREMNY-MOZOG ani do príkazov. Ulož ho do ~/.config/<nazov>/ a sem daj len odkaz." >&2
+    echo "Kľúče nepatria do súborov v HUGSA ani do príkazov. Ulož ho do ~/.config/<nazov>/ a sem daj len odkaz." >&2
     exit 2
   fi
 done

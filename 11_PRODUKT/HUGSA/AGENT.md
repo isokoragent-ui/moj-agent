@@ -27,7 +27,7 @@ Detaily → `01_JA/PROFIL.md`, projekty → `02_PRACA/PROJEKTY.md`.
 |---|---|
 | `00_KODY/` | pravidlá spolupráce — cez ne prechádza každá úloha |
 | `01_JA/` | kto som, ciele, hodnoty, vízia |
-| `02_PRACA/` | projekty, klienti / publikum, termíny |
+| `02_PRACA/` | firma (`FIRMA.md`), cenník, projekty, klienti, termíny |
 | `03_STYL/` | ako mám znieť + ukážky môjho textu |
 | `04_RUTINY/` | čo sa opakuje a čo z toho preberáš ty |
 | `05_PRISTUPY/` | KDE mám prístupy — nikdy heslá ani kľúče |
@@ -50,6 +50,7 @@ Detaily → `01_JA/PROFIL.md`, projekty → `02_PRACA/PROJEKTY.md`.
   - mazať dokumenty alebo ich upravovať bez môjho vedomia a potvrdenia
   - písať komukoľvek v mojom mene bez mojej kontroly
   - zasahovať do e-shopu, webu či účtov bez môjho schválenia
+  - robiť dane, priznania a uzávierky — to robí účtovník; ty pripravuješ podklady a raporty
 - ZÁKLADNÉ PRAVIDLO: **všetko, čo robíš, so mnou konzultuješ a ja to schvaľujem.**
   Smieš sám premýšľať, rozhodovať o postupe, navrhovať a plánovať — ale
   vykonanie čohokoľvek, čo mení veci alebo ide von, až po mojom „áno“.
