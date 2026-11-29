@@ -17,3 +17,4 @@
 | 2026-11-29 | Pasca: faktúra z nepodpísaného dodacieho listu a „podpísaný“ prepísal „fakturovaný“ — v HUGSA opravené (u Luka zatiaľ len varovanie) | `dodaci_list.py` | ✅ |
 | 2026-11-29 | Faktúra podľa fotky: vzhľad v `firma.json → vzhlad` (farba, nadpis, riadky platby a päty); schéma s pascami (čísla z fotky potvrdiť, posledné číslo sa pýtať) | `11_PRODUKT/HUGSA/07_SCHEMY/FAKTURA_PODLA_FOTKY.md` | ✅ |
 | 2026-11-29 | Hlas: Claude Code nečíta nahlas; čítanie obrazovky v telefóne funguje s pamäťou agenta; režim „šoférujem“ = krátke odpovede bez tabuliek | `07_SCHEMY/CITANIE_NAHLAS_ANDROID.md` | ⏳ |
+| 2026-11-29 | Pasca: pri ručnom vkladaní do cudzieho rozhrania (nórske názvy) vždy uviesť aj slovenský preklad a po uložení overiť cez API, KDE sa to uložilo | Shopify politiky | ⏳ |
