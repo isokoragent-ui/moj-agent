@@ -1,0 +1,49 @@
+{
+  "klienti": [
+    {
+      "id": "esso-vegarshei",
+      "navn": "Esso Vegårshei",
+      "adresse": [
+        "Heiveien 871",
+        "4985 Vegårshei"
+      ],
+      "orgnr": "",
+      "kontakt": "",
+      "epost": "",
+      "telefon": "",
+      "typ": "",
+      "poznamka": "Doplnené z dokladu (faktúra 21).",
+      "od": "2026-11-24"
+    },
+    {
+      "id": "lene-oglaend",
+      "navn": "Lene Øglænd",
+      "adresse": [
+        "Christiesgate 13",
+        "4307 Sandnes"
+      ],
+      "orgnr": "",
+      "kontakt": "",
+      "epost": "",
+      "telefon": "",
+      "typ": "",
+      "poznamka": "Doplnené z dokladu (faktúra 19).",
+      "od": "2026-10-01"
+    },
+    {
+      "id": "vegarshei-kommune",
+      "navn": "Vegårshei kommune",
+      "adresse": [
+        "Molandsveien 11",
+        "4985 Vegårshei"
+      ],
+      "orgnr": "",
+      "kontakt": "",
+      "epost": "",
+      "telefon": "",
+      "typ": "",
+      "poznamka": "Doplnené z dokladu (faktúra 20).",
+      "od": "2026-11-19"
+    }
+  ]
+}

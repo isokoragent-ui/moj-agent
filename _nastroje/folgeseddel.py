@@ -9,6 +9,7 @@ mottatt" a až potom ide faktúra. Vzhľad podľa Lukovho papierového tlačiva
 
 POUŽITIE:
     python3 _nastroje/folgeseddel.py nova             # → data/<ďalšie číslo>.json (kostra)
+    python3 _nastroje/folgeseddel.py nova --klient esso-vegarshei   # kostra s kupujúcim zo zoznamu klientov
     python3 _nastroje/folgeseddel.py 1 --kontrola     # prepočíta a vypíše, PDF nerobí
     python3 _nastroje/folgeseddel.py 1                # → pdf/Folgeseddel_1.pdf + ZOZNAM.md
     python3 _nastroje/folgeseddel.py prazdny          # → pdf/Folgeseddel_prazdny.pdf (na ručné vypĺňanie)
@@ -237,11 +238,15 @@ def zoznam(n):
     (KOREN / "ZOZNAM.md").write_text("\n".join(riadky) + "\n", encoding="utf-8")
 
 
-def nova(n):
+def nova(n, klient=None):
     c = max(vsetky_cisla() + [0]) + 1
     cesta = KOREN / "data" / f"{c}.json"
+    kjoper, kid = {"navn": "", "adresse": ["", ""]}, None
+    if klient:
+        import klienti
+        kjoper, kid = klienti.pre_doklad("as", klient)
     kostra = {"cislo": c, "dato": date.today().isoformat(), "ekspedert_av": "Lukas Hric",
-              "kjoper": {"navn": "", "adresse": ["", ""]},
+              "kjoper": kjoper, **({"klient_id": kid} if kid else {}),
               "linjer": [{"spesifikasjon": "", "antall": 1, "pris": 0, "mva": n.get("mva_predvolene", 0)}],
               "uten_priser": False, "levert_til": "", "stav": "vystavený", "faktura": None, "poznamka": ""}
     cesta.write_text(json.dumps(kostra, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -256,7 +261,8 @@ def na_fakturu(fs, n):
         print("POZOR: list je bez cien — ceny na faktúre treba doplniť.")
     F.nastav_firmu("as")
     cislo = max(F.vsetky_cisla() + [n.get("posledne_cislo_pred_agentom", 0)]) + 1
-    f = {"cislo": cislo, "kunde": fs["kjoper"], "fakturadato": date.today().isoformat(), "forfallsdato": "",
+    f = {"cislo": cislo, "kunde": fs["kjoper"], **({"klient_id": fs["klient_id"]} if fs.get("klient_id") else {}),
+         "fakturadato": date.today().isoformat(), "forfallsdato": "",
          "linjer": [{"beskrivelse": l["spesifikasjon"], "pris": l.get("pris", 0),
                      "antall": l.get("antall", 1), "mva": l["mva"]} for l in fs["linjer"]],
          "referanse": f"Følgeseddel nr. {fs['cislo']} ({F.datum(fs['dato'])})",
@@ -277,7 +283,7 @@ def main():
     n = nast()
     a = sys.argv[1]
     if a == "nova":
-        return nova(n)
+        return nova(n, sys.argv[sys.argv.index("--klient") + 1] if "--klient" in sys.argv[:-1] else None)
     if a == "zoznam":
         zoznam(n); print("ZOZNAM.md aktualizovaný"); return
     if a == "prazdny":

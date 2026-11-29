@@ -62,7 +62,7 @@
 
 ## Firemný systém (na vlastné použitie, neskôr na predaj) — od 29. 11. 2026
 - **Čo:** faktúry, dodacie listy, klienti, sledovanie financií, priebežné raporty pre malé firmy; dane a výpočty robí účtovník
-- **Stav:** 🟢 základ beží pre AS aj živnosť (`_nastroje/faktura.py`, `folgeseddel.py`, `agenda.py`, `kjorebok.py`, `firmy.py`); ⏳ chýba spoločný zoznam klientov
+- **Stav:** 🟢 základ beží pre AS aj živnosť (`_nastroje/faktura.py`, `folgeseddel.py`, `agenda.py`, `kjorebok.py`, `firmy.py`); ✅ zoznam klientov (29. 11., `_nastroje/klienti.py`, `02_PRACA/klienti/`)
 - **Pravidlo:** stavať pre ľubovoľnú firmu, Isokor má prednosť → `08_ROZHODNUTIA/2026-11-29_smer_isokor_a_firemny_system.md`
 
 ## Údržba nehnuteľností a opravy (živnosť)

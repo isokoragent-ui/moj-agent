@@ -8,6 +8,7 @@ Agent drží vzhľad šablóny, Luk len povie klienta, riadky a dátumy.
 
 POUŽITIE:
     python3 _nastroje/faktura.py nova            # → data/<ďalšie číslo>.json (kostra)
+    python3 _nastroje/faktura.py nova --klient esso-vegarshei   # kostra s klientom zo zoznamu (klienti.py)
     python3 _nastroje/faktura.py 20              # → pdf/Faktura_20.pdf + aktualizuje ZOZNAM.md
     python3 _nastroje/faktura.py 20 --kontrola   # len prepočíta a vypíše, PDF nerobí
     python3 _nastroje/faktura.py zoznam          # prepíše ZOZNAM.md zo všetkých faktúr
@@ -224,11 +225,15 @@ def zoznam(nast):
     (KOREN / "ZOZNAM.md").write_text("\n".join(riadky) + "\n", encoding="utf-8")
 
 
-def nova(nast):
+def nova(nast, kluc="as", klient=None):
     cisla = vsetky_cisla()
     n = max(cisla + [nast.get("posledne_cislo_pred_agentom", 0)]) + 1
     cesta = KOREN / "data" / f"{n}.json"
-    kostra = {"cislo": n, "kunde": {"navn": "", "adresse": ["", ""]},
+    kunde, kid = {"navn": "", "adresse": ["", ""]}, None
+    if klient:
+        import klienti
+        kunde, kid = klienti.pre_doklad(kluc, klient)
+    kostra = {"cislo": n, "kunde": kunde, **({"klient_id": kid} if kid else {}),
               "fakturadato": date.today().isoformat(), "forfallsdato": "",
               "linjer": [{"beskrivelse": "", "pris": 0, "antall": 1, "mva": nast.get("mva_predvolene", 0)}],
               "referanse": "", "stav": "vystavená", "poznamka": ""}
@@ -243,7 +248,8 @@ def main():
         print(__doc__); sys.exit(1)
     nast = nacitaj_nastavenie()
     if sys.argv[1] == "nova":
-        return nova(nast)
+        kl = sys.argv[sys.argv.index("--klient") + 1] if "--klient" in sys.argv[:-1] else None
+        return nova(nast, kluc, kl)
     if sys.argv[1] == "zoznam":
         zoznam(nast); print("ZOZNAM.md aktualizovaný"); return
     f = nacitaj(sys.argv[1])
