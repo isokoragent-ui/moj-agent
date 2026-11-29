@@ -25,12 +25,14 @@ FIRMY = {
         "agenda": P / "agenda_as",
         "folgesedler": P / "folgesedler",
         "kjorebok": P / "kjorebok" / "jazdy",
+        "klienti": P / "klienti" / "as.json",
     },
     "zivnost": {
         "nazov": "Lukas Hric Liten Husservice (živnosť)",
         "faktury": P / "zivnost" / "faktury",
         "agenda": P / "zivnost" / "agenda",
         "kjorebok": None,          # kniha jázd je vedená len pre AS
+        "klienti": P / "zivnost" / "klienti.json",
     },
 }
 

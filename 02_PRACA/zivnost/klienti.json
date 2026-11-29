@@ -1,0 +1,19 @@
+{
+  "klienti": [
+    {
+      "id": "stranna-bygg-as",
+      "navn": "Stranna bygg AS",
+      "adresse": [
+        "Røyslandsveien 81",
+        "4909 Songe"
+      ],
+      "orgnr": "",
+      "kontakt": "",
+      "epost": "",
+      "telefon": "",
+      "typ": "",
+      "poznamka": "Doplnené z dokladu (faktúra 530).",
+      "od": "2026-10-04"
+    }
+  ]
+}

@@ -11,7 +11,7 @@
 | `agenda.py` | 🔧 | príjmy/výdavky, raporty, oblasť + hodiny, rozpočet |
 | `kjorebok.py` | 🔧 | nórska kniha jázd — pre NO firmy |
 | `tilsynslogg.py` | 🔧 | výklenok (chaty) — voliteľný modul |
-| zoznam klientov | ⏳ | ešte neexistuje — postaviť rovno všeobecne |
+| `klienti.py` | ✅ | postavený všeobecne 29. 11. — preniesť spolu s faktúrami |
 | `sameie_agder.py` | ❌ | Lukov obchodný zoznam |
 | `preveruj.sh`, `over.py`, `zaloha.sh`, `najdi_mozog.sh` | ❓ | z kurzu |
 

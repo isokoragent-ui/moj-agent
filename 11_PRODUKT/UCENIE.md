@@ -11,3 +11,4 @@
 | 2026-11-29 | Hranica: agent robí podklady a raporty, dane a uzávierky účtovník | `08_ROZHODNUTIA/2026-11-29_smer_isokor_a_firemny_system.md` | ⏳ |
 | 2026-11-29 | Roly agentov + odovzdávanie cez „→ Rola:“ v AKTUALNE | `00_KODY/ROLE/` | ⏳ (Luk zatiaľ neschválil) |
 | 2026-10-18 | Pasca: „nedá sa kúpiť“ overiť cez `availableForSale`, nie sklad | KÓD #4 | ⏳ |
+| 2026-11-29 | Zoznam klientov na firmu; doklad si ukladá kópiu adresy + `klient_id`; história a nezaplatené na jeden príkaz | `_nastroje/klienti.py` | ⏳ |
