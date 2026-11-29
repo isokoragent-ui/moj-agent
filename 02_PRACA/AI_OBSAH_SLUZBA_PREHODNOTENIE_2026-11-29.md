@@ -59,3 +59,20 @@ ale skutočný test je týždeň 3–4 (oslovenie značiek). Týždeň 2 (balík
 - regjeringen.no — EØS-notat grønnvaskingsdirektivet; Prop. 38 LS (2025–2026)
 - DLA Piper Norway — miljøpåstander, dokumentácia „fra vugge til grav“
 - Forbrukertilsynet — Veiledning om bruk av bærekraftspåstander
+
+---
+
+## Doplnok 2026-11-29 — skutočný cieľ (Luk)
+Nejde len o službu AI obsahu. Cieľ: **vlastný príjem na financovanie Isokoru, bez investorov a pôžičiek**,
+cez AI služby pre vlastné firmy aj pre iných. Prehodnotenie podľa toho, čo sme za 44 dní reálne postavili:
+
+| Nápad | Čo už vieme (dôkaz v repozitári) | Za / proti |
+|---|---|---|
+| **A. Vstup na nórsky trh pre SK/CZ výrobcov** — preklad etikiet s CLP, bezpečnostné karty NO, texty a fotky, e-shop | 14 etikiet NO, 31 SDS, Shopify, grafika, Isokor ako živý príklad | + málo konkurencie, Luk hovorí SK a žije v NO, väčšia zákazka; to isté potrebuje Isokor pre DK/SE · − dlhší predaj, zodpovednosť za SDS/CLP (právnik) |
+| **B. Digitálny pomocník pre malé firmy v Agderi** — siete, krátke videá, Google profil, e-shop, mesačne | Skredderstuen (Reel), Isokor siete cez Metricool, e-maily | + rýchle, Luk predáva osobne, opakovaný príjem · − menšie sumy, veľa malých klientov |
+| **C. Pôvodné zadanie: AI fotky + texty pre ekoznačky v EÚ** | packshoty s nalepenou etiketou | − preplnený trh (Photoroom a pod. si spravia sami), predaj na diaľku cudzím |
+| **D. Kancelária pre malé firmy** — faktúry, kniha jázd, dodacie listy, podklady pre účtovníka | všetko beží pre Luka | + reálna bolesť · − hranica s autorizovaným regnskapsførerom (overiť) |
+
+Pomer práce: Luk = predaj a vzťahy, agent = výroba. Úzke hrdlo sú Lukove hodiny, nie nástroje.
+Počty: 40 000 NOK/mes. = napr. 4 klienti × 10 000 alebo 10 × 4 000 (cieľ, nie overená cena trhu).
+Odporúčanie agenta: **A ako hlavná (vyššia hodnota, nadväzuje na expanziu Isokoru), B ako rýchly príjem popri.**
