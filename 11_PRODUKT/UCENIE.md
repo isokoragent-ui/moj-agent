@@ -12,3 +12,4 @@
 | 2026-11-29 | Roly agentov + odovzdávanie cez „→ Rola:“ v AKTUALNE | `00_KODY/ROLE/` | ⏳ (Luk zatiaľ neschválil) |
 | 2026-10-18 | Pasca: „nedá sa kúpiť“ overiť cez `availableForSale`, nie sklad | KÓD #4 | ⏳ |
 | 2026-11-29 | Zoznam klientov na firmu; doklad si ukladá kópiu adresy + `klient_id`; história a nezaplatené na jeden príkaz | `_nastroje/klienti.py` | ⏳ |
+| 2026-11-29 | Mozog prenesený do šablóny bez kurzu a bez Lukových dát; prázdne súbory musia mať „(zatiaľ nevyplnené)“, inak sprievodca a `/kontrola` hlásia hotové | `11_PRODUKT/SABLONA/` | ✅ |
