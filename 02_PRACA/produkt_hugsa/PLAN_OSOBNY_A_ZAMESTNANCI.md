@@ -1,6 +1,6 @@
-# HUGSA — plán: osobný agent + firma so zamestnancami (návrh 2026-11-30)
+# HUGSA — plán: osobný agent + firma so zamestnancami (návrh 2026-11-29)
 
-*Lukova predstava z 30. 11., spracovaná agentom. Nič nie je rozhodnuté. Ceny overiť pred ponukou.*
+*Lukova predstava z 29. 11., spracovaná agentom. Nič nie je rozhodnuté. Ceny overiť pred ponukou.*
 
 ## 1. Jeden základ, viac modulov
 Neštavať tri produkty, ale **jedno jadro + moduly**:

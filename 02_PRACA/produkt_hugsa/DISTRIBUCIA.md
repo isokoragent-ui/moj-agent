@@ -1,6 +1,6 @@
-# HUGSA — ako ho dostať ku klientovi (návrh 2026-11-30, nič nerozhodnuté)
+# HUGSA — ako ho dostať ku klientovi (návrh 2026-11-29, nič nerozhodnuté)
 
-## Doména (overené 30. 11. 2026, dostupnosť nie je rezervácia)
+## Doména (overené 29. 11. 2026, dostupnosť nie je rezervácia)
 - hugsa.com ✖ obsadená · hugsa.ai ✖ obsadená (vyhľadávanie nenašlo firmu, ktorá by ich používala — asi zaparkované)
 - **hugsa.no ✔ voľná (~35 USD prvý rok)** · hugsa.app ✔ (~20 USD) · hugsa.shop / .store / .org ✔
 - ⚠️ Odkaz na kúpu z nástroja Shopify vedie do admina Isokor e-shopu → doména by sa pripojila k Isokoru. Kúpiť radšej
