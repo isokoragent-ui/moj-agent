@@ -42,6 +42,15 @@ potom každý týždeň jedna. Prvé dva týždne budeš pomalší. Potom dvojn�
   nesmie `rm -rf`, `sudo`, `git push --force`
 - `_nastroje/` — `preveruj.sh` (dôkaz pred „to nemáme"), `over.py` (overenie volaním), `zaloha.sh`
 
+## Čo agent vie robiť pre firmu od prvého dňa
+- **Klienti** — zoznam, história, kto koľko dlží
+- **Faktúry** — z jednej vety PDF faktúra (slovensky, nórsky alebo anglicky), stráži splatnosť
+- **Dodacie listy** — podpis zákazníka a z neho faktúra jedným krokom
+- **Agenda a raporty** — výdavky, príjmy, deň / týždeň / mesiac / obdobie DPH, čo chýba účtovníkovi
+- Ukážky dokladov: `_ukazky/`. Dane a priznania robí účtovník — agent pripravuje podklady.
+
+**Potrebné raz:** Python 3 a knižnica na PDF — v termináli `pip install reportlab`.
+
 ## Kde má byť tento priečinok
 
 Kdekoľvek — agent ho nájde podľa podpisu `.mozog-id`. Odporúčanie: `~/HUGSA`

@@ -8,6 +8,6 @@
 - Strážcovia: tajomstvá nejdú do súborov ani do gitu, nebezpečné príkazy sú zablokované
 - Nástroje na overovanie: `preveruj.sh`, `over.py`, `zaloha.sh`, `sprievodca.sh`
 
-## Čo príde v ďalšej verzii
-- Firemné nástroje: zoznam klientov, faktúry, dodacie listy, agenda príjmov a výdavkov, priebežné raporty
-  (dane a uzávierky robí účtovník — agent pripravuje podklady)
+- **Firemné nástroje:** firmy (každá zvlášť), klienti, faktúry, dodacie listy, agenda a raporty
+  (deň / týždeň / mesiac / obdobie DPH). Doklady v slovenčine, nórčine a angličtine, mena podľa firmy.
+  Dane a priznania robí účtovník — agent pripravuje podklady.

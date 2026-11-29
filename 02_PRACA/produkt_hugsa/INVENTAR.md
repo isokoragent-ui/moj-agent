@@ -5,13 +5,13 @@
 ## Nástroje (`_nastroje/`) — naše
 | Nástroj | Stav | Poznámka |
 |---|---|---|
-| `firmy.py` | 🔧 | výborný základ: viac firiem oddelene; firmy presunúť do nastavovacieho súboru |
-| `faktura.py` | 🔧 | vzhľad podľa Lukovej šablóny, údaje firmy natvrdo → brať z nastavenia firmy |
-| `folgeseddel.py` | 🔧 | to isté; z podpísaného listu faktúra — silná funkcia |
-| `agenda.py` | 🔧 | príjmy/výdavky, raporty, oblasť + hodiny, rozpočet |
-| `kjorebok.py` | 🔧 | nórska kniha jázd — pre NO firmy |
+| `firmy.py` | ✅ v HUGSA | výborný základ: viac firiem oddelene; firmy presunúť do nastavovacieho súboru |
+| `faktura.py` | ✅ v HUGSA | vzhľad podľa Lukovej šablóny, údaje firmy natvrdo → brať z nastavenia firmy |
+| `folgeseddel.py` | ✅ v HUGSA | to isté; z podpísaného listu faktúra — silná funkcia |
+| `agenda.py` | ✅ v HUGSA | príjmy/výdavky, raporty, oblasť + hodiny, rozpočet |
+| `kjorebok.py` | ⏸ | nórska kniha jázd — pre NO firmy |
 | `tilsynslogg.py` | 🔧 | výklenok (chaty) — voliteľný modul |
-| `klienti.py` | ✅ | postavený všeobecne 29. 11. — preniesť spolu s faktúrami |
+| `klienti.py` | ✅ v HUGSA | postavený všeobecne 29. 11. — preniesť spolu s faktúrami |
 | `sameie_agder.py` | ❌ | Lukov obchodný zoznam |
 | `preveruj.sh`, `over.py`, `zaloha.sh`, `najdi_mozog.sh` | ❓ | z kurzu |
 
@@ -32,3 +32,8 @@
 
 ## Nikdy do produktu
 `01_JA/`, `02_PRACA/` (dáta), `05_PRISTUPY/`, `06_DENNIK/`, `08_ROZHODNUTIA/` (Lukove), `09_ODOVZDANIE/`, `10_STUDIUM_MAJETOK/`, `_inbox/`.
+
+## Prenos firemných nástrojov — 29. 11. 2026
+V HUGSA nové, všeobecné verzie: `firmy.py` (priečinok na firmu), `doklady.py` (písmo pre Mac/Win/Linux, texty sk/no/en),
+`klienti.py`, `faktura.py`, `dodaci_list.py` (= folgeseddel), `agenda.py` (obdobie DPH 1/2/3 mesiace, bez knihy jázd).
+Lukove nástroje v `_nastroje/` ostávajú bez zmeny. Kniha jázd a Tilsynslogg = neskôr ako voliteľné moduly.

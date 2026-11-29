@@ -13,3 +13,5 @@
 | 2026-10-18 | Pasca: „nedá sa kúpiť“ overiť cez `availableForSale`, nie sklad | KÓD #4 | ⏳ |
 | 2026-11-29 | Zoznam klientov na firmu; doklad si ukladá kópiu adresy + `klient_id`; história a nezaplatené na jeden príkaz | `_nastroje/klienti.py` | ⏳ |
 | 2026-11-29 | Mozog prenesený do šablóny bez kurzu a bez Lukových dát; prázdne súbory musia mať „(zatiaľ nevyplnené)“, inak sprievodca a `/kontrola` hlásia hotové | `11_PRODUKT/SABLONA/` | ✅ |
+| 2026-11-29 | Firemné nástroje v HUGSA: priečinok na firmu, texty dokladov sk/no/en, mena a obdobie DPH z nastavenia | `11_PRODUKT/HUGSA/_nastroje/` | ✅ |
+| 2026-11-29 | Pasca: faktúra z nepodpísaného dodacieho listu a „podpísaný“ prepísal „fakturovaný“ — v HUGSA opravené (u Luka zatiaľ len varovanie) | `dodaci_list.py` | ✅ |

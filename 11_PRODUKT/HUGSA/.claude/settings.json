@@ -19,7 +19,12 @@
       "Bash(_nastroje/preveruj.sh *)",
       "Bash(python3 _nastroje/over.py *)",
       "Bash(bash _nastroje/zaloha.sh *)",
-      "Bash(bash _nastroje/sprievodca.sh *)"
+      "Bash(bash _nastroje/sprievodca.sh *)",
+      "Bash(python3 _nastroje/firmy.py *)",
+      "Bash(python3 _nastroje/klienti.py *)",
+      "Bash(python3 _nastroje/faktura.py *)",
+      "Bash(python3 _nastroje/dodaci_list.py *)",
+      "Bash(python3 _nastroje/agenda.py *)"
     ]
   },
   "hooks": {

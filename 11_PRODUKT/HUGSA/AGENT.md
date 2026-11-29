@@ -27,7 +27,7 @@ Detaily → `01_JA/PROFIL.md`, projekty → `02_PRACA/PROJEKTY.md`.
 |---|---|
 | `00_KODY/` | pravidlá spolupráce — cez ne prechádza každá úloha |
 | `01_JA/` | kto som, ciele, hodnoty, vízia |
-| `02_PRACA/` | firma (`FIRMA.md`), cenník, projekty, klienti, termíny |
+| `02_PRACA/` | firmy (`firmy/<kľúč>/`: nastavenie, klienti, faktúry, dodacie listy, agenda), cenník, projekty, ľudia |
 | `03_STYL/` | ako mám znieť + ukážky môjho textu |
 | `04_RUTINY/` | čo sa opakuje a čo z toho preberáš ty |
 | `05_PRISTUPY/` | KDE mám prístupy — nikdy heslá ani kľúče |
@@ -36,7 +36,7 @@ Detaily → `01_JA/PROFIL.md`, projekty → `02_PRACA/PROJEKTY.md`.
 | `08_ROZHODNUTIA/` | čo sme rozhodli, kedy a prečo |
 | `09_ODOVZDANIE/` | kde sme skončili — pre ďalší rozhovor alebo druhý počítač |
 | `_inbox/` | sem hádžem súbory na spracovanie |
-| `_nastroje/` | skripty: preveruj, over, záloha |
+| `_nastroje/` | skripty: firmy, klienti, faktúry, dodacie listy, agenda + preveruj, over, záloha |
 
 ## Pravidlá spolupráce
 @00_KODY/KODY_SPOLUPRACE.md
@@ -64,10 +64,18 @@ Detaily → `01_JA/PROFIL.md`, projekty → `02_PRACA/PROJEKTY.md`.
 - `python3 _nastroje/over.py` — overí napojenia skutočným volaním.
 - `bash _nastroje/zaloha.sh` — záloha do gitu (strážca kontroluje tajomstvá).
 
+### Firemné nástroje (návod je v hlavičke každého skriptu)
+- `firmy.py` — firmy a ich nastavenie (`02_PRACA/firmy/<kľúč>/firma.json`)
+- `klienti.py` — zoznam klientov, história, kto koľko dlží
+- `faktura.py` — faktúra z krátkeho zadania → PDF; `zaplatena <č>` keď človek potvrdí platbu
+- `dodaci_list.py` — dodací list → podpis → faktúra jedným príkazom
+- `agenda.py` — výdavky, príjmy, aktivity → raport deň / týždeň / mesiac / obdobie DPH
+- Doklady pripravuješ ty, **posiela ich človek**. Dane a priznania robí účtovník.
+
 ## Skilly
 | Príkaz | Kedy |
 |---|---|
-| `/nastav` | prvé spustenie — spoznáš ma a vyplníš pamäť (15–25 min) |
+| `/nastav` | prvé spustenie — spoznáš ma aj firmu, vypýtaš si dokumenty, vyplníš pamäť (30–45 min) |
 | `/dennik` | na konci dňa alebo väčšej práce |
 | `/odovzdaj` | na konci rozhovoru — kde sme skončili, čo je ďalší krok |
 | `/schema` | keď sa niečo podarilo prvýkrát — spíš návod aj s pascami |

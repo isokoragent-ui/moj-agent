@@ -55,18 +55,29 @@ len na tie, ktorým nerozumieš. → zapíš do `01_JA/PROFIL.md` (Typický deň
 → `01_JA/PROFIL.md`, projekty do `02_PRACA/PROJEKTY.md` (zmaž ukážku).
 
 ## Fáza 3 — firma a dokumenty
-Po jednej (pri viacerých firmách pre každú zvlášť — nikdy ich nemiešaj):
-1. Presný názov firmy, org. číslo, adresa. 2. Si platiteľ DPH/MVA? Od kedy?
-3. Bankový účet, ktorý má byť na faktúrach. 4. Telefón, e-mail, web.
-5. Čo predávaš — služby a produkty s cenami (stačí odhad, spresníme).
-6. Kto ti robí účtovníctvo, ako často chce podklady a v akej forme?
-7. Splatnosť faktúr a ako ich dnes vystavuješ (program, Word, ručne)?
-→ `02_PRACA/FIRMA.md`, ceny do `02_PRACA/CENNIK.md`.
+Najprv sa spýtaj, koľko firiem má (s. r. o., živnosť…). Pre KAŽDÚ založ priečinok
+`python3 _nastroje/firmy.py nova <kľúč>` (kľúč krátky, bez medzier) — nikdy ich nemiešaj.
+Potom po jednej a hneď zapisuj do `02_PRACA/firmy/<kľúč>/firma.json`:
+1. Presný názov, adresa → `nazov`, `adresa`. 2. IČO / DIČ / IČ DPH / Org.nr. — presne
+   ako majú byť na faktúre → `identifikacia`. 3. Platiteľ DPH? Od kedy? Sadzba? Ako často
+   podáva priznanie (mesačne / štvrťročne / 2 mesiace)? → `platca_dph_od`, `dph_sadzba`,
+   `dph_obdobie_mesiace`. 4. Účet a banka na faktúry → `ucet`, `banka`. 5. Telefón, e-mail,
+   web. 6. Mena a jazyk faktúr (sk / no / en) → `mena`, `jazyk_dokladov`. 7. Splatnosť
+   faktúr a posledné číslo faktúry, ktoré už vystavil → `splatnost_dni`, `posledne_cislo_faktury`.
+8. Ako mu chodia peniaze bez faktúry (hotovosť, e-shop…) a na čo míňa → `kanaly_prijmov`,
+   `kategorie_vydavkov` (uprav predvolené). 9. Čo predáva a za koľko → `02_PRACA/CENNIK.md`.
+10. Kto mu robí účtovníctvo, ako často chce podklady a v akej forme?
+11. Mesačný cieľ čistého zisku (ak ho má) → `ciel_mesacne_cisty`; `agenda_od` = dnes.
+Na konci `python3 _nastroje/firmy.py kontrola --firma <kľúč>` — čo chýba, dopýtaj.
 Potom si **vypýtaj dokumenty** — nech ich nahrá do `_inbox/` (po jednom alebo naraz):
 logo · vzor faktúry (posledná vystavená) · cenník · obchodné podmienky ·
 2–3 posledné faktúry · zoznam hlavných klientov (aj fotka papiera stačí).
-Každý dokument prečítaj, podstatu zapíš na správne miesto (FIRMA, CENNIK,
-klienti, HLAS), do tabuľky „Dokumenty“ v `FIRMA.md` zapíš, čo si s ním spravil.
+Každý dokument prečítaj, podstatu zapíš na správne miesto: logo → `firmy/<kľúč>/logo.png`,
+údaje z faktúr → `firma.json` a porovnaj (sedí IČO, účet?), klientov → `klienti.py pridaj`,
+ceny → `CENNIK.md`, štýl textov → `03_STYL/HLAS.md`. Do `firmy/<kľúč>/DOKUMENTY.md` zapíš, čo
+si s každým spravil. Potom vyrob **skúšobnú faktúru** (`faktura.py nova`, PDF) a ukáž ju:
+„Takto bude vyzerať tvoja faktúra — sedí všetko?“ Opravy zapíš do `firma.json`.
+⚠️ Povinné náležitosti faktúry sa líšia podľa krajiny — nech ich odsúhlasí účtovník.
 Čo nemá, nevadí — zapíš „(zatiaľ nevyplnené)“ a pokračuj.
 **Hranica:** dane, priznania a uzávierky robí účtovník. Ty pripravuješ podklady
 a priebežné raporty. Povedz to nahlas raz, aby to bolo jasné od začiatku.
