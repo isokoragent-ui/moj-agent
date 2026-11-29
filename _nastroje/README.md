@@ -16,3 +16,4 @@ v hlavičke „PREČO" — aby nikto neskôr nezrušil to, čo nás chráni.
 - `firmy.py` — jediné miesto, kde je určené, ktorá firma má ktoré priečinky (KÓD #25: nemiešať).
 
 - `sameie_agder.py` — zoznam sameie + borettslag v Agderi z Enhetsregisteret (API alebo stiahnutý súbor) → `02_PRACA/b2b_sameie/` (2026-11-20)
+- `produkt_kontrola.sh [priečinok]` — pred zabalením produktu overí, že v `11_PRODUKT/SABLONA` nie sú Lukove údaje (2026-11-29)

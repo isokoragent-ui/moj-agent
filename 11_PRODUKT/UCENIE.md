@@ -1,0 +1,13 @@
+# Denník učenia produktu
+
+*Sem agent zapíše každú všeobecnú vec, ktorá vznikne pri práci pre Isokor. Jeden riadok.*
+*Stav: ⏳ čaká na prenos · ✅ prenesené do `SABLONA/` · ✖ nepatrí do produktu (dôvod)*
+
+| Dátum | Čo sme sa naučili / postavili | Odkiaľ | Stav |
+|---|---|---|---|
+| 2026-11-11 | Viac firiem oddelene: jedno miesto s cestami, prepínač `--firma` | `_nastroje/firmy.py` | ⏳ |
+| 2026-11-24 | Z podpísaného dodacieho listu rovno kostra faktúry | `_nastroje/folgeseddel.py` | ⏳ |
+| 2026-11-20 | Agenda s oblasťou a hodinami → raport kr/h podľa oblasti | `_nastroje/agenda.py` | ⏳ |
+| 2026-11-29 | Hranica: agent robí podklady a raporty, dane a uzávierky účtovník | `08_ROZHODNUTIA/2026-11-29_smer_isokor_a_firemny_system.md` | ⏳ |
+| 2026-11-29 | Roly agentov + odovzdávanie cez „→ Rola:“ v AKTUALNE | `00_KODY/ROLE/` | ⏳ (Luk zatiaľ neschválil) |
+| 2026-10-18 | Pasca: „nedá sa kúpiť“ overiť cez `availableForSale`, nie sklad | KÓD #4 | ⏳ |
