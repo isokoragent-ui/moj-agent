@@ -76,3 +76,28 @@ cez AI služby pre vlastné firmy aj pre iných. Prehodnotenie podľa toho, čo 
 Pomer práce: Luk = predaj a vzťahy, agent = výroba. Úzke hrdlo sú Lukove hodiny, nie nástroje.
 Počty: 40 000 NOK/mes. = napr. 4 klienti × 10 000 alebo 10 × 4 000 (cieľ, nie overená cena trhu).
 Odporúčanie agenta: **A ako hlavná (vyššia hodnota, nadväzuje na expanziu Isokoru), B ako rýchly príjem popri.**
+
+---
+
+## Doplnok 2 — celá konzultácia (Lukovo PDF „Zadanie pre agenta“, 9 strán, 29. 11.; v repozitári nie je)
+Luk 29. 11.: **nič nie je rozhodnuté**, hľadá možnosti; viac projektov paralelne je OK, ale **produkty a služby Isokoru sú priorita**.
+
+### Meradlo: Lukova hodinovka (`10_STUDIUM_MAJETOK/08_HODINOVKA.md`)
+Minimum **~1 120 kr/h bez MVA**. Overené Isokor služby: Sandnes ≈ 1 900 kr/h, kamene v balíku 1 333–1 500 kr/h.
+- AI agenti pre firmy, ceny Upwork (zo zadania): 37,96 USD zisku/h → 1 120 kr/h až pri kurze ≥ 29,5 NOK/USD. **Pod hranicou.**
+- Agentúrne ceny: 95,09 USD/h → hranica pri kurze ≥ 11,8 NOK/USD. **Na hrane**, a len pri agentúrnej cene.
+- Kalkulácie zo zadania nerátajú čas na získanie klienta.
+
+### Hodnotenie projektov
+| Projekt | Názor agenta |
+|---|---|
+| Isokor služby (Hytteservice, sklo B2B, sameie, kamene) | **Najrýchlejšie peniaze, nad hranicou hodinovky.** Rozbehnuté leady: Profilco, sklenárske firmy, Halvor, Sunkost. |
+| AI produktový obsah | Samostatne slabší (preplnené). Pre Isokor nutný (fotky, tvrdenia). |
+| AI agenti pre firmy | Jediný AI nápad s reálnym dôkazom: Lukov vlastný systém. Prvý prípad Skredderstuen. Lokálne Agder. |
+| AI persona Fanvue | **Neodporúčam:** 70 % AI tvorcov < 1 000 USD/mes., denný chat, riziko pre meno v malej komunite, koncept s náboženským motívom = riziko nahlásení a rozpor so štúdiom v `10_STUDIUM_MAJETOK`. Agent explicitný obsah ani chaty nerobí. |
+| Etsy/stock, prompty, appka, osobný agent | Odložiť (súhlas so zadaním). |
+
+### Návrh portfólia (max. 3 dráhy)
+1. **Isokor služby = motor príjmu teraz** (agent: ponuky, follow-upy, marketing; Luk: predaj a práca).
+2. **Isokor produkty = rast** (B2B predajcovia, tvrdenia na webe, fotky).
+3. **Jedna AI služba pre firmy = test**, Luk max. ~4 h/týždeň, jedna merateľná úloha, cena ≥ 1 120 kr za Lukovu hodinu. Rozhodnúť po 3 rozhovoroch.
