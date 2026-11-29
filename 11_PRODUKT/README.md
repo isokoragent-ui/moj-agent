@@ -22,7 +22,8 @@ pravidlá bezpečnosti a odovzdávania. Dane a uzávierky robí účtovník (hra
 | `SABLONA/` | samotný produkt (to, čo sa skopíruje novej firme) |
 
 ## ⚠️ Otvorené pred predajom
-- **Základ mozgu je z kurzu** (README: „štartovací mozog“, „lekcia 2.2“). Pred predajom overiť podmienky kurzu —
-  či sa smie jeho obsah (kódy, skilly, hooky) predávať ďalej. Dovtedy do produktu dávať **len naše vlastné časti**
-  (nástroje na faktúry atď., roly, naše schémy a pasce) a základ kurzu len odkazom.
+- **Základ mozgu je z plateného kurzu** (Luk 29. 11.): **používať ho smieme**, je písaný pre kurzistov a má bezpečnostné prvky
+  (strážca tajomstiev, zákaz nebezpečných príkazov, pravidlá). **Či ho smieme predávať / dávať ďalej klientom, zatiaľ nevieme**
+  → overiť v podmienkach kurzu alebo u autora. Dovtedy: do produktu len naše vlastné časti; bezpečnosť v produkte
+  postaviť vlastnú (rovnaký cieľ, vlastný kód a text), alebo klient kúpi kurz a náš produkt sa naň nainštaluje.
 - Zmluva s klientom, zodpovednosť, GDPR (spracovanie údajov klientov firmy) → právnik.
