@@ -19,3 +19,19 @@ Privatpersoner, hytteeiere og bedrifter i Norge som trenger rengjørings- og imp
 
 **Merkevareverdier** (tagy)
 Ærlig produktinformasjon · Praktisk hjelp · Produsert i EU · Lokal service i Agder
+
+## Stav po nastavení (29. 11. 19:37, Luk klikal, agent viedol)
+- ✅ Om: Beskrivelse + Målgruppe = naše texty, publikované · ✅ Viktigste merkevarer (Isokor, Isokor - Skandinavia) · ✅ Selger brukte produkter = Nei
+- ⏸ Merkevareverdier, Stil og estetikk — **zámerne nepublikované** (greenwashing tagy, nedajú sa upraviť)
+- ✅ Frakt, Leveringsland, Betalinger (Shop Pay), Adresse, Returer, Personvern — publikované z politík obchodu
+- Telefón: Luk rozhodne (publikovať / nie)
+- Spolu 11 zo 14 publikovaných
+
+## ⚠️ Politiky obchodu (prečítané cez API 29. 11.)
+- **Vilkår for bruk (Terms) = nevyplnená šablóna** (naposledy 24. 6. 2025): 4× [KOBLING], [MERKNAD TIL FORHANDLER],
+  5× [SETT INN …] (handelsnavn, adresse, telefon, org.nr., MVA), americké „føderale, delstatlige“ súdy, „USA“,
+  a „kjøpene dine bare er til privat bruk … ikke til kommersielt videresalg“ (proti B2B). → v Kunnskapsbase **Avpubliser**,
+  potom opraviť (Luk ručne — konektor nemá právo písať politiky).
+- **Retningslinjer for angrerett:** 30 dní retur ✔; ale „14 dagers angrerett (EU) Ved levering til EU“ — pre Nórsko
+  má byť angrerettloven (14 dní). Opraviť text.
+- **Frakt:** „sendes innen 2 virkedager“, doručenie „4–10 virkedager“, PostNord do pakkeboks → FAQ zjednotiť podľa toho.

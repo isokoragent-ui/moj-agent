@@ -32,13 +32,13 @@ Sett kunden over til oss (menneske) når det gjelder:
 Frakt i hele Norge med PostNord: 99 kr under 400 kr, 49 kr fra 400 kr, gratis fra 700 kr. Alle priser er inkl. mva.
 
 **Hvor lang tid tar leveringen?**
-⚠️ Vi sender vanligvis innen 1 virkedag. Med PostNord tar det som regel 6–10 dager, avhengig av hvor i landet du bor.
+Vi sender innen 2 virkedager etter mottatt betaling. Med PostNord til nærmeste pakkeboks tar det vanligvis 4–10 virkedager. (podľa Frakt politiky obchodu)
 
 **Hvordan kan jeg betale?**
 ⚠️ Kort, Apple Pay / Google Pay, Vipps, PayPal og faktura.
 
 **Kan jeg angre kjøpet?**
-⚠️ Ja, du har 14 dagers angrerett etter angrerettloven. Ta kontakt med oss før du sender varen tilbake, så hjelper vi deg.
+Du kan be om retur innen 30 dager etter at du mottok varen (uåpnet, ubrukt, i originalemballasje). Åpnede rengjøringsprodukter kan av hygieniske årsaker ikke returneres. Kontakt oss på info@isokor-skandinavia.no før du sender noe. (podľa politiky obchodu; EU veta tam treba opraviť na Nórsko)
 
 **Hvor finner jeg sikkerhetsdatablad?**
 På produktsiden til hvert produkt, under sikkerhetsdatablad (SDS).
