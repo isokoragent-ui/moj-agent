@@ -4,7 +4,12 @@
 - **Shopify Inbox** (bezplatná appka Shopify) má **Inbox agenta** — zapína sa voliteľne. Odpovedá zákazníkom sám
   z katalógu, podmienok, Knowledge Base a stránok obchodu (produkty, doprava, vrátenie). Vždy ponúka tlačidlo
   „spojiť s človekom“. Recenzie ~4,6★; hlásené chyby: časové pásmo, odkazy v inom jazyku.
-- Neoverené: či je Inbox v Isokor obchode nainštalovaný; ako dobre agent píše po nórsky.
+- **Stav v Isokor obchode (Lukova snímka 29. 11. 19:01):** Inbox je nainštalovaný; „Tilordne agent til samtaler: Alle samtaler“ je **zapnuté**;
+  chat na webe je však **Inaktiv** — nie je pridaný do témy („Legg til i tema“); „Innhent kundeinformasjon: Pålogging kreves“
+  (zákazník sa musí prihlásiť, inak nezačne chat — Shopify ponúka zbierať meno + e-mail bez prihlásenia); Hurtigsvar: 1;
+  posledných 30 dní 0 rozhovorov. V menu je aj kanál „Agentisk“ (neskúmané).
+- Neoverené: ako dobre agent píše po nórsky; čo je v „Opplæring“.
+- Pasca: pridanie do témy treba neskôr zopakovať aj v „PO SVIATKOCH 2027“.
 
 ## Návrh
 1. **Chat (najprv):** Shopify Inbox + Inbox agent. Agent Iso pripraví:
