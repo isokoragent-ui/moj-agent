@@ -25,3 +25,4 @@ schéma mať — najmä tie pasce.
 - `NOVA_SLUZBA_NA_WEB.md` — nová služba: stránka + produkty + kolekcia + menu cez Shopify API (29. 10. 2026)
 - `ZVEREJNENIE_TEMY.md` — nová/sezónna téma e-shopu von, návrat späť, pasce (17. 11. 2026)
 - `CITANIE_NAHLAS_ANDROID.md` — odpovede agenta čítané nahlas na Androide (Xiaomi), režim „šoférujem“ (2026-11-29)
+- `AI_CHAT_SHOPIFY_INBOX.md` — AI chat na e-shope: persona, Kunnskapsbase, politiky, chat do témy (2026-11-29)
