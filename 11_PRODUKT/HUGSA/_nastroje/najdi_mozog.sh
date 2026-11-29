@@ -1,5 +1,5 @@
 #!/bin/bash
-# Nájde priečinok FIREMNY-MOZOG podľa podpisu .mozog-id — nech je kdekoľvek.
+# Nájde priečinok HUGSA podľa podpisu .mozog-id — nech je kdekoľvek.
 # Použitie:  MOZOG=$(bash _nastroje/najdi_mozog.sh)
 #
 # PREČO: cesta zapísaná natvrdo sa rozbije pri prvom presune priečinka
@@ -14,7 +14,7 @@ tu=$(rozvin "$(dirname "$0")/..")
 [ -f "$tu/.mozog-id" ] && { echo "$tu"; exit 0; }
 
 # 2. obvyklé miesta
-for p in "$HOME/FIREMNY-MOZOG" "$HOME/Documents/FIREMNY-MOZOG" "$HOME/Desktop/FIREMNY-MOZOG"; do
+for p in "$HOME/HUGSA" "$HOME/Documents/HUGSA" "$HOME/Desktop/HUGSA"; do
   [ -f "$p/.mozog-id" ] && { rozvin "$p"; exit 0; }
 done
 
@@ -22,5 +22,5 @@ done
 p=$(find "$HOME" -maxdepth 3 -name ".mozog-id" 2>/dev/null | head -1)
 [ -n "$p" ] && { rozvin "$(dirname "$p")"; exit 0; }
 
-echo "❌ Priečinok FIREMNY-MOZOG sa nenašiel (chýba .mozog-id?)" >&2
+echo "❌ Priečinok HUGSA sa nenašiel (chýba .mozog-id?)" >&2
 exit 1

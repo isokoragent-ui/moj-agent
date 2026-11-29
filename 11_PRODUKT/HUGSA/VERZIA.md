@@ -1,4 +1,4 @@
-# FIREMNÝ MOZOG — verzia 1.0 (návrh)
+# HUGSA — verzia 1.0 (návrh)
 
 **Pripravené 29. 11. 2026.** Prvá verzia pre firmy.
 

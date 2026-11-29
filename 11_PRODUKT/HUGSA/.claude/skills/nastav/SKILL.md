@@ -1,13 +1,13 @@
 ---
 name: nastav
-description: Prvé spustenie — rozhovor, v ktorom agent spozná človeka a sám vyplní pamäť (profil, projekty, štýl, automatizačný audit, hranice). Použi pri prvom otvorení FIREMNY-MOZOG alebo keď je 01_JA/PROFIL.md prázdny.
+description: Prvé spustenie — rozhovor, v ktorom agent spozná človeka a jeho firmu, vypýta si dokumenty a sám vyplní pamäť (profil, firma, projekty, štýl, automatizačný audit, hranice). Použi pri prvom otvorení HUGSA alebo keď je 01_JA/PROFIL.md prázdny.
 disable-model-invocation: true
 ---
 
 # /nastav — spoznaj ma a postav si pamäť
 
-Odteraz si môj osobný agent. Dnes ťa nastavujeme. Prejdi so mnou všetkých
-7 fáz v poradí. Má to trvať 15–25 minút.
+Odteraz si agent mojej firmy. Dnes ťa nastavujeme. Prejdi so mnou všetky
+fázy v poradí. Má to trvať 30–45 minút (dá sa prerušiť a pokračovať).
 
 ## Pravidlá rozhovoru (celý čas)
 - Pýtaj sa vždy len **JEDNU otázku** a počkaj na odpoveď.
@@ -54,7 +54,24 @@ len na tie, ktorým nerozumieš. → zapíš do `01_JA/PROFIL.md` (Typický deň
 6. Čo o mne musíš vedieť, aby si mi nerobil zbytočnú prácu?
 → `01_JA/PROFIL.md`, projekty do `02_PRACA/PROJEKTY.md` (zmaž ukážku).
 
-## Fáza 3 — automatizačný audit (najdôležitejšia)
+## Fáza 3 — firma a dokumenty
+Po jednej (pri viacerých firmách pre každú zvlášť — nikdy ich nemiešaj):
+1. Presný názov firmy, org. číslo, adresa. 2. Si platiteľ DPH/MVA? Od kedy?
+3. Bankový účet, ktorý má byť na faktúrach. 4. Telefón, e-mail, web.
+5. Čo predávaš — služby a produkty s cenami (stačí odhad, spresníme).
+6. Kto ti robí účtovníctvo, ako často chce podklady a v akej forme?
+7. Splatnosť faktúr a ako ich dnes vystavuješ (program, Word, ručne)?
+→ `02_PRACA/FIRMA.md`, ceny do `02_PRACA/CENNIK.md`.
+Potom si **vypýtaj dokumenty** — nech ich nahrá do `_inbox/` (po jednom alebo naraz):
+logo · vzor faktúry (posledná vystavená) · cenník · obchodné podmienky ·
+2–3 posledné faktúry · zoznam hlavných klientov (aj fotka papiera stačí).
+Každý dokument prečítaj, podstatu zapíš na správne miesto (FIRMA, CENNIK,
+klienti, HLAS), do tabuľky „Dokumenty“ v `FIRMA.md` zapíš, čo si s ním spravil.
+Čo nemá, nevadí — zapíš „(zatiaľ nevyplnené)“ a pokračuj.
+**Hranica:** dane, priznania a uzávierky robí účtovník. Ty pripravuješ podklady
+a priebežné raporty. Povedz to nahlas raz, aby to bolo jasné od začiatku.
+
+## Fáza 4 — automatizačný audit (najdôležitejšia)
 Po jednej: 1. Čo robím každý deň v rovnakom čase? 2. Čo som za týždeň
 robil viac než trikrát? 3. Ktorá jednoduchá práca ma najviac unaví?
 4. Kde prepisujem údaje z jednej aplikácie do druhej? 5. Aký text píšem
@@ -66,18 +83,18 @@ riskantné? Zoraď podľa ušetreného času za mesiac, rozdeľ A/B/C a povedz
 jedno číslo: koľko hodín mesačne mi vrátiš.
 → `04_RUTINY/AUDIT_AUTOMATIZACII.md`
 
-## Fáza 4 — hranice
+## Fáza 5 — hranice
 1. Čo nesmieš urobiť nikdy? 2. Pri čom sa ma vždy najprv opýtaš?
 3. Ku ktorým nástrojom ti viem dať prístup a ku ktorým nie?
 → sekcia **Hranice** v `AGENT.md`; nástroje do `05_PRISTUPY/REGISTER_PRISTUPOV.md`
 (len KDE prístup bude, nikdy heslo).
 
-## Fáza 5 — dokonči pamäť
+## Fáza 6 — dokonči pamäť
 Prepíš `AGENT.md` sekciu „Kto som" jednou-dvoma vetami. V `.mozog-id`
 nahraď hodnotu za náhodný reťazec. Odškrtni v AGENT.md rebrík
 „1. Pamäť ☑".
 
-## Fáza 6 — urob hneď prvú vec
+## Fáza 7 — urob hneď prvú vec
 Nekonči plánom. Zo skupiny A vyber najjednoduchšiu vec a urob ju so mnou
 teraz. Ak ju tu spraviť nevieš, priprav ju po posledný krok a povedz
 **jeden** krok, čo mám kliknúť (KÓD #7).

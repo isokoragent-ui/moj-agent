@@ -1,4 +1,4 @@
-# FIREMNÝ MOZOG — pamäť a pravidlá pre AI agenta vašej firmy
+# HUGSA — pamäť a pravidlá pre AI agenta vašej firmy
 
 Toto je pripravená pamäť pre AI agenta tvojej firmy. Namiesto dvoch týždňov
 nastavovania máš od prvej minúty: pravidlá, ktoré vznikli z reálnych chýb,
@@ -12,7 +12,9 @@ Otvor tento priečinok v Claude Code a napíš:
 
     /nastav
 
-Agent sa ťa 15–25 minút pýta — jednu otázku naraz — a sám si vyplní pamäť.
+Agent sa ťa 30–45 minút pýta — jednu otázku naraz — na teba, firmu, služby,
+ceny a účtovníka, vypýta si dokumenty (logo, vzor faktúry, cenník…) a sám
+si vyplní pamäť. Štruktúra je postavená, ty ju len naplníš — a rozširuješ ďalej.
 Nič iné nerob. Ďalší krok ti povie on.
 
 ## Jedna veta, ku ktorej sa vzťahuje všetko vnútri
@@ -42,7 +44,7 @@ potom každý týždeň jedna. Prvé dva týždne budeš pomalší. Potom dvojn�
 
 ## Kde má byť tento priečinok
 
-Kdekoľvek — agent ho nájde podľa podpisu `.mozog-id`. Odporúčanie: `~/FIREMNY-MOZOG`
+Kdekoľvek — agent ho nájde podľa podpisu `.mozog-id`. Odporúčanie: `~/HUGSA`
 (domovský priečinok), **nie Plocha ani Dokumenty**, ak sa ti synchronizujú do
 iCloudu / OneDrive. Pamäť smie ísť do cloudu, ale heslá nikdy — a tie patria
 mimo tohto priečinka, do `~/.config/<nazov>/`.
@@ -53,4 +55,4 @@ Skripty sú v bashi. Claude Code na Windows beží cez Git Bash, takže fungujú
 rovnako. `over.py` potrebuje Python 3 (python.org, zaškrtni „Add to PATH").
 
 ---
-*FIREMNÝ MOZOG · verzia v `VERZIA.md`.*
+*HUGSA · verzia v `VERZIA.md` · dodávateľ v `DODAVATEL.md`.*

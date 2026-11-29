@@ -10,9 +10,9 @@ sa ním dostať nikam.
 | Služba | Čo umožňuje | Kde je prístup | Rozsah | Ako zrušiť |
 |---|---|---|---|---|
 | E-shop (admin) | čítať objednávky, upravovať produkty | Keychain, služba `eshop-admin` | **bez** práva mazať, bez prístupu k platbám | zmeniť heslo v administrácii |
-| Fakturačný nástroj | sťahovať vydané faktúry | `~/.config/firemny-mozog/faktury` | **len čítanie** | zrušiť API kľúč v nastaveniach nástroja |
+| Fakturačný nástroj | sťahovať vydané faktúry | `~/.config/hugsa/faktury` | **len čítanie** | zrušiť API kľúč v nastaveniach nástroja |
 | Instagram | čítať komentáre a správy | Keychain, služba `instagram-asistent` | **vlastný účet asistenta**, nie môj osobný | odobrať účet zo správcov stránky |
-| Úložisko fotiek | nahrávať a sťahovať fotky produktov | `~/.config/firemny-mozog/fotky` | len priečinok `produkty/`, nie celý disk | odobrať zdieľanie priečinka |
+| Úložisko fotiek | nahrávať a sťahovať fotky produktov | `~/.config/hugsa/fotky` | len priečinok `produkty/`, nie celý disk | odobrať zdieľanie priečinka |
 
 ## Nástroje, ku ktorým agent prístup NEMÁ (a nemá ho pýtať)
 

@@ -38,7 +38,7 @@ if grep -qi -- "$HLADAJ" "$REGISTER" 2>/dev/null; then
 else siva "   (v registri nič)"; fi
 echo
 
-zlta "▸ 2. PAMÄŤ AGENTA (celý FIREMNY-MOZOG)"
+zlta "▸ 2. PAMÄŤ AGENTA (celý HUGSA)"
 N=$(grep -ril -- "$HLADAJ" "$MOZOG" 2>/dev/null | grep -vE "$VYNECHAJ" | head -30)
 if [ -n "$N" ]; then echo "$N" | sed 's/^/   📄 /'; NASLO_NIECO=1
 else siva "   (nič)"; fi

@@ -6,7 +6,7 @@
 PREČO: meno a adresa klienta sa písali do každej faktúry a dodacieho listu zvlášť
 → preklepy, rôzne adresy, nevieme povedať „koľko nám kto dlží“. Teraz: klient sa
 zapíše raz, doklady naň odkazujú (klient_id) a história sa dá vytiahnuť jedným príkazom.
-Všeobecné pre ľubovoľnú firmu (cesty v firmy.py) → súčasť 11_PRODUKT.
+Všeobecné pre ľubovoľnú firmu (cesty v firmy.py) → pôjde do produktu HUGSA.
 
 POUŽITIE:
     python3 _nastroje/klienti.py zoznam                      # prehľad + prepíše ZOZNAM_<firma>.md

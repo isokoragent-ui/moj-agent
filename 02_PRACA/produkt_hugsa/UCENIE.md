@@ -1,7 +1,7 @@
 # Denník učenia produktu
 
 *Sem agent zapíše každú všeobecnú vec, ktorá vznikne pri práci pre Isokor. Jeden riadok.*
-*Stav: ⏳ čaká na prenos · ✅ prenesené do `SABLONA/` · ✖ nepatrí do produktu (dôvod)*
+*Stav: ⏳ čaká na prenos · ✅ prenesené do `11_PRODUKT/HUGSA/` · ✖ nepatrí do produktu (dôvod)*
 
 | Dátum | Čo sme sa naučili / postavili | Odkiaľ | Stav |
 |---|---|---|---|
