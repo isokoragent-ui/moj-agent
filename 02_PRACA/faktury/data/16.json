@@ -1,0 +1,26 @@
+{
+  "cislo": 16,
+  "kunde": {
+    "navn": "Audun Olimstad",
+    "adresse": [
+      "Ingebjørgvei 4",
+      "4633 Kristiansand"
+    ]
+  },
+  "klient_id": "audun-olimstad",
+  "fakturadato": "2026-07-14",
+  "forfallsdato": "2026-07-19",
+  "linjer": [
+    {
+      "beskrivelse": "Rengjøring av en gravstein og rette opp et fundament",
+      "pris": 2500,
+      "antall": 1,
+      "mva": 0
+    }
+  ],
+  "referanse": "",
+  "stav": "vystavená",
+  "oblast": "kamene",
+  "mva_registrovana": false,
+  "poznamka": "Prepísaná z papierovej faktúry (fotka od Luka 30. 11. 2026), vystavená vo Worde pred agentom. Bez MVA (pred registráciou 6. 11.). Stav platby neoverený — spárovať s výpisom AS."
+}

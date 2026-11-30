@@ -1,0 +1,68 @@
+{
+  "cislo": 18,
+  "kunde": {
+    "navn": "Lene Øglænd",
+    "adresse": [
+      "Christiesgate 13",
+      "4307 Sandnes"
+    ]
+  },
+  "klient_id": "lene-oglaend",
+  "fakturadato": "2026-10-01",
+  "forfallsdato": "2026-10-05",
+  "linjer": [
+    {
+      "beskrivelse": "Vask av gravstøtter",
+      "pris": 1600,
+      "antall": 4,
+      "mva": 0
+    },
+    {
+      "beskrivelse": "Vask av kant rundt blomsterbed",
+      "pris": 500,
+      "antall": 4,
+      "mva": 0
+    },
+    {
+      "beskrivelse": "Vask av liggende stein",
+      "pris": 800,
+      "antall": 9,
+      "mva": 0
+    },
+    {
+      "beskrivelse": "Vask av skiferheller og avretting",
+      "pris": 50,
+      "antall": 60,
+      "mva": 0
+    },
+    {
+      "beskrivelse": "Skrift påfyll - marmorstøtter",
+      "pris": 2000,
+      "antall": 1,
+      "mva": 0
+    },
+    {
+      "beskrivelse": "Impregnering av marmorstøtter",
+      "pris": 499,
+      "antall": 2,
+      "mva": 0
+    },
+    {
+      "beskrivelse": "Oppretting av gravstein og kantstein - blomsterbed",
+      "pris": 1300,
+      "antall": 3,
+      "mva": 0
+    },
+    {
+      "beskrivelse": "Oppretting av en flat gravstein",
+      "pris": 700,
+      "antall": 4,
+      "mva": 0
+    }
+  ],
+  "referanse": "",
+  "stav": "vystavená",
+  "oblast": "kamene",
+  "mva_registrovana": false,
+  "poznamka": "Prepísaná z papierovej faktúry (fotka od Luka 30. 11. 2026), vystavená vo Worde pred agentom. Bez MVA (pred registráciou 6. 11.). Stav platby neoverený — spárovať s výpisom AS. Na papieri ešte riadok „Oppretting av en kantstein“ 0 × 0 = 0 — vynechaný. Spolu s F19 (rovnaký deň, Sandnes)."
+}
