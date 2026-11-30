@@ -20,6 +20,7 @@ DÁTA  <agenda>/banka/<rok>.json:
           "<zdroj zo zaznamov>"     → výdavok/príjem v agende (pole zdroj, napr. faktura:RVO-924994)
           "regnskapsbilag:<obdobie>"→ bankový poplatok (doklad = regnskapsbilag z banky)
           "vysvetlene:<text>"       → Luk vysvetlil, doklad netreba (napr. prevod medzi účtami)
+    ciastocne: true → pohyb je len časť dokladu (zvyšok zápočtom/inak), suma sa neporovnáva.
     bez par = nespárované → „Treba riešiť“.
 """
 import json, sys
@@ -96,7 +97,9 @@ def main():
             elif par in zaz:
                 z = zaz[par]
                 stav = f"✅ agenda {dt(z['datum'])} {z.get('kto', '')[:30]}"
-                if abs(float(z["suma"]) - abs(sucty[par])) > 0.01:
+                if p.get("ciastocne"):
+                    stav = f"✅ čiastočná úhrada: {z.get('kto', '')[:30]} ({kr(float(z['suma']))})"
+                elif abs(float(z["suma"]) - abs(sucty[par])) > 0.01:
                     stav = f"⚠️ agenda {z.get('kto', '')[:30]} je na {kr(float(z['suma']))}"
             elif par.startswith("regnskapsbilag:"):
                 stav = "✅ regnskapsbilag z banky"
