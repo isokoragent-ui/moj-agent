@@ -1,0 +1,340 @@
+{
+ "ucet": "2907.31.44580",
+ "banka": "Agder Sparebank",
+ "rok": 2026,
+ "poznamka": "Prepísané z papierových výpisov (fotky Luk 30. 11. 2026, fotky sa neukladajú). Dátum = deň zaúčtovania (Bokført). Typy: prijem, vydavok, poplatok, prevod_luk (Luk súkromne *4599 / Lukas Hric), prevod_zivnost (účet živnosti 2938.13.10130), hotovost, ine.",
+ "vypisy": [
+  {
+   "nr": 1,
+   "od": "2026-01-01",
+   "do": "2026-01-31",
+   "zaciatok": 38719.0,
+   "koniec": 1719.0,
+   "pohyby": [
+    {
+     "datum": "2026-01-07",
+     "text": "Til: 2938.13.04599",
+     "von": 25000,
+     "dnu": 0,
+     "ref": "874798",
+     "typ": "prevod_luk",
+     "poznamka": "Na Lukov súkromný účet *4599 — dôvod?"
+    },
+    {
+     "datum": "2026-01-26",
+     "text": "Nettbank til: 2938.13.04599",
+     "von": 12000,
+     "dnu": 0,
+     "ref": "278526",
+     "typ": "prevod_luk",
+     "poznamka": "Na Lukov súkromný účet *4599 — dôvod?"
+    }
+   ]
+  },
+  {
+   "nr": 2,
+   "od": "2026-02-01",
+   "do": "2026-02-28",
+   "zaciatok": 1719.0,
+   "koniec": 362.0,
+   "pohyby": [
+    {
+     "datum": "2026-02-03",
+     "text": "Til: Registerenheten i Brønnøysund",
+     "von": 1354,
+     "dnu": 0,
+     "ref": "580923",
+     "typ": "vydavok"
+    },
+    {
+     "datum": "2026-02-28",
+     "text": "Bankový poplatok: Mobilgiro m/kid",
+     "von": 3,
+     "dnu": 0,
+     "typ": "poplatok",
+     "par": "regnskapsbilag:2026-02"
+    }
+   ]
+  },
+  {
+   "nr": 3,
+   "od": "2026-03-01",
+   "do": "2026-06-30",
+   "zaciatok": 362.0,
+   "koniec": 254.0,
+   "pohyby": [
+    {
+     "datum": "2026-06-06",
+     "text": "Vklad v automate Agder Sparebank Vegårshei",
+     "von": 0,
+     "dnu": 500,
+     "ref": "962141",
+     "typ": "hotovost",
+     "poznamka": "Vklad hotovosti — odkiaľ (Luk súkromne?)"
+    },
+    {
+     "datum": "2026-06-06",
+     "text": "Til: Amili Collection AS",
+     "von": 535,
+     "dnu": 0,
+     "ref": "170964",
+     "typ": "vydavok",
+     "par": "faktura:RVO-924994"
+    },
+    {
+     "datum": "2026-06-30",
+     "text": "Bankový poplatok: Innskudd i automat",
+     "von": 70,
+     "dnu": 0,
+     "typ": "poplatok",
+     "par": "regnskapsbilag:2026-06"
+    },
+    {
+     "datum": "2026-06-30",
+     "text": "Bankový poplatok: Mobilgiro m/kid",
+     "von": 3,
+     "dnu": 0,
+     "typ": "poplatok",
+     "par": "regnskapsbilag:2026-06"
+    }
+   ]
+  },
+  {
+   "nr": 4,
+   "od": "2026-07-01",
+   "do": "2026-07-31",
+   "zaciatok": 254.0,
+   "koniec": 3554.0,
+   "pohyby": [
+    {
+     "datum": "2026-07-20",
+     "text": "Fra: Audun Olimstad",
+     "von": 0,
+     "dnu": 2500,
+     "ref": "5709",
+     "typ": "prijem",
+     "par": "faktura:16"
+    },
+    {
+     "datum": "2026-07-26",
+     "text": "Fra: Svein Oddvar Nordberg",
+     "von": 0,
+     "dnu": 800,
+     "ref": "3715340042",
+     "typ": "prijem",
+     "par": "faktura:17"
+    }
+   ]
+  },
+  {
+   "nr": 5,
+   "od": "2026-08-01",
+   "do": "2026-08-31",
+   "zaciatok": 3554.0,
+   "koniec": 1520.54,
+   "pohyby": [
+    {
+     "datum": "2026-08-07",
+     "text": "Minibank Agder Sparebank Vegårshei (výber hotovosti)",
+     "von": 2000,
+     "dnu": 0,
+     "ref": "62715893",
+     "typ": "hotovost",
+     "poznamka": "Výber hotovosti — na čo (bločky) / Lukovi?"
+    },
+    {
+     "datum": "2026-08-12",
+     "text": "Fra: Lukas Hric",
+     "von": 0,
+     "dnu": 1000,
+     "ref": "3753701920",
+     "typ": "prevod_luk",
+     "poznamka": "Luk vložil do AS — pôžička AS od Luka?"
+    },
+    {
+     "datum": "2026-08-12",
+     "text": "Til: 2821.58.08973",
+     "von": 1800,
+     "dnu": 0,
+     "ref": "3753744151",
+     "typ": "vydavok",
+     "par": "faktura:Dolemomarknaden-1291"
+    },
+    {
+     "datum": "2026-08-25",
+     "text": "Vipps utbetaling 2000001, Vippsnr 1141880",
+     "von": 0,
+     "dnu": 146.39,
+     "ref": "335002993",
+     "typ": "prijem",
+     "poznamka": "Vipps výplata — chýba Vipps zúčtovanie"
+    },
+    {
+     "datum": "2026-08-25",
+     "text": "Vipps utbetaling 2000002, Vippsnr 1141880",
+     "von": 0,
+     "dnu": 623.15,
+     "ref": "335010894",
+     "typ": "prijem",
+     "poznamka": "Vipps výplata — chýba Vipps zúčtovanie"
+    },
+    {
+     "datum": "2026-08-31",
+     "text": "Bankový poplatok: Mobilgiro m/meld",
+     "von": 3,
+     "dnu": 0,
+     "typ": "poplatok",
+     "par": "regnskapsbilag:2026-08"
+    }
+   ]
+  },
+  {
+   "nr": 6,
+   "od": "2026-09-01",
+   "do": "2026-09-30",
+   "zaciatok": 1520.54,
+   "koniec": 4203.2,
+   "pohyby": [
+    {
+     "datum": "2026-09-08",
+     "text": "Vipps utbetaling 2000005, Vippsnr 1141880",
+     "von": 0,
+     "dnu": 292.78,
+     "ref": "340649736",
+     "typ": "prijem",
+     "poznamka": "Vipps výplata — chýba Vipps zúčtovanie"
+    },
+    {
+     "datum": "2026-09-08",
+     "text": "Vipps utbetaling 2000003, Vippsnr 1141880",
+     "von": 0,
+     "dnu": 683.82,
+     "ref": "340670082",
+     "typ": "prijem",
+     "poznamka": "Vipps výplata — chýba Vipps zúčtovanie"
+    },
+    {
+     "datum": "2026-09-08",
+     "text": "Vipps utbetaling 2000004, Vippsnr 1141880",
+     "von": 0,
+     "dnu": 1514.01,
+     "ref": "340656534",
+     "typ": "prijem",
+     "poznamka": "Vipps výplata — chýba Vipps zúčtovanie"
+    },
+    {
+     "datum": "2026-09-18",
+     "text": "Vipps utbetaling 2000001, Vippsnr 1141874",
+     "von": 0,
+     "dnu": 192.05,
+     "ref": "348713007",
+     "typ": "prijem",
+     "poznamka": "Iné Vipps číslo (1141874) — čo je to?"
+    }
+   ]
+  },
+  {
+   "nr": 7,
+   "od": "2026-10-01",
+   "do": "2026-10-31",
+   "zaciatok": 4203.2,
+   "koniec": 2269.59,
+   "pohyby": [
+    {
+     "datum": "2026-10-05",
+     "text": "Fra: Lene Øglænd",
+     "von": 0,
+     "dnu": 10320,
+     "ref": "439222",
+     "typ": "prijem",
+     "par": "faktura:19"
+    },
+    {
+     "datum": "2026-10-05",
+     "text": "Fra: Lene Øglænd",
+     "von": 0,
+     "dnu": 28298,
+     "ref": "437033",
+     "typ": "prijem",
+     "par": "faktura:18"
+    },
+    {
+     "datum": "2026-10-12",
+     "text": "Til: 2938.13.10130",
+     "von": 40000,
+     "dnu": 0,
+     "ref": "3889132173",
+     "typ": "prevod_zivnost",
+     "poznamka": "Na účet živnosti — za čo (faktúra živnosti AS?)"
+    },
+    {
+     "datum": "2026-10-12",
+     "text": "Til: Evry Card Services AS",
+     "von": 353.19,
+     "dnu": 0,
+     "ref": "3889246857",
+     "typ": "vydavok",
+     "poznamka": "Evry Card Services — čo to je?"
+    },
+    {
+     "datum": "2026-10-19",
+     "text": "Karta *2133 17.10 Anthropic Claude Sub",
+     "von": 183.2,
+     "dnu": 0,
+     "typ": "vydavok",
+     "par": "faktura:Anthropic-2245-7476"
+    },
+    {
+     "datum": "2026-10-27",
+     "text": "Vipps utbetaling 2000006, Vippsnr 1141880",
+     "von": 0,
+     "dnu": 146.39,
+     "ref": "370354375",
+     "typ": "prijem",
+     "poznamka": "Vipps výplata — chýba Vipps zúčtovanie"
+    },
+    {
+     "datum": "2026-10-27",
+     "text": "Vipps utbetaling 2000001, Vippsnr 62769",
+     "von": 0,
+     "dnu": 146.39,
+     "ref": "370339663",
+     "typ": "prijem",
+     "poznamka": "Iné Vipps číslo (62769) — čo je to?"
+    },
+    {
+     "datum": "2026-10-27",
+     "text": "Bankový poplatok: Årspris kort (Visa classic debet)",
+     "von": 300,
+     "dnu": 0,
+     "typ": "poplatok",
+     "par": "regnskapsbilag:2026-10"
+    },
+    {
+     "datum": "2026-10-31",
+     "text": "Bankový poplatok: Mobilgiro m/kid",
+     "von": 3,
+     "dnu": 0,
+     "typ": "poplatok",
+     "par": "regnskapsbilag:2026-10"
+    },
+    {
+     "datum": "2026-10-31",
+     "text": "Bankový poplatok: Mobilgiro m/meld",
+     "von": 3,
+     "dnu": 0,
+     "typ": "poplatok",
+     "par": "regnskapsbilag:2026-10"
+    },
+    {
+     "datum": "2026-10-31",
+     "text": "Bankový poplatok: Visa varekjøp",
+     "von": 2,
+     "dnu": 0,
+     "typ": "poplatok",
+     "par": "regnskapsbilag:2026-10"
+    }
+   ]
+  }
+ ]
+}

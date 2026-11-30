@@ -19,3 +19,4 @@
 | 2026-11-29 | Hlas: Claude Code nečíta nahlas; čítanie obrazovky v telefóne funguje s pamäťou agenta; režim „šoférujem“ = krátke odpovede bez tabuliek | `07_SCHEMY/CITANIE_NAHLAS_ANDROID.md` | ⏳ |
 | 2026-11-29 | Pasca: pri ručnom vkladaní do cudzieho rozhrania (nórske názvy) vždy uviesť aj slovenský preklad a po uložení overiť cez API, KDE sa to uložilo | Shopify politiky | ⏳ |
 | 2026-11-29 | AI chat na Shopify (Inbox agent + Kunnskapsbase) s kontrolou tvrdení — kandidát na službu/modul HUGSA | `07_SCHEMY/AI_CHAT_SHOPIFY_INBOX.md` | ⏳ |
+- 2026-11-30 · `_nastroje/banka.py` — výpisy z banky ako JSON + kontrola zostatkov + párovanie pohyb ↔ doklad (faktúra, agenda, regnskapsbilag) → zoznam „treba riešiť“. Všeobecné, pre každú firmu (`--firma`).
