@@ -37,6 +37,18 @@
       "zdroj": "vipps:335010894"
     },
     {
+      "datum": "2026-08-25",
+      "typ": "vydavok",
+      "suma": 52000.0,
+      "mva": 25,
+      "kategoria": "ine",
+      "kto": "Lukas Hric Liten Husservice (živnosť)",
+      "popis": "Faktúra živnosti 528 — Rengjøring tjenester 41 600 + MVA 10 400. Zaplatené 40 000 z účtu AS 12. 10. 2026; zvyšok 12 000 započítaný s Lukovou pôžičkou od AS (Luk 30. 11., účtovníčka vie). Obdobie pred MVA (AS MVA neodpočítava).",
+      "platba": "firemny_ucet",
+      "doklad": true,
+      "zdroj": "faktura:zivnost-528"
+    },
+    {
       "datum": "2026-08-31",
       "typ": "vydavok",
       "suma": 3.0,

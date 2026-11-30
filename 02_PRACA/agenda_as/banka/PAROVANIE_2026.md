@@ -2,14 +2,13 @@
 
 *Generuje `python3 _nastroje/banka.py 2026` z `banka/2026.json` — ručne neupravuj.*
 
-Účet 2907.31.44580 (Agder Sparebank) · výpisy 7 (1. 1.–31. 10.) · pohybov 31 · spárované **28** · treba riešiť **3**
+Účet 2907.31.44580 (Agder Sparebank) · výpisy 7 (1. 1.–31. 10.) · pohybov 31 · spárované **29** · treba riešiť **2**
 
 Zostatky sedia na všetkých výpisoch ✔
 
 ## Treba riešiť
 - 6. 6. **500** — Vklad v automate Agder Sparebank Vegårshei — ❓ Vklad hotovosti — odkiaľ (Luk súkromne?)
 - 7. 8. **−2 000** — Minibank Agder Sparebank Vegårshei (výber hotovosti) — ❓ Výber hotovosti — na čo (bločky) / Lukovi?
-- 12. 10. **−40 000** — Til: 2938.13.10130 — ❓ Úhrada faktúry živnosti → AS na 40 000 (Luk 30. 11.). Faktúru živnosti treba nájsť a zapísať (agenda AS výdavok + faktúry živnosti).
 
 ## Pohyby podľa výpisov
 
@@ -69,7 +68,7 @@ Zostatky sedia na všetkých výpisoch ✔
 |---|---|---:|---|
 | 5. 10. | Fra: Lene Øglænd | 10 320 | ✅ Faktura 19 |
 | 5. 10. | Fra: Lene Øglænd | 28 298 | ✅ Faktura 18 |
-| 12. 10. | Til: 2938.13.10130 | −40 000 | ❓ Úhrada faktúry živnosti → AS na 40 000 (Luk 30. 11.). Faktúru živnosti treba nájsť a zapísať (agenda AS výdavok + faktúry živnosti). |
+| 12. 10. | Til: 2938.13.10130 | −40 000 | ✅ čiastočná úhrada: Lukas Hric Liten Husservice (ž (52 000) |
 | 12. 10. | Til: Evry Card Services AS | −353,19 | ✅ agenda 31. 8. EVRY Card Services AS (Tieto) |
 | 19. 10. | Karta *2133 17.10 Anthropic Claude Sub | −183,20 | ✅ agenda 17. 10. Anthropic Ireland |
 | 27. 10. | Vipps utbetaling 2000006, Vippsnr 1141880 | 146,39 | ✅ agenda 27. 10. Vipps |

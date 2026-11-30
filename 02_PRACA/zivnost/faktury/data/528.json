@@ -1,0 +1,23 @@
+{
+  "cislo": 528,
+  "kunde": {
+    "navn": "Isokor-Skandinavia AS",
+    "adresse": [
+      "Nærestadveien 1",
+      "4985 Vegårshei"
+    ]
+  },
+  "fakturadato": "2026-08-25",
+  "forfallsdato": "2026-08-30",
+  "linjer": [
+    {
+      "beskrivelse": "Rengjøring tjenester",
+      "pris": 41600,
+      "antall": 1,
+      "mva": 25
+    }
+  ],
+  "referanse": "",
+  "stav": "vystavená",
+  "poznamka": "Prepísaná z PDF (Luk 30. 11. 2026), vystavená mimo agenta. Na účet živnosti prišlo 40 000 z AS 12. 10. 2026; zvyšok 12 000 sa podľa Luka započíta s jeho pôžičkou od AS (účtovníčka o tom vie)."
+}

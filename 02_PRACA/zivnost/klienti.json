@@ -1,6 +1,21 @@
 {
   "klienti": [
     {
+      "id": "isokor-skandinavia-as",
+      "navn": "Isokor-Skandinavia AS",
+      "adresse": [
+        "Nærestadveien 1",
+        "4985 Vegårshei"
+      ],
+      "orgnr": "",
+      "kontakt": "",
+      "epost": "",
+      "telefon": "",
+      "typ": "",
+      "poznamka": "Doplnené z dokladu (faktúra 528).",
+      "od": "2026-08-25"
+    },
+    {
       "id": "stranna-bygg-as",
       "navn": "Stranna bygg AS",
       "adresse": [
