@@ -2,7 +2,7 @@
  "ucet": "2907.31.44580",
  "banka": "Agder Sparebank",
  "rok": 2026,
- "poznamka": "Prepísané z papierových výpisov (fotky Luk 30. 11. 2026, fotky sa neukladajú). Dátum = deň zaúčtovania (Bokført). Typy: prijem, vydavok, poplatok, prevod_luk (Luk súkromne *4599 / Lukas Hric), prevod_zivnost (účet živnosti 2938.13.10130), hotovost, ine.",
+ "poznamka": "Prepísané z papierových výpisov (fotky Luk 30. 11. 2026, fotky sa neukladajú). Dátum = deň zaúčtovania (Bokført). Typy: prijem, vydavok, poplatok, prevod_luk (Luk súkromne *4599 / Lukas Hric), prevod_zivnost (účet živnosti 2938.13.10130), hotovost, ine. Pôžička Lukovi: von 37 000 (jan), späť 1 000 (aug) → Luk dlhuje AS 36 000 (stav k 31. 10.), vráti do konca 2026.",
  "vypisy": [
   {
    "nr": 1,
@@ -18,7 +18,8 @@
      "dnu": 0,
      "ref": "874798",
      "typ": "prevod_luk",
-     "poznamka": "Na Lukov súkromný účet *4599 — dôvod?"
+     "poznamka": "Na Lukov súkromný účet *4599 — dôvod?",
+     "par": "vysvetlene:pôžička Lukovi z AS — Luk vráti do konca 2026 (Luk 30. 11.)"
     },
     {
      "datum": "2026-01-26",
@@ -27,7 +28,8 @@
      "dnu": 0,
      "ref": "278526",
      "typ": "prevod_luk",
-     "poznamka": "Na Lukov súkromný účet *4599 — dôvod?"
+     "poznamka": "Na Lukov súkromný účet *4599 — dôvod?",
+     "par": "vysvetlene:pôžička Lukovi z AS — Luk vráti do konca 2026 (Luk 30. 11.)"
     }
    ]
   },
@@ -44,7 +46,8 @@
      "von": 1354,
      "dnu": 0,
      "ref": "580923",
-     "typ": "vydavok"
+     "typ": "vydavok",
+     "par": "brreg:580923"
     },
     {
      "datum": "2026-02-28",
@@ -149,7 +152,8 @@
      "dnu": 1000,
      "ref": "3753701920",
      "typ": "prevod_luk",
-     "poznamka": "Luk vložil do AS — pôžička AS od Luka?"
+     "poznamka": "Luk vložil do AS — pôžička AS od Luka?",
+     "par": "vysvetlene:Luk vracia pôžičku do AS (Luk 30. 11.)"
     },
     {
      "datum": "2026-08-12",
@@ -167,7 +171,7 @@
      "dnu": 146.39,
      "ref": "335002993",
      "typ": "prijem",
-     "poznamka": "Vipps výplata — chýba Vipps zúčtovanie"
+     "par": "vipps:335002993"
     },
     {
      "datum": "2026-08-25",
@@ -176,7 +180,7 @@
      "dnu": 623.15,
      "ref": "335010894",
      "typ": "prijem",
-     "poznamka": "Vipps výplata — chýba Vipps zúčtovanie"
+     "par": "vipps:335010894"
     },
     {
      "datum": "2026-08-31",
@@ -202,7 +206,7 @@
      "dnu": 292.78,
      "ref": "340649736",
      "typ": "prijem",
-     "poznamka": "Vipps výplata — chýba Vipps zúčtovanie"
+     "par": "vipps:340649736"
     },
     {
      "datum": "2026-09-08",
@@ -211,7 +215,7 @@
      "dnu": 683.82,
      "ref": "340670082",
      "typ": "prijem",
-     "poznamka": "Vipps výplata — chýba Vipps zúčtovanie"
+     "par": "vipps:340670082"
     },
     {
      "datum": "2026-09-08",
@@ -220,7 +224,7 @@
      "dnu": 1514.01,
      "ref": "340656534",
      "typ": "prijem",
-     "poznamka": "Vipps výplata — chýba Vipps zúčtovanie"
+     "par": "vipps:340656534"
     },
     {
      "datum": "2026-09-18",
@@ -229,7 +233,7 @@
      "dnu": 192.05,
      "ref": "348713007",
      "typ": "prijem",
-     "poznamka": "Iné Vipps číslo (1141874) — čo je to?"
+     "par": "vipps:348713007"
     }
    ]
   },
@@ -265,7 +269,7 @@
      "dnu": 0,
      "ref": "3889132173",
      "typ": "prevod_zivnost",
-     "poznamka": "Na účet živnosti — za čo (faktúra živnosti AS?)"
+     "poznamka": "Úhrada faktúry živnosti → AS na 40 000 (Luk 30. 11.). Faktúru živnosti treba nájsť a zapísať (agenda AS výdavok + faktúry živnosti)."
     },
     {
      "datum": "2026-10-12",
@@ -274,7 +278,7 @@
      "dnu": 0,
      "ref": "3889246857",
      "typ": "vydavok",
-     "poznamka": "Evry Card Services — čo to je?"
+     "par": "faktura:Evry-7648558"
     },
     {
      "datum": "2026-10-19",
@@ -291,7 +295,7 @@
      "dnu": 146.39,
      "ref": "370354375",
      "typ": "prijem",
-     "poznamka": "Vipps výplata — chýba Vipps zúčtovanie"
+     "par": "vipps:370354375"
     },
     {
      "datum": "2026-10-27",
@@ -300,7 +304,7 @@
      "dnu": 146.39,
      "ref": "370339663",
      "typ": "prijem",
-     "poznamka": "Iné Vipps číslo (62769) — čo je to?"
+     "par": "vipps:370339663"
     },
     {
      "datum": "2026-10-27",
