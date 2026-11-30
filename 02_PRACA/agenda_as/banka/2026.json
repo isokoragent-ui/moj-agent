@@ -2,7 +2,7 @@
  "ucet": "2907.31.44580",
  "banka": "Agder Sparebank",
  "rok": 2026,
- "poznamka": "Prepísané z papierových výpisov (fotky Luk 30. 11. 2026, fotky sa neukladajú). Dátum = deň zaúčtovania (Bokført). Typy: prijem, vydavok, poplatok, prevod_luk (Luk súkromne *4599 / Lukas Hric), prevod_zivnost (účet živnosti 2938.13.10130), hotovost, ine. Pôžička Lukovi: von 37 000 (jan), späť 1 000 (aug) → 36 000; zápočet so zvyškom faktúry živnosti 528 (12 000) → Luk dlhuje AS 24 000 (stav k 31. 10., podľa Luka 30. 11.).",
+ "poznamka": "Prepísané z papierových výpisov (fotky Luk 30. 11. 2026, fotky sa neukladajú). Dátum = deň zaúčtovania (Bokført). Typy: prijem, vydavok, poplatok, prevod_luk (Luk súkromne *4599 / Lukas Hric), prevod_zivnost (účet živnosti 2938.13.10130), hotovost, ine. Pôžička Lukovi (Luk 30. 11.): von 37 000 (jan) + 2 000 hotovosť (7. 8.) − 500 vklad hotovosti (6. 6.) − 1 000 (12. 8.) − 12 000 zápočet so zvyškom faktúry živnosti 528 → Luk dlhuje AS 25 500 (stav k 31. 10.). Vráti do konca 2026.",
  "vypisy": [
   {
    "nr": 1,
@@ -72,8 +72,8 @@
      "von": 0,
      "dnu": 500,
      "ref": "962141",
-     "typ": "hotovost",
-     "poznamka": "Vklad hotovosti — odkiaľ (Luk súkromne?)"
+     "typ": "prevod_luk",
+     "par": "vysvetlene:Luk vložil hotovosť — vrátenie pôžičky (Luk 30. 11.)"
     },
     {
      "datum": "2026-06-06",
@@ -142,8 +142,8 @@
      "von": 2000,
      "dnu": 0,
      "ref": "62715893",
-     "typ": "hotovost",
-     "poznamka": "Výber hotovosti — na čo (bločky) / Lukovi?"
+     "typ": "prevod_luk",
+     "par": "vysvetlene:hotovosť pre Luka — pripočítané k pôžičke (Luk 30. 11.)"
     },
     {
      "datum": "2026-08-12",

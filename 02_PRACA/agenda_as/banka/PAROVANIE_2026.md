@@ -2,13 +2,12 @@
 
 *Generuje `python3 _nastroje/banka.py 2026` z `banka/2026.json` — ručne neupravuj.*
 
-Účet 2907.31.44580 (Agder Sparebank) · výpisy 7 (1. 1.–31. 10.) · pohybov 31 · spárované **29** · treba riešiť **2**
+Účet 2907.31.44580 (Agder Sparebank) · výpisy 7 (1. 1.–31. 10.) · pohybov 31 · spárované **31** · treba riešiť **0**
 
 Zostatky sedia na všetkých výpisoch ✔
 
 ## Treba riešiť
-- 6. 6. **500** — Vklad v automate Agder Sparebank Vegårshei — ❓ Vklad hotovosti — odkiaľ (Luk súkromne?)
-- 7. 8. **−2 000** — Minibank Agder Sparebank Vegårshei (výber hotovosti) — ❓ Výber hotovosti — na čo (bločky) / Lukovi?
+- nič ✔
 
 ## Pohyby podľa výpisov
 
@@ -30,7 +29,7 @@ Zostatky sedia na všetkých výpisoch ✔
 
 | Dátum | Pohyb | Suma | Doklad |
 |---|---|---:|---|
-| 6. 6. | Vklad v automate Agder Sparebank Vegårshei | 500 | ❓ Vklad hotovosti — odkiaľ (Luk súkromne?) |
+| 6. 6. | Vklad v automate Agder Sparebank Vegårshei | 500 | ✅ Luk vložil hotovosť — vrátenie pôžičky (Luk 30. 11.) |
 | 6. 6. | Til: Amili Collection AS | −535 | ✅ agenda 27. 4. RVO – Fondet for regionale ver |
 | 30. 6. | Bankový poplatok: Innskudd i automat | −70 | ✅ agenda 30. 6. Agder Sparebank |
 | 30. 6. | Bankový poplatok: Mobilgiro m/kid | −3 | ✅ agenda 30. 6. Agder Sparebank |
@@ -46,7 +45,7 @@ Zostatky sedia na všetkých výpisoch ✔
 
 | Dátum | Pohyb | Suma | Doklad |
 |---|---|---:|---|
-| 7. 8. | Minibank Agder Sparebank Vegårshei (výber hotovosti) | −2 000 | ❓ Výber hotovosti — na čo (bločky) / Lukovi? |
+| 7. 8. | Minibank Agder Sparebank Vegårshei (výber hotovosti) | −2 000 | ✅ hotovosť pre Luka — pripočítané k pôžičke (Luk 30. 11.) |
 | 12. 8. | Fra: Lukas Hric | 1 000 | ✅ Luk vracia pôžičku do AS (Luk 30. 11.) |
 | 12. 8. | Til: 2821.58.08973 | −1 800 | ✅ agenda 4. 8. Dølemomarknaden |
 | 25. 8. | Vipps utbetaling 2000001, Vippsnr 1141880 | 146,39 | ✅ agenda 25. 8. Vipps |
