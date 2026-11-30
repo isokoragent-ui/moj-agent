@@ -55,3 +55,4 @@ Príjmy a výdavky bez MVA, **výsledok**, MVA na odvod, km · porovnanie s pred
 - `python3 _nastroje/banka.py 2026` → overí, že zostatky sedia (začiatok + pohyby = koniec), a spáruje každý pohyb s dokladom → `banka/PAROVANIE_<rok>.md` so zoznamom **Treba riešiť**.
 - Pole `par`: `faktura:<č.>` (naša faktúra), `zdroj` záznamu v agende (napr. `faktura:RVO-924994`), `regnskapsbilag:<mesiac>` (bankové poplatky — sú aj v agende ako `poplatky`), `vysvetlene:<text>` (Luk vysvetlil, napr. prevod).
 - Pasca: na výpise sa líši **Rentedato** a **Bokført** — zapisuje sa Bokført.
+- **E-shop pred 6. 11. 2026 = príjem živnosti** (výplaty Shopify šli na účet živnosti); výplatný účet Shopify prepnutý na AS 10. 11. 2026 (prvá výplata na AS po 14. 11.). Do agendy AS sa e-shop berie až od 6. 11. (Luk 30. 11.).
