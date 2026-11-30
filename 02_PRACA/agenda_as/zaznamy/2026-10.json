@@ -13,6 +13,30 @@
       "zdroj": "faktura:Anthropic-2245-7476"
     },
     {
+      "datum": "2026-10-27",
+      "typ": "prijem",
+      "suma": 146.39,
+      "mva": 0,
+      "kanal": "obchod",
+      "kto": "Vipps",
+      "popis": "Predaj produktov cez Vipps (Luk 30. 11.) — Vipps utbetaling 2000006, Vippsnr 1141880. Suma = výplata z Vipps na účet (po poplatku Vipps); podrobné zúčtovanie je vo Vipps portáli. Obdobie pred MVA.",
+      "platba": "firemny_ucet",
+      "doklad": false,
+      "zdroj": "vipps:370354375"
+    },
+    {
+      "datum": "2026-10-27",
+      "typ": "prijem",
+      "suma": 146.39,
+      "mva": 0,
+      "kanal": "obchod",
+      "kto": "Vipps",
+      "popis": "Predaj produktov cez Vipps (Luk 30. 11.) — Vipps utbetaling 2000001, Vippsnr 62769. Suma = výplata z Vipps na účet (po poplatku Vipps); podrobné zúčtovanie je vo Vipps portáli. Obdobie pred MVA.",
+      "platba": "firemny_ucet",
+      "doklad": false,
+      "zdroj": "vipps:370339663"
+    },
+    {
       "datum": "2026-10-31",
       "typ": "vydavok",
       "suma": 308.0,

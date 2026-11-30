@@ -1,0 +1,52 @@
+{
+  "zaznamy": [
+    {
+      "datum": "2026-09-08",
+      "typ": "prijem",
+      "suma": 292.78,
+      "mva": 0,
+      "kanal": "obchod",
+      "kto": "Vipps",
+      "popis": "Predaj produktov cez Vipps (Luk 30. 11.) — Vipps utbetaling 2000005, Vippsnr 1141880. Suma = výplata z Vipps na účet (po poplatku Vipps); podrobné zúčtovanie je vo Vipps portáli. Obdobie pred MVA.",
+      "platba": "firemny_ucet",
+      "doklad": false,
+      "zdroj": "vipps:340649736"
+    },
+    {
+      "datum": "2026-09-08",
+      "typ": "prijem",
+      "suma": 683.82,
+      "mva": 0,
+      "kanal": "obchod",
+      "kto": "Vipps",
+      "popis": "Predaj produktov cez Vipps (Luk 30. 11.) — Vipps utbetaling 2000003, Vippsnr 1141880. Suma = výplata z Vipps na účet (po poplatku Vipps); podrobné zúčtovanie je vo Vipps portáli. Obdobie pred MVA.",
+      "platba": "firemny_ucet",
+      "doklad": false,
+      "zdroj": "vipps:340670082"
+    },
+    {
+      "datum": "2026-09-08",
+      "typ": "prijem",
+      "suma": 1514.01,
+      "mva": 0,
+      "kanal": "obchod",
+      "kto": "Vipps",
+      "popis": "Predaj produktov cez Vipps (Luk 30. 11.) — Vipps utbetaling 2000004, Vippsnr 1141880. Suma = výplata z Vipps na účet (po poplatku Vipps); podrobné zúčtovanie je vo Vipps portáli. Obdobie pred MVA.",
+      "platba": "firemny_ucet",
+      "doklad": false,
+      "zdroj": "vipps:340656534"
+    },
+    {
+      "datum": "2026-09-18",
+      "typ": "prijem",
+      "suma": 192.05,
+      "mva": 0,
+      "kanal": "obchod",
+      "kto": "Vipps",
+      "popis": "Predaj produktov cez Vipps (Luk 30. 11.) — Vipps utbetaling 2000001, Vippsnr 1141874. Suma = výplata z Vipps na účet (po poplatku Vipps); podrobné zúčtovanie je vo Vipps portáli. Obdobie pred MVA.",
+      "platba": "firemny_ucet",
+      "doklad": false,
+      "zdroj": "vipps:348713007"
+    }
+  ]
+}

@@ -1,6 +1,18 @@
 {
   "zaznamy": [
     {
+      "datum": "2026-02-03",
+      "typ": "vydavok",
+      "suma": 1354.0,
+      "mva": 0,
+      "kategoria": "ine",
+      "kto": "Brønnøysundregistrene",
+      "popis": "Poplatok za zmenu názvu firmy (zmena v 2025, zaplatené 3. 2. 2026). Doklad je z roku 2025 (Luk 30. 11.). Obdobie pred MVA.",
+      "platba": "firemny_ucet",
+      "doklad": true,
+      "zdroj": "brreg:580923"
+    },
+    {
       "datum": "2026-02-28",
       "typ": "vydavok",
       "suma": 3.0,

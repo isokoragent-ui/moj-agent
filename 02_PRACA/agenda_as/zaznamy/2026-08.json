@@ -13,6 +13,30 @@
       "zdroj": "faktura:Dolemomarknaden-1291"
     },
     {
+      "datum": "2026-08-25",
+      "typ": "prijem",
+      "suma": 146.39,
+      "mva": 0,
+      "kanal": "obchod",
+      "kto": "Vipps",
+      "popis": "Predaj produktov cez Vipps (Luk 30. 11.) — Vipps utbetaling 2000001, Vippsnr 1141880. Suma = výplata z Vipps na účet (po poplatku Vipps); podrobné zúčtovanie je vo Vipps portáli. Obdobie pred MVA.",
+      "platba": "firemny_ucet",
+      "doklad": false,
+      "zdroj": "vipps:335002993"
+    },
+    {
+      "datum": "2026-08-25",
+      "typ": "prijem",
+      "suma": 623.15,
+      "mva": 0,
+      "kanal": "obchod",
+      "kto": "Vipps",
+      "popis": "Predaj produktov cez Vipps (Luk 30. 11.) — Vipps utbetaling 2000002, Vippsnr 1141880. Suma = výplata z Vipps na účet (po poplatku Vipps); podrobné zúčtovanie je vo Vipps portáli. Obdobie pred MVA.",
+      "platba": "firemny_ucet",
+      "doklad": false,
+      "zdroj": "vipps:335010894"
+    },
+    {
       "datum": "2026-08-31",
       "typ": "vydavok",
       "suma": 3.0,
@@ -23,6 +47,18 @@
       "platba": "firemny_ucet",
       "doklad": true,
       "zdroj": "regnskapsbilag:2026-08"
+    },
+    {
+      "datum": "2026-08-31",
+      "typ": "vydavok",
+      "suma": 353.19,
+      "mva": 25,
+      "kategoria": "ine",
+      "kto": "EVRY Card Services AS (Tieto)",
+      "popis": "Faktúra 7648558 — HMS-kort (Renholdskort) 139,10 + doprava 90,65 + šnúrka s držiakom 22 + fakturačný poplatok 30,80; bez MVA 282,55, MVA 70,64. Splatné 30. 9., zaplatené 12. 10. 2026. Obdobie pred MVA (MVA sa neodpočítava).",
+      "platba": "firemny_ucet",
+      "doklad": true,
+      "zdroj": "faktura:Evry-7648558"
     }
   ]
 }
