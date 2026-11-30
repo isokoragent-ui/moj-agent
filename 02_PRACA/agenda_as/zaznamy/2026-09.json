@@ -43,7 +43,7 @@
       "mva": 0,
       "kanal": "obchod",
       "kto": "Vipps",
-      "popis": "Predaj produktov cez Vipps (Luk 30. 11.) — Vipps utbetaling 2000001, Vippsnr 1141874. Suma = výplata z Vipps na účet (po poplatku Vipps); podrobné zúčtovanie je vo Vipps portáli. Obdobie pred MVA.",
+      "popis": "Objednávka z e-shopu (Shopify) zaplatená cez Vipps (Vippsnr 1141874) — patrí AS (Luk 30. 11.). Výplata 192,05 = objednávka 199 po poplatku Vipps 6,95. Obdobie pred MVA.",
       "platba": "firemny_ucet",
       "doklad": false,
       "zdroj": "vipps:348713007"
