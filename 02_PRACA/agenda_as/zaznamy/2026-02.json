@@ -1,0 +1,16 @@
+{
+  "zaznamy": [
+    {
+      "datum": "2026-02-28",
+      "typ": "vydavok",
+      "suma": 3.0,
+      "mva": 0,
+      "kategoria": "poplatky",
+      "kto": "Agder Sparebank",
+      "popis": "Bankové poplatky za 2026-02 — Mobilgiro m/kid. Doklad = regnskapsbilag z banky (papier). Obdobie pred MVA.",
+      "platba": "firemny_ucet",
+      "doklad": true,
+      "zdroj": "regnskapsbilag:2026-02"
+    }
+  ]
+}

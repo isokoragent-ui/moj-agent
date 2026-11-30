@@ -11,6 +11,18 @@
       "platba": "firemna_karta",
       "doklad": true,
       "zdroj": "faktura:Anthropic-2245-7476"
+    },
+    {
+      "datum": "2026-10-31",
+      "typ": "vydavok",
+      "suma": 308.0,
+      "mva": 0,
+      "kategoria": "poplatky",
+      "kto": "Agder Sparebank",
+      "popis": "Bankové poplatky za 2026-10 — Årspris kort 300 + Mobilgiro m/kid 3 + Mobilgiro m/meld 3 + Visa varekjøp 2. Doklad = regnskapsbilag z banky (papier). Obdobie pred MVA.",
+      "platba": "firemny_ucet",
+      "doklad": true,
+      "zdroj": "regnskapsbilag:2026-10"
     }
   ]
 }

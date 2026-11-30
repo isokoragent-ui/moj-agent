@@ -49,3 +49,9 @@ Príjmy a výdavky bez MVA, **výsledok**, MVA na odvod, km · porovnanie s pred
 - K príjmu v agende **aj k faktúre** (`02_PRACA/faktury/data/<č>.json`, najvyššia úroveň) sa dajú pridať 2 nepovinné polia: `oblast` (zoznam v `nastavenie.json` → `oblasti`) a `hodiny` (spolu práca + cesta, všetci ľudia).
 - Raport týždeň/mesiac/prehľad potom ukáže **„Príjmy podľa oblasti“ so zárobkom na hodinu** a porovná ho s hranicou `hranica_kr_h` (1 119 kr/h bez MVA, `10_STUDIUM_MAJETOK/08_HODINOVKA.md`).
 - Platí rovnako pre živnosť (`--firma zivnost`). Agent sa pri zápise príjmu zo služby spýta na oblasť a hodiny, ak ich Luk nepovie.
+
+## Banka — výpisy a párovanie (od 2026-11-30)
+- Výpisy z účtu AS (Agder Sparebank 2907.31.44580) sa prepisujú do `banka/<rok>.json` (fotky sa neukladajú).
+- `python3 _nastroje/banka.py 2026` → overí, že zostatky sedia (začiatok + pohyby = koniec), a spáruje každý pohyb s dokladom → `banka/PAROVANIE_<rok>.md` so zoznamom **Treba riešiť**.
+- Pole `par`: `faktura:<č.>` (naša faktúra), `zdroj` záznamu v agende (napr. `faktura:RVO-924994`), `regnskapsbilag:<mesiac>` (bankové poplatky — sú aj v agende ako `poplatky`), `vysvetlene:<text>` (Luk vysvetlil, napr. prevod).
+- Pasca: na výpise sa líši **Rentedato** a **Bokført** — zapisuje sa Bokført.

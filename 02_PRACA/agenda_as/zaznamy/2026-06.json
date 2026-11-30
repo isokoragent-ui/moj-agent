@@ -1,0 +1,16 @@
+{
+  "zaznamy": [
+    {
+      "datum": "2026-06-30",
+      "typ": "vydavok",
+      "suma": 73.0,
+      "mva": 0,
+      "kategoria": "poplatky",
+      "kto": "Agder Sparebank",
+      "popis": "Bankové poplatky za 2026-06 — Innskudd i automat 70 + Mobilgiro m/kid 3 (obdobie 1. 3.–30. 6.). Doklad = regnskapsbilag z banky (papier). Obdobie pred MVA.",
+      "platba": "firemny_ucet",
+      "doklad": true,
+      "zdroj": "regnskapsbilag:2026-06"
+    }
+  ]
+}
