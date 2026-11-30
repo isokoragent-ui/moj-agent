@@ -31,7 +31,7 @@
       "mva": 0,
       "kanal": "obchod",
       "kto": "Vipps",
-      "popis": "Predaj produktov cez Vipps (Luk 30. 11.) — Vipps utbetaling 2000001, Vippsnr 62769. Suma = výplata z Vipps na účet (po poplatku Vipps); podrobné zúčtovanie je vo Vipps portáli. Obdobie pred MVA.",
+      "popis": "Predaj na trhu Boligmesse cez Vipps (Vippsnr 62769) — patrí AS (Luk 30. 11.). Výplata 146,39 = predaj 149 po poplatku Vipps 2,61 (odhad podľa sadzby). Obdobie pred MVA.",
       "platba": "firemny_ucet",
       "doklad": false,
       "zdroj": "vipps:370339663"
