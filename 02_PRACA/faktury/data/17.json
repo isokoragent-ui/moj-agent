@@ -1,0 +1,26 @@
+{
+  "cislo": 17,
+  "kunde": {
+    "navn": "Svein Nordberg",
+    "adresse": [
+      "Saghølveien 10",
+      "4985 Vegårshei"
+    ]
+  },
+  "klient_id": "svein-nordberg",
+  "fakturadato": "2026-07-24",
+  "forfallsdato": "2026-07-29",
+  "linjer": [
+    {
+      "beskrivelse": "Rette opp et fundament og gravstein",
+      "pris": 800,
+      "antall": 1,
+      "mva": 0
+    }
+  ],
+  "referanse": "",
+  "stav": "vystavená",
+  "oblast": "kamene",
+  "mva_registrovana": false,
+  "poznamka": "Prepísaná z papierovej faktúry (fotka od Luka 30. 11. 2026), vystavená vo Worde pred agentom. Bez MVA (pred registráciou 6. 11.). Stav platby neoverený — spárovať s výpisom AS."
+}
