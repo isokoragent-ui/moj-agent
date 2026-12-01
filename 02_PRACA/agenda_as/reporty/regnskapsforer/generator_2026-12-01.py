@@ -132,6 +132,9 @@ KOST_NO = {
     "blocek:NorEngros-45140100345485": "Pappkrus, servietter, tørkepapir – butikk Myra (NorEngros)",
     "blocek:JULA-63307-472323": "2 hyller + kaffetrakter – butikk/verksted Myra (JULA)",
     "faktura:PostNord-4253856": "Frakt PostNord",
+    "faktura:PostNord-4258483": "Frakt PostNord",
+    "faktura:PostNord-4271469": "Frakt PostNord",
+    "faktura:PostNord-4271491": "Frakt PostNord",
 }
 BETALING = {"firemny_ucet": "Bankkonto AS", "firemna_karta": "Kort AS", "sukromne": "Privat (utlegg)",
             "zaplatila_druha_firma": "Kort ENK (Visa *6155)"}
