@@ -27,6 +27,7 @@
 | `ukens_kjoleskapsrens_karusell_1–6.jpg` 1080×1350 | návod „Slik vasker du kjøleskapet" (ut) |
 | `ukens_kjoleskapsrens_reel_9x16.mp4` 14,9 s, pôvodná melódia z Lukovho videa | Reels, TikTok, YouTube Shorts (po) |
 | `materialy/video_original_Luk.mp4` | Lukov originál (15 s) |
+| `Kampanjeplan_Ukens_produkt_Kjoleskapsrens_NO.pdf` | **celý plán po nórsky pre kolegyňu** (7 strán; zdroj `dokument/kampanje_no.html`) |
 
 Reel = Lukovo video (0–11,9 s) s nórskymi titulkami → záverečná karta s cenou (3,4 s). **Zvuk = pôvodná melódia z videa** (Luk 1. 12.; spúšťač `--povodny-zvuk`). Koniec originálu (fľaša „FRIDGE CLEANER" so starou anglickou etiketou) som vystrihol — na webe a v grafikách je nórska etiketa „Kjøleskapsrens".
 Zdroj grafík: `02_PRACA/grafika/zdroj/ukens_produkt/` (šablóna pre každý týždeň).
