@@ -1,0 +1,186 @@
+# Ukens produkt č. 1 — Isokor Kjøleskapsrens · ne 6. 12. – pi 11. 12. 2026
+
+*Pripravil agent 1. 12. 2026 (ut) · okno „Ukens produkt" · stav: 📝 **čaká na Lukovo „áno"** — nič nie je naplánované ani zverejnené, zľava nie je vytvorená.*
+*Postup, ako to beží každý týždeň → `07_SCHEMY/UKENS_PRODUKT.md`*
+
+## Produkt (overené cez Shopify API 1. 12.)
+- **Isokor Kjøleskapsrens 500 ml** · https://isokor-skandinavia.no/products/isokor-kjoleskapsrens · `gid://shopify/Product/8399558049971`
+- Cena 149 kr → **−20 % = 119,20 kr** · sklad **20 ks** · doprava podľa výšky objednávky (pod 400 kr = 99 kr)
+- Bezpečnostný list: zmes **nie je klasifikovaná ako nebezpečná** (bez piktogramov) → „egnet der maten står" smieme.
+- Kjøkkenpakken (349 kr s dopravou, obsahuje aj túto fľašu) ostáva bez zľavy — v e-maile ako P.S. (vyššia objednávka).
+
+## Zľava — ako (návrh agenta)
+**Automatická zľava 20 %, bez kódu**, len na tento produkt, sama sa zapne a vypne:
+- `discountAutomaticBasicCreate` · názov „Ukens produkt – Kjøleskapsrens −20 %"
+- začiatok **ne 6. 12. 00:00 Oslo** (`2026-12-05T23:00:00Z`) · koniec **pi 11. 12. 23:59 Oslo** (`2026-12-11T22:59:59Z`)
+- `customerGets`: produkt 8399558049971, percentage 0.2 · nekombinovať s inými zľavami
+- Prečo automatická a nie preškrtnutá cena: nedá sa zabudnúť vrátiť cenu — v piatok o polnoci skončí sama.
+- ⚠️ Pasca: automatickú zľavu ukáže až košík/pokladňa, **produktová stránka ďalej ukazuje 149 kr**. Preto všetky texty hovoria „rabatten trekkes automatisk i kassen". Návrh: agent v nedeľu pridá navrch popisu produktu jeden riadok („Ukens produkt: 20 % rabatt t.o.m. fredag 11. desember – trekkes automatisk i kassen") a v sobotu ho zmaže (pripomienka nastavená).
+- ⚠️ Nórske pravidlo o cenách: pri „před/før"-cene sa porovnáva s najnižšou cenou za 30 dní. Kjøleskapsrens bol 30 dní na 149 kr; Black Friday kód (27. 11., 15 %) bol len pre segment kupujúcich s kódom, nie verejná cena → „før 149 kr" považujem za v poriadku.
+
+## Materiály → `grafika/`
+| Súbor | Na čo |
+|---|---|
+| `ukens_kjoleskapsrens_portrait.jpg` 1080×1350 | hlavný príspevok FB/IG/Threads, Google |
+| `ukens_kjoleskapsrens_square.jpg` 1080×1080 | e-mail, piatok, TikTok foto |
+| `ukens_kjoleskapsrens_story.jpg` 1080×1920 | Story FB/IG, Snapchat |
+| `ukens_kjoleskapsrens_karusell_1–6.jpg` 1080×1350 | návod „Slik vasker du kjøleskapet" (ut) |
+| `ukens_kjoleskapsrens_reel_9x16.mp4` 16 s, s hudbou | Reels, TikTok, YouTube Shorts (po) |
+| `materialy/video_original_Luk.mp4` | Lukov originál (15 s) |
+
+Reel = Lukovo video (0–11,9 s) s nórskymi titulkami → záverečná karta s cenou. Koniec originálu (fľaša „FRIDGE CLEANER" so starou anglickou etiketou) som vystrihol — na webe a v grafikách je nórska etiketa „Kjøleskapsrens".
+Zdroj grafík: `02_PRACA/grafika/zdroj/ukens_produkt/` (šablóna pre každý týždeň).
+
+---
+
+## Kalendár týždňa
+| Deň | Čas (Oslo) | Čo | Kde | Robí |
+|---|---|---|---|---|
+| **ne 6. 12.** | 00:00 | zľava −20 % sa zapne | Shopify | automaticky |
+| | 9:30 | **Nyhetsbrev** | e-mail, segment „E-postabonnenter" (27) | Luk v Messaging |
+| | 10:30 | Príspevok „Ukens produkt" (portrait) | FB, IG, Threads, Google | Metricool |
+| | 12:00 | Story s odkazom | FB, IG | Metricool |
+| **po 7. 12.** | 19:00 | **Reel** (video) | IG + FB Reels, TikTok, YouTube Shorts | Metricool |
+| **ut 8. 12.** | 10:30 | **Karusel – návod** 6 slajdov | FB, IG (Threads 4) | Metricool |
+| **st 9. 12.** | 10:30 | Tip „3 steder" + odkaz na blog | FB, IG, Threads | Metricool |
+| **št 10. 12.** | večer | Story anketa „Hvor ofte vasker du kjøleskapet?" | IG | Luk v appke (ankety Metricool nevie) |
+| **pi 11. 12.** | 10:30 | „Siste dag" (square) + Story 12:00 | FB, IG, Threads | Metricool |
+| | 23:59 | zľava končí | Shopify | automaticky |
+| **po 14. 12.** | | výsledky: predaje s zľavou, e-mail, dosah | → sem do súboru | agent |
+
+Na každý komentár odpovedať v prvých hodinách (Meta potom ukazuje príspevok viac ľuďom). Agent pripraví odpovede, keď Luk pošle komentár.
+
+---
+
+## 1) Nyhetsbrev — ne 6. 12. 9:30
+**Príjemcovia:** segment **„E-postabonnenter"** (`gid://shopify/Segment/472639373491`, `email_subscription_status = 'SUBSCRIBED'`) — **27 ľudí** k 1. 12. (26 s nákupom + 1 len z okienka na webe). Text preto **neďakuje za nákup**.
+**Predmet:** Ukens produkt: et rent kjøleskap før jul – 20 % rabatt
+**Text náhľadu:** Kjøleskapsrens for 119,20 kr fram til fredag. Ingen kode – rabatten trekkes i kassen.
+**Obrázok:** `ukens_kjoleskapsrens_square.jpg` → odkaz na produkt · alt „Isokor Kjøleskapsrens – ukens produkt, 20 % rabatt"
+**Tlačidlo:** Se Kjøleskapsrens → https://isokor-skandinavia.no/products/isokor-kjoleskapsrens
+
+```
+Hei,
+
+fra nå av har vi en fast ordning på søndager: hver uke løfter vi fram ett produkt, viser hvordan det brukes, og gir 20 % rabatt på det fram til fredag.
+
+Denne uken er det Isokor Kjøleskapsrens.
+
+Før julematen skal inn, trenger de fleste kjøleskap en skikkelig runde. Det er sjelden selve vaskingen som er problemet. Det er lukten av vaskemiddel rett ved siden av maten, og at man må skylle etterpå.
+
+Kjøleskapsrensen er laget for akkurat dette. Du sprayer på hyller, vegger og dørlister, lar det virke et lite øyeblikk og tørker av. Ingen skylling – maten kan settes rett inn igjen. Den fjerner matrester og vond lukt, og kan brukes i kjøleskap, fryser og kjøleboks, innvendig og utvendig.
+
+Den er naturlig, biologisk nedbrytbar og sertifisert med V-Label.
+
+Denne uken koster den 119,20 kr i stedet for 149 kr. Du trenger ingen kode – rabatten trekkes automatisk i kassen. Tilbudet gjelder til og med fredag 11. desember.
+
+[ Se Kjøleskapsrens ]
+
+Et lite tips: tørk også over gummilistene på døra. Der samler det seg mest, og det er ofte der lukten sitter.
+
+Vil du ha med fettfjerneren til komfyren og kjøkkenviften, er Kjøkkenpakken fortsatt 349 kr med frakt inkludert.
+
+Neste søndag kommer et nytt produkt.
+
+Med vennlig hilsen,
+
+Lukas
+Isokor Skandinavia
+www.isokor-skandinavia.no
+```
+
+## 2) Ne 6. 12. 10:30 — príspevok „Ukens produkt" (portrait) · FB, IG, Threads (≤500 zn.), Google
+```
+Ukens produkt: Isokor Kjøleskapsrens – 20 % rabatt hele uken 🧊
+
+Før julematen skal inn, trenger kjøleskapet en runde. Spray på, la det virke litt og tørk av. Ingen skylling – maten kan settes rett inn igjen.
+
+Naturlig · Biologisk nedbrytbar · V-Label
+
+Nå 119,20 kr (før 149 kr) til og med fredag 11. desember. Rabatten trekkes automatisk i kassen.
+isokor-skandinavia.no/products/isokor-kjoleskapsrens
+
+Hver søndag løfter vi fram ett nytt produkt.
+
+#ukensprodukt #kjøleskap #julevask #isokor
+```
+*(všetky texty ≤ 500 znakov → sedia aj na Threads)* Google: rovnaký text bez hashtagov, tlačidlo „Bestill" → produkt.
+**Story 12:00** (`story.jpg`): nálepka s odkazom na produkt, text nálepky „Se ukens produkt".
+
+## 3) Po 7. 12. 19:00 — Reel · IG + FB Reels, TikTok, YouTube Shorts
+```
+Spray, tørk av – ferdig. Kjøleskapet klart til julematen, uten å skylle etterpå.
+
+Ukens produkt: Isokor Kjøleskapsrens, 20 % rabatt t.o.m. fredag 11. desember.
+isokor-skandinavia.no
+
+#kjøleskap #julevask #rengjøringstips #renhold #isokor
+```
+YouTube názov: **Slik vasker du kjøleskapet uten å skylle etterpå | Isokor Kjøleskapsrens**
+Titulky vo videu: „Kjøleskapet før julematen?" → „Spray på, la det virke" → „Tørk av. Ingen skylling." → „Naturlig og biologisk nedbrytbar" → karta s cenou.
+
+## 4) Ut 8. 12. 10:30 — karusel návod (6 slajdov) · FB, IG · Threads slajdy 1, 2, 4, 6
+```
+Slik vasker du kjøleskapet – uten å skylle etterpå 👇
+
+1. Tøm hyllene og ta ut skuffene.
+2. Spray på. Hyller, vegger og dørlister. La det virke et lite øyeblikk.
+3. Tørk av med en ren mikrofiberklut.
+4. Sett maten rett inn. Ingen skylling.
+
+Lagre innlegget til juleklargjøringen.
+
+Denne uken: Isokor Kjøleskapsrens 119,20 kr (før 149 kr), t.o.m. fredag.
+isokor-skandinavia.no/products/isokor-kjoleskapsrens
+
+#kjøleskap #julevask #rengjøringstips #isokor
+```
+
+## 5) St 9. 12. 10:30 — tip + blog · FB, IG, Threads (obrázok: karusel_3 alebo square)
+```
+3 steder de fleste glemmer når de vasker kjøleskapet:
+
+Gummilistene på døra – her samler det seg smuss, og det er ofte her lukten sitter.
+Under grønnsaksskuffene – ta dem helt ut.
+Det lille hullet i bakveggen – smeltevannet renner ut der. Er det tett, blir det vann og lukt i bunnen. En bomullspinne gjør jobben.
+
+Mer om kjøleskapsvask på bloggen vår:
+isokor-skandinavia.no/blogs/nyheter/slik-far-du-et-skinnende-rent-kjoleskap-helt-uten-kjemikalier
+
+#kjøleskap #rengjøringstips #julevask
+```
+**Blog (existujúci článok 31. 7.):** pred zdieľaním navrhujem opraviť 3 vety — inak by sme v týždni posielali ľudí na tvrdenia, ktorým sa vyhýbame:
+- „Fjerner opptil 99,99 % av proteinforurensning … eliminere usynlige bakterier" → **vyhodiť** (tvrdenie o baktériách = biocíd).
+- „helt uten kjemikalier / kjemikaliefri" (aj v nadpise) → „med naturlige ingredienser" (všetko je chémia; Forbrukertilsynet také tvrdenie nemá rád). URL článku nechať, mení sa len text.
+- „helt ufarlig" → „skånsom".
+- navrch článku odkaz „Ukens produkt: 20 % t.o.m. 11. desember" (v sobotu zmazať).
+To isté je aj v popise produktu — patrí to oknu „Produktové karty", tu len upozorňujem.
+
+## 6) Št 10. 12. — Story anketa (Luk v IG appke)
+Anketa: **„Hvor ofte vasker du kjøleskapet?"** — „Hver måned" / „Før jul 🎄" / „Når det lukter 😅". Druhý Story: `story.jpg` s odkazom.
+(Metricool ankety nevie, preto ručne — 1 minúta.)
+
+## 7) Pi 11. 12. 10:30 — „Siste dag" (square) · FB, IG, Threads + Story 12:00
+```
+Siste dag med ukens pris 🧊
+
+Isokor Kjøleskapsrens koster 119,20 kr (før 149 kr) ut i dag, fredag 11. desember. Rabatten trekkes automatisk i kassen.
+
+På søndag kommer et nytt produkt.
+isokor-skandinavia.no/products/isokor-kjoleskapsrens
+
+#ukensprodukt #julevask #isokor
+```
+*(Nie je to falošná naliehavosť — zľava naozaj končí o polnoci.)*
+
+---
+
+## Čo spravím po tvojom „áno"
+1. Vytvorím automatickú zľavu (parametre vyššie) a overím čítaním: stav SCHEDULED, správny produkt, správne dátumy.
+2. Nahrám grafiky a Reel do Shopify Súborov (verejné odkazy pre Metricool).
+3. Naplánujem v Metricoole ne–pi podľa kalendára; pošlem ti odkazy na plánovač.
+4. Ty: e-mail v Messaging (postup `07_SCHEMY/NEDELNY_EMAIL.md`, segment **E-postabonnenter**), test na mobil, naplánovať ne 9:30.
+5. Ne po 10:30 overím zverejnenie (PUBLISHED + odkaz); po 14. 12. výsledky sem.
+
+## Výsledky (po 14. 12.)
+*(doplní agent)*

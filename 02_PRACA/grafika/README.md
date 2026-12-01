@@ -81,3 +81,7 @@ Z Lukovej skutočnej fotky fľaše Sofa Cleaner (stará skúšobná etiketa „M
 
 Zdroj: `zdroj/sofarens/` → `python3 cut.py` (rembg), `python3 nalep.py ../../../etikety/Isokor_Sofarens_500ml_etikett_NO.png flaska_sofarens.png`, `python3 packshot.py`.
 Lukova druhá fotka (`foto_sofa_cleaner_AI_gemini.jpg`, fľaša v obývačke) je z Gemini — etiketa má vymyslené texty („Profesjonell dyprens“, „UEIN“) → **nepoužívať**.
+
+## Ukens produkt — šablóna na každý týždeň (2026-12-01)
+Jeden produkt −20 % ne–pi. Zelená séria webu (#1f4d36, šalvia #eef3ec, červený odznak „−20 % hele uken"), DM Serif Display + Assistant; Lukova snímka z videa v rámčeku + fľaša s nórskou etiketou + cena „119,20 kr før 149 kr".
+Zdroj `zdroj/ukens_produkt/`: `uker/<nedela>_<produkt>.json` → `node render.js uker/… <výstup>` (portrait, square, story, karusel 1–6) · `python3 reel.py …` (Reel 9:16 z videa + titulky + karta s cenou + hudba `hytteservice/hudba.py`). Výstupy v `02_PRACA/ukens_produkt/<týždeň>/grafika/`.
