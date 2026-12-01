@@ -19,7 +19,7 @@
 2. `mkdir 02_PRACA/ukens_produkt/<nedela>_<produkt>/{grafika,materialy}`; Lukove video do `materialy/`.
 3. Snímky z videa: `ffmpeg -ss <t> -i video -frames:v 1 foto/<produkt>_f<t>.jpg` → pozrieť kontaktný hárok, vybrať 1 hlavnú + 4 na kroky.
 4. `uker/<nedela>_<produkt>.json` (skopírovať minulý, zmeniť texty, ceny, fotky, `pos` = výrez snímky) → `node render.js …`.
-5. Reel: `python3 reel.py video.mp4 <koniec_klipu> story.jpg out.mp4 "0-3:…" …` — koniec klipu pred záberom so starou/anglickou etiketou.
+5. Reel: `python3 reel.py --povodny-zvuk video.mp4 <koniec_klipu> story.jpg out.mp4 "0-3:…" …` — koniec klipu pred záberom so starou/anglickou etiketou.
 6. `KAMPAN.md` — skopírovať minulý, prepísať. Všetky texty ≤ 500 znakov (Threads) — prepočítať skriptom.
 
 ## Zľava (po „áno")

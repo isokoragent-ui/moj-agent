@@ -84,4 +84,4 @@ Lukova druhá fotka (`foto_sofa_cleaner_AI_gemini.jpg`, fľaša v obývačke) je
 
 ## Ukens produkt — šablóna na každý týždeň (2026-12-01)
 Jeden produkt −20 % ne–pi. Zelená séria webu (#1f4d36, šalvia #eef3ec, červený odznak „−20 % hele uken"), DM Serif Display + Assistant; Lukova snímka z videa v rámčeku + fľaša s nórskou etiketou + cena „119,20 kr før 149 kr".
-Zdroj `zdroj/ukens_produkt/`: `uker/<nedela>_<produkt>.json` → `node render.js uker/… <výstup>` (portrait, square, story, karusel 1–6) · `python3 reel.py …` (Reel 9:16 z videa + titulky + karta s cenou + hudba `hytteservice/hudba.py`). Výstupy v `02_PRACA/ukens_produkt/<týždeň>/grafika/`.
+Zdroj `zdroj/ukens_produkt/`: `uker/<nedela>_<produkt>.json` → `node render.js uker/… <výstup>` (portrait, square, story, karusel 1–6) · `python3 reel.py …` (Reel 9:16 z videa + titulky + karta s cenou; `--povodny-zvuk` = melódia z videa — Luk ju chce, inak hudba `hytteservice/hudba.py`). Výstupy v `02_PRACA/ukens_produkt/<týždeň>/grafika/`.
