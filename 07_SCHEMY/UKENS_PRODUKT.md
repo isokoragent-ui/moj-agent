@@ -37,3 +37,14 @@
 ## Čo agent spraví sám / kde čaká na „áno"
 - sám: výber snímok, grafiky, video, texty, výsledky.
 - čaká: výber produktu, zľava, Metricool, zmena popisu produktu/blogu; e-mail zadáva Luk.
+
+## Anketa v Story na tablete (Instagram) — prešli sme s Lukom 1. 12. 2026 na skúšku
+1. Profil → **+ v ľavom paneli** (pod srdiečkom). ⚠️ NIE malé + pri profilovej fotke — to otvorí „Poznámku“ (zavrieť X, nič nepísať).
+2. Otvorí sa „Nový reel“ → dole v lište ťuknúť **PRÍBEH**.
+3. Hláška o kamere a mikrofóne → **ignorovať** (netreba), ťuknúť štvorček galérie vľavo dole.
+4. Vybrať video/fotku chladničky. ⚠️ Lukovo video končí záberom fľaše so starou anglickou etiketou „FRIDGE CLEANER“ → radšej fotku/snímku zo začiatku videa (prípadne `foto/kjol_f0.4.jpg` poslať do tabletu).
+5. Hore ikona nálepky (štvorček so smajlíkom) → **ANKETA**.
+6. Otázka „Hvor ofte vasker du kjøleskapet?“ → možnosti „Hver måned“ / „Før jul 🎄“ / „Når det lukter 😅“ (pole „Pridajte ďalšiu možnosť“ pre tretiu).
+7. Hotovo (✓) → zdieľať do **Váš príbeh** — až vo štvrtok večer.
+Zrušiť bez zverejnenia: X vľavo hore → „Zahodiť“.
+Agent vedie po jednom kroku podľa Lukových snímok obrazovky (KÓD #7).
