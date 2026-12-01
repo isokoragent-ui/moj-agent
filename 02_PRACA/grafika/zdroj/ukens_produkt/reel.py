@@ -1,14 +1,20 @@
 #!/usr/bin/env python3
 """Ukens produkt — Reel 9:16 z Lukovho videa: titulky + záverečná karta (story grafika) + hudba.
 Použitie: python3 reel.py <video.mp4> <koniec_klipu_s> <story.jpg> <vystup.mp4> "0-3:Text" "3-6.5:Text" ...
-Hudba: ../../hytteservice/hudba.py (vlastná, bez licencie)."""
+Hudba: ../../hytteservice/hudba.py (vlastná, bez licencie).
+Prepínač --povodny-zvuk: ponechá zvuk/melódiu z videa (karta sa skráti, aby video nebolo dlhšie než originál)."""
 import subprocess, sys, os, tempfile
 from PIL import Image, ImageDraw, ImageFont
 
 W, H, END = 1080, 1920, 4.5
 BOLD = "/usr/share/fonts/opentype/inter/Inter-Bold.otf"
 GREEN, CREAM = (31, 77, 54), (251, 248, 242)
+POV = "--povodny-zvuk" in sys.argv
+sys.argv = [a for a in sys.argv if a != "--povodny-zvuk"]
 src, cut, story, out = sys.argv[1], float(sys.argv[2]), sys.argv[3], sys.argv[4]
+if POV:
+    dlzka = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src], capture_output=True, text=True).stdout)
+    END = min(END, dlzka - cut + 0.4)
 caps = [(float(a), float(b), t) for x in sys.argv[5:] for (a, b), t in [(x.split(":", 1)[0].split("-"), x.split(":", 1)[1])]]
 tmp = tempfile.mkdtemp()
 here = os.path.dirname(os.path.abspath(__file__))
@@ -41,10 +47,14 @@ for i, (a, b, t) in enumerate(caps):
 flt.append(f"[1:v]scale={W}:{H},zoompan=z='1+0.0006*on':d={int(END * 30)}:s={W}x{H}:fps=30,format=yuv420p,setpts=PTS-STARTPTS[end]")
 flt.append(f"[{last}][end]xfade=transition=fade:duration=0.4:offset={cut - 0.4}[v]")
 total = cut + END - 0.4
-wav = f"{tmp}/hudba.wav"
-subprocess.run(["python3", os.path.join(here, "../../hytteservice/hudba.py"), wav, str(total + 0.5)], check=True)
-inputs += ["-i", wav]
-subprocess.run(["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex", ";".join(flt), "-map", "[v]", "-map", f"{len(caps) + 2}:a",
+if POV:
+    amap = "0:a"
+else:
+    wav = f"{tmp}/hudba.wav"
+    subprocess.run(["python3", os.path.join(here, "../../hytteservice/hudba.py"), wav, str(total + 0.5)], check=True)
+    inputs += ["-i", wav]
+    amap = f"{len(caps) + 2}:a"
+subprocess.run(["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex", ";".join(flt), "-map", "[v]", "-map", amap,
                 "-af", f"afade=t=out:st={total - 1.2}:d=1.2", "-t", str(total), "-c:v", "libx264", "-crf", "19", "-pix_fmt", "yuv420p",
                 "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out], check=True)
 print(out, round(total, 1), "s")

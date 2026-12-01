@@ -25,10 +25,10 @@
 | `ukens_kjoleskapsrens_square.jpg` 1080×1080 | e-mail, piatok, TikTok foto |
 | `ukens_kjoleskapsrens_story.jpg` 1080×1920 | Story FB/IG, Snapchat |
 | `ukens_kjoleskapsrens_karusell_1–6.jpg` 1080×1350 | návod „Slik vasker du kjøleskapet" (ut) |
-| `ukens_kjoleskapsrens_reel_9x16.mp4` 16 s, s hudbou | Reels, TikTok, YouTube Shorts (po) |
+| `ukens_kjoleskapsrens_reel_9x16.mp4` 14,9 s, pôvodná melódia z Lukovho videa | Reels, TikTok, YouTube Shorts (po) |
 | `materialy/video_original_Luk.mp4` | Lukov originál (15 s) |
 
-Reel = Lukovo video (0–11,9 s) s nórskymi titulkami → záverečná karta s cenou. Koniec originálu (fľaša „FRIDGE CLEANER" so starou anglickou etiketou) som vystrihol — na webe a v grafikách je nórska etiketa „Kjøleskapsrens".
+Reel = Lukovo video (0–11,9 s) s nórskymi titulkami → záverečná karta s cenou (3,4 s). **Zvuk = pôvodná melódia z videa** (Luk 1. 12.; spúšťač `--povodny-zvuk`). Koniec originálu (fľaša „FRIDGE CLEANER" so starou anglickou etiketou) som vystrihol — na webe a v grafikách je nórska etiketa „Kjøleskapsrens".
 Zdroj grafík: `02_PRACA/grafika/zdroj/ukens_produkt/` (šablóna pre každý týždeň).
 
 ---
