@@ -19,4 +19,5 @@ Pravidlá výberu: na sklade aspoň ~10 ks · sedí na ročné obdobie · máme 
 ## Prehľad týždňov
 | Týždeň | Produkt | Stav | Výsledok |
 |---|---|---|---|
+| — | Video „Meld deg på nyhetsbrevet" (scenár NO+SK, postup) → `VIDEO_NYHETSBREV_PRIHLASENIE.md` | 📝 Luk + Lina natočia | — |
 | 6.–11. 12. 2026 | Kjøleskapsrens | 📝 pripravené, čaká na „áno" | — |
