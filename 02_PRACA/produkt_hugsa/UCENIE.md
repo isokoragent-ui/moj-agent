@@ -20,3 +20,4 @@
 | 2026-11-29 | Pasca: pri ručnom vkladaní do cudzieho rozhrania (nórske názvy) vždy uviesť aj slovenský preklad a po uložení overiť cez API, KDE sa to uložilo | Shopify politiky | ⏳ |
 | 2026-11-29 | AI chat na Shopify (Inbox agent + Kunnskapsbase) s kontrolou tvrdení — kandidát na službu/modul HUGSA | `07_SCHEMY/AI_CHAT_SHOPIFY_INBOX.md` | ⏳ |
 - 2026-11-30 · `_nastroje/banka.py` — výpisy z banky ako JSON + kontrola zostatkov + párovanie pohyb ↔ doklad (faktúra, agenda, regnskapsbilag) → zoznam „treba riešiť“. Všeobecné, pre každú firmu (`--firma`).
+- 2026-12-01 · Týždenná kampaň „produkt týždňa": JSON → grafiky (feed/story/karusel) + Reel z videa s titulkami, rytmus ne–pi, automatická zľava s dátumom, pasce (zľava neviditeľná na produktovej stránke, „før"-cena 30 dní). `07_SCHEMY/UKENS_PRODUKT.md`, `02_PRACA/grafika/zdroj/ukens_produkt/`
