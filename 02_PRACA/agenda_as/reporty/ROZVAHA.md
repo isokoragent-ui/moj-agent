@@ -1,32 +1,33 @@
-# Priebežná rozvaha k 24. 11. 2026
+# Priebežná rozvaha k 1. 12. 2026
 
-*Isokor - Skandinavia AS · 6. 11. 2026 – 24. 11. 2026 · vygenerované 24. 11. 2026 · sumy v NOK*
+*Isokor - Skandinavia AS · 6. 11. 2026 – 1. 12. 2026 · vygenerované 1. 12. 2026 · sumy v NOK*
 
 ## Rozvaha od začiatku
 
 | | Spolu |
 |---|---:|
-| Príjmy bez MVA | 11 480 |
-| Výdavky bez MVA | 5 303,86 |
-| **Výsledok** | **6 176,14** |
-| MVA vybraná (výstup) | 2 870 |
-| MVA zaplatená (vstup, odpočet) | 1 147,43 |
-| MVA na odvod | 1 722,57 |
+| Príjmy bez MVA | 11 800 |
+| Výdavky bez MVA | 5 483,86 |
+| **Výsledok** | **6 316,14** |
+| MVA vybraná (výstup) | 2 950 |
+| MVA zaplatená (vstup, odpočet) | 1 192,43 |
+| MVA na odvod | 1 757,57 |
 | Najazdené km | 536 |
 
-Priemer na mesiac (30 dní): výsledok **9 751,80** · cieľ 40 000–50 000.
+Priemer na mesiac (30 dní): výsledok **7 287,85** · cieľ 40 000–50 000.
 
 ## Príjmy podľa kanála
 
 | Kanál | Počet | S MVA | Bez MVA | MVA |
 |---|---:|---:|---:|---:|
-| Faktúry — počítajú sa z 02_PRACA/faktury, sem NEzapisovať | 1 | 14 350 | 11 480 | 2 870 |
+| Faktúry — počítajú sa z 02_PRACA/faktury, sem NEzapisovať | 2 | 14 750 | 11 800 | 2 950 |
 
 ## Príjmy podľa oblasti (zárobok na hodinu)
 
 | Oblasť | Počet | Bez MVA | Hodiny | Kr/h | vs. hranica 1 119 |
 |---|---:|---:|---:|---:|---|
 | Výroba na zákazku (lavice, drevo) | 1 | 11 480 | 14,0 | 820 | ⚠️ pod |
+| Produkty Isokor (predaj) | 1 | 320 | — | — |  |
 
 *Kr/h = príjem bez MVA ÷ hodiny (práca + cesta, všetci ľudia), pred materiálom a nákladmi. Bez hodín sa nedá zrátať — doplň `hodiny` k príjmu alebo faktúre.*
 
@@ -34,10 +35,10 @@ Priemer na mesiac (30 dní): výsledok **9 751,80** · cieľ 40 000–50 000.
 
 | Kategória | Počet | S MVA | Bez MVA | MVA na odpočet | Podiel |
 |---|---:|---:|---:|---:|---:|
-| Obchod a dielňa Myra — zariadenie, nájom, energie | 7 | 5 035,16 | 4 028,13 | 1 007,03 | 76 % |
+| Obchod a dielňa Myra — zariadenie, nájom, energie | 7 | 5 035,16 | 4 028,13 | 1 007,03 | 73 % |
 | Shopify, Metricool, aplikácie, domény | 2 | 714,13 | 714,13 | 0 | 13 % |
 | Náradie a vybavenie | 1 | 627 | 501,60 | 125,40 | 9 % |
-| PostNord, Bring, preprava tovaru | 1 | 75 | 60 | 15 | 1 % |
+| PostNord, Bring, preprava tovaru | 4 | 300 | 240 | 60 | 4 % |
 
 ## 10 najväčších výdavkov
 
@@ -69,4 +70,4 @@ Priemer na mesiac (30 dní): výsledok **9 751,80** · cieľ 40 000–50 000.
 
 - **Zaplatené súkromne: 865** — firma to dlhuje Lukovi (utlegg), treba preplatiť z firemného účtu.
 - **Zaplatila druhá firma: 530,93** — zaplatené kartou živnosti (Visa *6155) — AS to dlhuje živnosti, treba vyrovnať z účtu AS. (2026-11-06 Shopify 530,93)
-- Nezaplatené faktúry: 1 za 14 350
+- Nezaplatené faktúry: 3 za 19 950, **po splatnosti: 20, 21, 22**
