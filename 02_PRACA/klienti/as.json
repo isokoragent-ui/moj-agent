@@ -74,6 +74,21 @@
       "typ": "",
       "poznamka": "Doplnené z dokladu (faktúra 20).",
       "od": "2026-11-19"
+    },
+    {
+      "id": "vidas-stakionis",
+      "navn": "Vidas Stakionis",
+      "adresse": [
+        "Sletteneplatået 22",
+        "4904 Tvedestrand"
+      ],
+      "orgnr": "",
+      "kontakt": "",
+      "epost": "",
+      "telefon": "",
+      "typ": "sukromna",
+      "poznamka": "Z faktúry 22.",
+      "od": "2026-12-01"
     }
   ]
 }

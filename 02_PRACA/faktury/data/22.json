@@ -1,0 +1,32 @@
+{
+  "cislo": 22,
+  "kunde": {
+    "navn": "Vidas Stakionis",
+    "adresse": [
+      "Sletteneplatået 22",
+      "4904 Tvedestrand"
+    ]
+  },
+  "klient_id": "vidas-stakionis",
+  "fakturadato": "2026-11-04",
+  "forfallsdato": "2026-11-14",
+  "linjer": [
+    {
+      "beskrivelse": "Leie av bensindrevet høytrykkspyler",
+      "pris": 2800,
+      "antall": 1,
+      "mva": 0
+    },
+    {
+      "beskrivelse": "Multisteinrens 5l",
+      "pris": 600,
+      "antall": 4,
+      "mva": 0
+    }
+  ],
+  "referanse": "",
+  "stav": "vystavená",
+  "oblast": "produkty",
+  "mva_registrovana": false,
+  "poznamka": "Papierová faktúra vystavená Lukom vo Worde, vytlačená s chybným číslom 19, ručne opravené na 22 („FEIL NUMMER“). Dátum faktúry 4. 11. 2026 podľa papiera (Luk). Agentovi doručená fotkou 1. 12. 2026. Bez MVA (pred registráciou 6. 11.). Platba neoverená — skontrolovať v novembrovom výpise."
+}
