@@ -2,14 +2,12 @@
 
 *Generuje `python3 _nastroje/banka.py 2026` z `banka/2026.json` — ručne neupravuj.*
 
-Účet 2907.31.44580 (Agder Sparebank) · výpisy 9 (1. 1.–2. 12.) · pohybov 56 · spárované **53** · treba riešiť **3**
+Účet 2907.31.44580 (Agder Sparebank) · výpisy 9 (1. 1.–2. 12.) · pohybov 56 · spárované **56** · treba riešiť **0**
 
 Zostatky sedia na všetkých výpisoch ✔
 
 ## Treba riešiť
-- 2. 11. **10 000** — Fra: 2938 13 10130 (Lukas Hric Liten Husservice) — ❓ Zo živnosti do AS v deň platby depozitu — pôžička živnosti AS, alebo platba? (Luk)
-- 11. 11. **2 000** — Fra: Lukas Hric (Brukskonto) — ❓ Od Luka do AS — splátka pôžičky (dlh 25 500)? (Luk)
-- 16. 11. **1 500** — Fra: Lukas Hric (Brukskonto) — ❓ Od Luka do AS — splátka pôžičky (dlh 25 500)? (Luk)
+- nič ✔
 
 ## Doklady zaplatené z účtu, ktoré na výpisoch nie sú
 - 1. 12. 1 313 — Vegårshei Eiendom 1 AS (`faktura:VegarsheiEiendom-184820056`)
@@ -88,14 +86,14 @@ Zostatky sedia na všetkých výpisoch ✔
 
 | Dátum | Pohyb | Suma | Doklad |
 |---|---|---:|---|
-| 2. 11. | Fra: 2938 13 10130 (Lukas Hric Liten Husservice) | 10 000 | ❓ Zo živnosti do AS v deň platby depozitu — pôžička živnosti AS, alebo platba? (Luk) |
+| 2. 11. | Fra: 2938 13 10130 (Lukas Hric Liten Husservice) | 10 000 | ✅ Luk vracia pôžičku do AS (poslané z účtu živnosti) — Luk 2. 12. |
 | 2. 11. | Til: Ragde Eiendom AS / Vegårshei Eiendom 1 AS — Depositum Vegårshei, leie av lokale | −11 000 | ✅ depozit za lokál Hovlandsveien 1, 1. časť (spolu 21 375) — záloha AS, nie náklad (Luk 2. 12.) |
 | 9. 11. | Karta 9.11 JYSK N552 Arendal | −391 | ✅ agenda 9. 11. JYSK Arendal |
-| 11. 11. | Fra: Lukas Hric (Brukskonto) | 2 000 | ❓ Od Luka do AS — splátka pôžičky (dlh 25 500)? (Luk) |
+| 11. 11. | Fra: Lukas Hric (Brukskonto) | 2 000 | ✅ Luk vracia pôžičku do AS — Luk 2. 12. |
 | 11. 11. | Karta 11.11 JYSK N607 Bamle Stathelle | −782 | ✅ agenda 11. 11. JYSK Stathelle (Bamble) |
 | 12. 11. | Karta 11.11 JYSK N557 Larvik | −1 173 | ✅ agenda 11. 11. JYSK Larvik |
 | 16. 11. | Karta 13.11 JYSK N552 Arendal | −777,40 | ✅ agenda 13. 11. JYSK Arendal |
-| 16. 11. | Fra: Lukas Hric (Brukskonto) | 1 500 | ❓ Od Luka do AS — splátka pôžičky (dlh 25 500)? (Luk) |
+| 16. 11. | Fra: Lukas Hric (Brukskonto) | 1 500 | ✅ Luk vracia pôžičku do AS — Luk 2. 12. |
 | 16. 11. | Til: Ragde Eiendom AS / Vegårshei Eiendom 1 AS | −1 313 | ✅ agenda 4. 11. Vegårshei Eiendom 1 AS |
 | 18. 11. | Vipps utbetaling 2000007, Vippsnr 1141880 | 1 984,50 | ✅ čiastočná úhrada: Vipps kasa (2 019,85) |
 | 18. 11. | Karta *2133 17.11 Anthropic Claude Sub | −183,20 | ✅ agenda 17. 11. Anthropic Ireland |
