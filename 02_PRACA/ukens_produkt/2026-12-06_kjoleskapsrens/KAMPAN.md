@@ -25,11 +25,11 @@
 | `ukens_kjoleskapsrens_square.jpg` 1080×1080 | e-mail, piatok, TikTok foto |
 | `ukens_kjoleskapsrens_story.jpg` 1080×1920 | Story FB/IG, Snapchat |
 | `ukens_kjoleskapsrens_karusell_1–6.jpg` 1080×1350 | návod „Slik vasker du kjøleskapet" (ut) |
-| `ukens_kjoleskapsrens_reel_9x16.mp4` 17,4 s, **Linin hlas** + titulky + cenový panel | Reels, TikTok, YouTube Shorts (po) |
+| `ukens_kjoleskapsrens_reel_9x16.mp4` 17,4 s, **Linin hlas**, bez titulkov, na konci cenový panel | Reels, TikTok, YouTube Shorts (po) |
 | `materialy/video_original_Luk.mp4` | Lukov originál (15 s) |
 | `Kampanjeplan_Ukens_produkt_Kjoleskapsrens_NO.pdf` | **celý plán po nórsky pre kolegyňu** (7 strán; zdroj `dokument/kampanje_no.html`) |
 
-Reel (2. 12.) = **Linino ostré video s nahovoreným hlasom** (`materialy/video_Lina_hlas.mp4`) + titulky podľa jej textovej verzie („Rist flasken og spray på“ → „La det virke 2–3 minutter“ → „Tørk av med fuktig klut“ → „Isokor Fridge Cleaner – rent kjøleskap til jul“) + na zábere fľaše cenový panel −20 % / 119,20 kr, posledný záber podržaný 2,5 s. Skript `reel_hlas.py`. **Fľaša s pôvodnou etiketou „Fridge Cleaner“ ostáva zámerne** (Luk 2. 12.: najprv dopredáme túto edíciu, nová nórska etiketa neskôr) — aj v grafikách je fotka tejto fľaše. Postup v textoch zjednotený s Linou: pretrepať, nastriekať, nechať pôsobiť 2–3 min, utrieť vlhkou handrou.
+Reel (2. 12.) = **Linino ostré video s nahovoreným hlasom** (`materialy/video_Lina_hlas.mp4`) **bez titulkov** (Luk 2. 12.: titulky sa posúvali oproti hovorenému slovu) + na zábere fľaše cenový panel −20 % / 119,20 kr, posledný záber podržaný 2,5 s. Skript `reel_hlas.py`. **Fľaša s pôvodnou etiketou „Fridge Cleaner“ ostáva zámerne** (Luk 2. 12.: najprv dopredáme túto edíciu, nová nórska etiketa neskôr) — aj v grafikách je fotka tejto fľaše. Postup v textoch zjednotený s Linou: pretrepať, nastriekať, nechať pôsobiť 2–3 min, utrieť vlhkou handrou.
 Zdroj grafík: `02_PRACA/grafika/zdroj/ukens_produkt/` (šablóna pre každý týždeň).
 
 ---
@@ -118,7 +118,7 @@ isokor-skandinavia.no
 #kjøleskap #julevask #rengjøringstips #renhold #isokor
 ```
 YouTube názov: **Slik vasker du kjøleskapet uten å skylle etterpå | Isokor Kjøleskapsrens**
-Vo videu hovorí Lina; titulky: „Rist flasken og spray på" → „La det virke 2–3 minutter" → „Tørk av med fuktig klut" → „Isokor Fridge Cleaner – rent kjøleskap til jul" + cena.
+Vo videu hovorí Lina, bez titulkov; na konci cenový panel.
 
 ## 4) Ut 8. 12. 10:30 — karusel návod (6 slajdov) · FB, IG · Threads slajdy 1, 2, 4, 6
 ```
