@@ -21,6 +21,8 @@
   .photo { position:absolute; left:0; top:4%; height:92%; aspect-ratio:9/13; border-radius:26px; overflow:hidden;
     transform:rotate(-2.5deg); box-shadow:0 26px 50px rgba(23,48,31,.28), 0 0 0 10px #fff; }
   .photo img { width:100%; height:100%; object-fit:cover; object-position:50% 40%; }
+  .pfoto { position:absolute; right:0; bottom:2%; height:90%; aspect-ratio:9/14; border-radius:26px; overflow:hidden; transform:rotate(2deg); box-shadow:0 26px 50px rgba(23,48,31,.28), 0 0 0 10px #fff; z-index:2; }
+  .pfoto img { width:100%; height:100%; object-fit:cover; object-position:50% 55%; }
   .bottle { position:absolute; right:4%; bottom:0; height:100%; filter:drop-shadow(0 26px 24px rgba(23,48,31,.30)); }
   .badge { position:absolute; left:calc(var(--photoW) - var(--badge) * var(--bo, .55)); top:0; width:var(--badge); height:var(--badge); border-radius:50%;
     background:var(--red); color:#fff; display:flex; flex-direction:column; align-items:center; justify-content:center;
@@ -78,7 +80,7 @@ function kort(tittel, sub) {
     <div class="stage" id="stage">
       <div class="photo" id="photo"><img src="${U.foto}"></div>
       <div class="badge"><div class="pct">−20&nbsp;%</div><div class="lbl">hele uken</div></div>
-      <img class="bottle" src="${U.flaske}">
+      ${U.flaske_foto ? `<div class="pfoto"><img src="${U.flaske_foto}"></div>` : `<img class="bottle" src="${U.flaske}">`}
     </div>
     <div class="price"><span class="now">${esc(U.na)}<small>kr</small></span><span class="was">før ${esc(U.for)} kr</span>
       <span class="end">Ukens pris ${esc(U.slutt)} · rabatten trekkes automatisk i kassen</span></div>

@@ -48,3 +48,9 @@
 7. Hotovo (✓) → zdieľať do **Váš príbeh** — až vo štvrtok večer.
 Zrušiť bez zverejnenia: X vľavo hore → „Zahodiť“.
 Agent vedie po jednom kroku podľa Lukových snímok obrazovky (KÓD #7).
+
+## Reel z videa s nahovoreným hlasom (od 2. 12. 2026)
+`python3 02_PRACA/grafika/zdroj/ukens_produkt/reel_hlas.py video.mp4 out.mp4 --cena-od=<s> --zmrazit=2.5 "--cena=−20 %|119,20 kr|før 149 kr|t.o.m. fredag …|isokor-skandinavia.no" "0-3.9:…" … "12-99:…@top"`
+Celé video + hlas ostáva, titulky dole (`@top` = hore), cenový panel na zábere produktu, posledný záber podržaný, zvuk sa na konci stlmí.
+⚠️ Videá posielať **cez Google Drive / priamo súbor, nie cez Messenger** (Messenger rozmaže). Lina robí dve verzie (s hlasom a s textom) → hlasovú zobrať, jej texty prepísať do titulkov.
+⚠️ Fľaša s pôvodnou etiketou „Fridge Cleaner" sa zatiaľ ukazuje zámerne (dopredávame edíciu). Grafiky: `flaske_foto` v JSON = fotka fľaše v rámčeku namiesto výrezu (rembg tu nie je).

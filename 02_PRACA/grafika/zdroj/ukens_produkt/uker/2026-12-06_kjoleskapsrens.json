@@ -2,12 +2,12 @@
   "slug": "kjoleskapsrens",
   "uke": "6.–11. desember",
   "slutt": "t.o.m. fredag 11. desember",
-  "produkt": "Isokor Kjøleskapsrens",
+  "produkt": "Isokor Fridge Cleaner (Kjøleskapsrens)",
   "storrelse": "500 ml",
   "flaske": "flaska_kjol_web.png",
-  "foto": "foto/kjol_f1.0.jpg",
+  "foto": "foto/lina_f1.0.jpg",
   "tittel": "Klar for julematen?",
-  "undertittel": "Spray, tørk av – ferdig. Ingen skylling etterpå.",
+  "undertittel": "Spray, la virke, tørk av. Ingen skylling etterpå.",
   "for": "149",
   "na": "119,20",
   "fordeler": [
@@ -17,32 +17,33 @@
   ],
   "steg": [
     {
-      "foto": "foto/kjol_f0.4.jpg",
+      "foto": "foto/lina_f0.4.jpg",
       "nr": "1",
       "tittel": "Tøm hyllene",
-      "tekst": "Ta ut maten og skuffene. Det tar to minutter – og du ser hva som har gått ut på dato.",
+      "tekst": "Ta ut maten og skuffene. Da ser du også hva som har gått ut på dato.",
       "pos": 88
     },
     {
-      "foto": "foto/kjol_f1.0.jpg",
+      "foto": "foto/lina_f1.0.jpg",
       "nr": "2",
-      "tittel": "Spray på",
-      "tekst": "Spray Kjøleskapsrens på hyller, vegger og dørlister. La det virke et lite øyeblikk."
+      "tittel": "Rist flasken og spray på",
+      "tekst": "Hyller, vegger og dørlister – innvendig og utvendig."
     },
     {
-      "foto": "foto/kjol_f7.8.jpg",
+      "foto": "foto/lina_f7.8.jpg",
       "nr": "3",
-      "tittel": "Tørk av",
-      "tekst": "Tørk av med en ren mikrofiberklut. Matrester og fett løsner, uten striper."
+      "tittel": "La det virke 2–3 min",
+      "tekst": "Skummet løser opp matrester og fett, og tar vond lukt."
     },
     {
-      "foto": "foto/kjol_f9.5.jpg",
+      "foto": "foto/lina_f9.5.jpg",
       "nr": "4",
-      "tittel": "Sett maten rett inn",
-      "tekst": "Ingen skylling. Overflatene kan komme i kontakt med mat rett etterpå.",
+      "tittel": "Tørk av med fuktig klut",
+      "tekst": "Ingen skylling – maten kan settes rett inn igjen.",
       "pos": 70
     }
   ],
   "karusell_forside": "Slik vasker du kjøleskapet – uten å skylle etterpå",
-  "url": "isokor-skandinavia.no"
+  "url": "isokor-skandinavia.no",
+  "flaske_foto": "foto/lina_f13.5.jpg"
 }
