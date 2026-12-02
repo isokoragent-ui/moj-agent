@@ -11,3 +11,7 @@ Téma „Isokor – PO SVIATKOCH 2027 (s podstránkami)“ (`156287566003`): nad
 - text: Hver søndag løfter vi fram ett produkt med 20 % rabatt hele uken. Du får også korte rengjøringstips og hører om nye produkter før alle andre. Du trenger ikke å ha handlet hos oss. Meld deg av når du vil.
 
 Živú tému agent zapisovať nemôže (zápis blokovaný konektorom) → mení Luk v editore témy.
+
+## ✅ Zmenené 2. 12. 2026 14:36 Oslo (Luk v editore)
+Overené cez API v živej téme (checksum a7c2361f073da5efb2da96ddd372bb62): nadpis „Få ukens tilbud på e-post“ (veľkosť h1), text podľa návrhu.
+⚠️ Téma „PO SVIATKOCH 2027“ má ešte starý text („Rengjøringstips hver søndag“) → pri prechode na ňu zmeniť aj tam.
