@@ -109,6 +109,18 @@
       "zdroj": "blocek:Megaflis-0000P11002000231957"
     },
     {
+      "datum": "2026-11-16",
+      "typ": "prijem",
+      "suma": 2019.85,
+      "mva": 25,
+      "kanal": "obchod",
+      "kto": "Vipps kasa",
+      "popis": "Predaj cez Vipps kasa 16. 11. — kort 803,25 + Vipps 867,60 + Vipps 349 (transakcie 4154952, 4156660, 4156687; MVA 403,97). Výplata na účet AS 18. 11.: 1 984,50 (utbetaling 2000007, Vippsnr 1141880) = predaj − poplatok 35,35.",
+      "platba": "vipps",
+      "doklad": true,
+      "zdroj": "vipps:utb-2000007-1141880"
+    },
+    {
       "datum": "2026-11-17",
       "typ": "vydavok",
       "suma": 183.2,
@@ -119,6 +131,18 @@
       "platba": "firemna_karta",
       "doklad": true,
       "zdroj": "faktura:Anthropic-2694-1680-5031"
+    },
+    {
+      "datum": "2026-11-18",
+      "typ": "vydavok",
+      "suma": 35.35,
+      "mva": 0,
+      "kategoria": "poplatky",
+      "kto": "Vipps",
+      "popis": "Poplatok Vipps kasa za predaj 16. 11. (2 019,85 − výplata 1 984,50). Podrobne vo Vipps portáli.",
+      "platba": "vipps",
+      "doklad": false,
+      "zdroj": "vipps-poplatok:utb-2000007"
     },
     {
       "datum": "2026-11-20",
@@ -145,6 +169,18 @@
       "zdroj": "blocek:JULA-63307-472323"
     },
     {
+      "datum": "2026-11-23",
+      "typ": "prijem",
+      "suma": 349.0,
+      "mva": 25,
+      "kanal": "eshop",
+      "kto": "E-shop #1041",
+      "popis": "Shopify objednávka #1041 — Isokor Badepakken, doručenie Sortland. Platba Shopify Payments; suma s MVA (v Shopify je daň 0 — MVA počíta agenda/účtovníčka).",
+      "platba": "shopify_payments",
+      "doklad": true,
+      "zdroj": "shopify:#1041"
+    },
+    {
       "datum": "2026-11-24",
       "typ": "vydavok",
       "suma": 75.0,
@@ -157,6 +193,18 @@
       "zdroj": "faktura:PostNord-4253856"
     },
     {
+      "datum": "2026-11-24",
+      "typ": "prijem",
+      "suma": 349.0,
+      "mva": 25,
+      "kanal": "eshop",
+      "kto": "E-shop #1042",
+      "popis": "Shopify objednávka #1042 — Isokor Kjøkkenpakken, doručenie Sortland. Platba Shopify Payments; suma s MVA (v Shopify je daň 0 — MVA počíta agenda/účtovníčka).",
+      "platba": "shopify_payments",
+      "doklad": true,
+      "zdroj": "shopify:#1042"
+    },
+    {
       "datum": "2026-11-25",
       "typ": "vydavok",
       "suma": 75.0,
@@ -167,6 +215,54 @@
       "platba": "firemna_karta",
       "doklad": true,
       "zdroj": "faktura:PostNord-4258483"
+    },
+    {
+      "datum": "2026-11-26",
+      "typ": "vydavok",
+      "suma": 8.98,
+      "mva": 0,
+      "kategoria": "poplatky",
+      "kto": "Shopify Payments",
+      "popis": "Poplatok Shopify Payments za objednávku #1041 (2 % + 2 kr), strhnutý z výplaty 340,02 (26. 11.). Finančná služba bez MVA.",
+      "platba": "shopify_payments",
+      "doklad": false,
+      "zdroj": "shopify-poplatok:#1041"
+    },
+    {
+      "datum": "2026-11-27",
+      "typ": "prijem",
+      "suma": 248.0,
+      "mva": 25,
+      "kanal": "eshop",
+      "kto": "E-shop #1043",
+      "popis": "Shopify objednávka #1043 — Isokor Kalkfjerner for bad (149 + doprava 99), doručenie Kongsvinger. Platba Shopify Payments; suma s MVA (v Shopify je daň 0 — MVA počíta agenda/účtovníčka).",
+      "platba": "shopify_payments",
+      "doklad": true,
+      "zdroj": "shopify:#1043"
+    },
+    {
+      "datum": "2026-11-27",
+      "typ": "prijem",
+      "suma": 248.0,
+      "mva": 25,
+      "kanal": "eshop",
+      "kto": "E-shop #1044",
+      "popis": "Shopify objednávka #1044 — Isokor Muggfjerner (149 + doprava 99), doručenie Hagan. Platba Shopify Payments; suma s MVA (v Shopify je daň 0 — MVA počíta agenda/účtovníčka).",
+      "platba": "shopify_payments",
+      "doklad": true,
+      "zdroj": "shopify:#1044"
+    },
+    {
+      "datum": "2026-11-27",
+      "typ": "vydavok",
+      "suma": 8.98,
+      "mva": 0,
+      "kategoria": "poplatky",
+      "kto": "Shopify Payments",
+      "popis": "Poplatok Shopify Payments za objednávku #1042 (2 % + 2 kr), strhnutý z výplaty 340,02 (27. 11.). Finančná služba bez MVA.",
+      "platba": "shopify_payments",
+      "doklad": false,
+      "zdroj": "shopify-poplatok:#1042"
     },
     {
       "datum": "2026-11-28",
@@ -191,6 +287,42 @@
       "platba": "firemna_karta",
       "doklad": true,
       "zdroj": "faktura:PostNord-4271491"
+    },
+    {
+      "datum": "2026-11-30",
+      "typ": "vydavok",
+      "suma": 6.96,
+      "mva": 0,
+      "kategoria": "poplatky",
+      "kto": "Shopify Payments",
+      "popis": "Poplatok Shopify Payments za objednávku #1043 (2 % + 2 kr), strhnutý z výplaty 482,08 (2. 12., spolu s #1044). Finančná služba bez MVA.",
+      "platba": "shopify_payments",
+      "doklad": false,
+      "zdroj": "shopify-poplatok:#1043"
+    },
+    {
+      "datum": "2026-11-30",
+      "typ": "vydavok",
+      "suma": 6.96,
+      "mva": 0,
+      "kategoria": "poplatky",
+      "kto": "Shopify Payments",
+      "popis": "Poplatok Shopify Payments za objednávku #1044 (2 % + 2 kr), strhnutý z výplaty 482,08 (2. 12., spolu s #1043). Finančná služba bez MVA.",
+      "platba": "shopify_payments",
+      "doklad": false,
+      "zdroj": "shopify-poplatok:#1044"
+    },
+    {
+      "datum": "2026-11-30",
+      "typ": "vydavok",
+      "suma": 28.0,
+      "mva": 0,
+      "kategoria": "poplatky",
+      "kto": "Agder Sparebank",
+      "popis": "Bankové poplatky za 2026-11 — Mobilgiro m/meld 3 + Mobilgiro m/kid 3 + Visa varekjøp 5 trans. 10 + Varekjøp 6 trans. 12. Doklad = regnskapsbilag z banky (stiahnuť).",
+      "platba": "firemny_ucet",
+      "doklad": false,
+      "zdroj": "regnskapsbilag:2026-11"
     }
   ]
 }

@@ -2,7 +2,7 @@
  "ucet": "2907.31.44580",
  "banka": "Agder Sparebank",
  "rok": 2026,
- "poznamka": "Prepísané z papierových výpisov (fotky Luk 30. 11. 2026, fotky sa neukladajú). Dátum = deň zaúčtovania (Bokført). Typy: prijem, vydavok, poplatok, prevod_luk (Luk súkromne *4599 / Lukas Hric), prevod_zivnost (účet živnosti 2938.13.10130), hotovost, ine. Pôžička Lukovi (Luk 30. 11.): von 37 000 (jan) + 2 000 hotovosť (7. 8.) − 500 vklad hotovosti (6. 6.) − 1 000 (12. 8.) − 12 000 zápočet so zvyškom faktúry živnosti 528 → Luk dlhuje AS 25 500 (stav k 31. 10.). Vráti do konca 2026.",
+ "poznamka": "Prepísané z papierových výpisov (fotky Luk 30. 11. 2026, fotky sa neukladajú). Dátum = deň zaúčtovania (Bokført). Typy: prijem, vydavok, poplatok, prevod_luk (Luk súkromne *4599 / Lukas Hric), prevod_zivnost (účet živnosti 2938.13.10130), hotovost, ine. Pôžička Lukovi (Luk 30. 11.): von 37 000 (jan) + 2 000 hotovosť (7. 8.) − 500 vklad hotovosti (6. 6.) − 1 000 (12. 8.) − 12 000 zápočet so zvyškom faktúry živnosti 528 → Luk dlhuje AS 25 500 (stav k 31. 10.). Vráti do konca 2026. Depozit za lokál Hovlandsveien 1 (Vegårshei Eiendom 1 AS): 11 000 (2. 11.) + 10 375 (2. 12.) = 21 375 zaplatené (Luk 2. 12.) — záloha (pohľadávka AS voči prenajímateľovi), nie náklad; vráti sa pri ukončení nájmu.",
  "vypisy": [
   {
    "nr": 1,
@@ -343,6 +343,234 @@
      "par": "regnskapsbilag:2026-10"
     }
    ]
+  },
+  {
+   "nr": 8,
+   "od": "2026-11-01",
+   "do": "2026-11-30",
+   "zaciatok": 2269.59,
+   "koniec": 812.77,
+   "pohyby": [
+    {
+     "datum": "2026-11-02",
+     "text": "Fra: 2938 13 10130 (Lukas Hric Liten Husservice)",
+     "von": 0,
+     "dnu": 10000,
+     "typ": "prevod_zivnost",
+     "poznamka": "Zo živnosti do AS v deň platby depozitu — pôžička živnosti AS, alebo platba? (Luk)"
+    },
+    {
+     "datum": "2026-11-02",
+     "text": "Til: Ragde Eiendom AS / Vegårshei Eiendom 1 AS — Depositum Vegårshei, leie av lokale",
+     "von": 11000,
+     "dnu": 0,
+     "typ": "ine",
+     "par": "vysvetlene:depozit za lokál Hovlandsveien 1, 1. časť (spolu 21 375) — záloha AS, nie náklad (Luk 2. 12.)",
+     "ref": "50290729343"
+    },
+    {
+     "datum": "2026-11-09",
+     "text": "Karta 9.11 JYSK N552 Arendal",
+     "von": 391,
+     "dnu": 0,
+     "typ": "vydavok",
+     "par": "blocek:JYSK-0052-2514"
+    },
+    {
+     "datum": "2026-11-11",
+     "text": "Fra: Lukas Hric (Brukskonto)",
+     "von": 0,
+     "dnu": 2000,
+     "typ": "prevod_luk",
+     "poznamka": "Od Luka do AS — splátka pôžičky (dlh 25 500)? (Luk)"
+    },
+    {
+     "datum": "2026-11-11",
+     "text": "Karta 11.11 JYSK N607 Bamle Stathelle",
+     "von": 782,
+     "dnu": 0,
+     "typ": "vydavok",
+     "par": "blocek:JYSK-0107-1301"
+    },
+    {
+     "datum": "2026-11-12",
+     "text": "Karta 11.11 JYSK N557 Larvik",
+     "von": 1173,
+     "dnu": 0,
+     "typ": "vydavok",
+     "par": "blocek:JYSK-0057-5442"
+    },
+    {
+     "datum": "2026-11-16",
+     "text": "Karta 13.11 JYSK N552 Arendal",
+     "von": 777.4,
+     "dnu": 0,
+     "typ": "vydavok",
+     "par": "blocek:JYSK-0052-7201"
+    },
+    {
+     "datum": "2026-11-16",
+     "text": "Fra: Lukas Hric (Brukskonto)",
+     "von": 0,
+     "dnu": 1500,
+     "typ": "prevod_luk",
+     "poznamka": "Od Luka do AS — splátka pôžičky (dlh 25 500)? (Luk)"
+    },
+    {
+     "datum": "2026-11-16",
+     "text": "Til: Ragde Eiendom AS / Vegårshei Eiendom 1 AS",
+     "von": 1313,
+     "dnu": 0,
+     "typ": "vydavok",
+     "par": "faktura:VegarsheiEiendom-184820055"
+    },
+    {
+     "datum": "2026-11-18",
+     "text": "Vipps utbetaling 2000007, Vippsnr 1141880",
+     "von": 0,
+     "dnu": 1984.5,
+     "typ": "prijem",
+     "par": "vipps:utb-2000007-1141880",
+     "ciastocne": true,
+     "poznamka": "Predaj 16. 11. 2 019,85 − poplatok Vipps 35,35."
+    },
+    {
+     "datum": "2026-11-18",
+     "text": "Karta *2133 17.11 Anthropic Claude Sub",
+     "von": 183.2,
+     "dnu": 0,
+     "typ": "vydavok",
+     "par": "faktura:Anthropic-2694-1680-5031"
+    },
+    {
+     "datum": "2026-11-23",
+     "text": "Karta 20.11 JULA Arendal",
+     "von": 677,
+     "dnu": 0,
+     "typ": "vydavok",
+     "par": "blocek:JULA-63307-472323"
+    },
+    {
+     "datum": "2026-11-23",
+     "text": "Karta 20.11 Kjosavik AS (NorEngros) Arendal",
+     "von": 996.76,
+     "dnu": 0,
+     "typ": "vydavok",
+     "par": "blocek:NorEngros-45140100345485"
+    },
+    {
+     "datum": "2026-11-25",
+     "text": "Karta *2133 24.11 PostNord AS",
+     "von": 75,
+     "dnu": 0,
+     "typ": "vydavok",
+     "par": "faktura:PostNord-4253856"
+    },
+    {
+     "datum": "2026-11-26",
+     "text": "Fra: 9750 06 14955 FILIAL AF BANKING CIRCLE (Shopify Payments)",
+     "von": 0,
+     "dnu": 340.02,
+     "typ": "prijem",
+     "par": "shopify:#1041",
+     "ciastocne": true,
+     "poznamka": "Výplata za #1041 (349 − poplatok 8,98)."
+    },
+    {
+     "datum": "2026-11-26",
+     "text": "Karta *2133 25.11 PostNord AS",
+     "von": 75,
+     "dnu": 0,
+     "typ": "vydavok",
+     "par": "faktura:PostNord-4258483"
+    },
+    {
+     "datum": "2026-11-27",
+     "text": "Fra: 9750 06 14955 FILIAL AF BANKING CIRCLE (Shopify Payments)",
+     "von": 0,
+     "dnu": 340.02,
+     "typ": "prijem",
+     "par": "shopify:#1042",
+     "ciastocne": true,
+     "poznamka": "Výplata za #1042 (349 − poplatok 8,98)."
+    },
+    {
+     "datum": "2026-11-30",
+     "text": "Bankový poplatok: Mobilgiro m/meld",
+     "von": 3,
+     "dnu": 0,
+     "typ": "poplatok",
+     "par": "regnskapsbilag:2026-11"
+    },
+    {
+     "datum": "2026-11-30",
+     "text": "Bankový poplatok: Mobilgiro m/kid",
+     "von": 3,
+     "dnu": 0,
+     "typ": "poplatok",
+     "par": "regnskapsbilag:2026-11"
+    },
+    {
+     "datum": "2026-11-30",
+     "text": "Bankový poplatok: Visa varekjøp 5 trans.",
+     "von": 10,
+     "dnu": 0,
+     "typ": "poplatok",
+     "par": "regnskapsbilag:2026-11"
+    },
+    {
+     "datum": "2026-11-30",
+     "text": "Bankový poplatok: Varekjøp 6 trans.",
+     "von": 12,
+     "dnu": 0,
+     "typ": "poplatok",
+     "par": "regnskapsbilag:2026-11"
+    },
+    {
+     "datum": "2026-11-30",
+     "text": "Karta *2133 28.11 PostNord AS",
+     "von": 75,
+     "dnu": 0,
+     "typ": "vydavok",
+     "par": "faktura:PostNord-4271469"
+    },
+    {
+     "datum": "2026-11-30",
+     "text": "Karta *2133 28.11 PostNord AS",
+     "von": 75,
+     "dnu": 0,
+     "typ": "vydavok",
+     "par": "faktura:PostNord-4271491"
+    }
+   ]
+  },
+  {
+   "nr": 9,
+   "od": "2026-12-01",
+   "do": "2026-12-02",
+   "zaciatok": 812.77,
+   "koniec": 15644.85,
+   "pohyby": [
+    {
+     "datum": "2026-12-01",
+     "text": "Fra: Vegårshei kommune",
+     "von": 0,
+     "dnu": 14350,
+     "typ": "prijem",
+     "par": "faktura:20"
+    },
+    {
+     "datum": "2026-12-02",
+     "text": "Betaling (Shopify Payments, výplata #1043 + #1044)",
+     "von": 0,
+     "dnu": 482.08,
+     "typ": "prijem",
+     "par": "shopify:#1043",
+     "ciastocne": true,
+     "poznamka": "496 − poplatky 2 × 6,96; text v banke len „Betaling“, suma sedí presne na #1043 + #1044."
+    }
+   ],
+   "poznamka": "PRIEBEŽNE — z nettbanky (screenshot Luk 2. 12.), len zaúčtované pohyby. Rezervované 2. 12. (zatiaľ nie na výpise): depozit 2. časť −10 375, nájom dec −1 313, PostNord −77 ×2. Po zaúčtovaní doplniť."
   }
  ]
 }
