@@ -203,7 +203,7 @@ isokor-skandinavia.no/products/isokor-kjoleskapsrens
 | pi 11. 12. 10:30 | „Siste dag“ (square) | FB, IG, Threads | [odkaz](https://app.metricool.com/planner/calendar?blogId=7484747&openWithPostUuid=4736678417848746544) |
 | pi 11. 12. 12:00 | Story | FB, IG | [odkaz](https://app.metricool.com/planner/calendar?blogId=7484747&openWithPostUuid=-1166105884072917494) |
 
-**Ručne (Luk):** e-mail v Messaging na ne 6. 12. 9:30 (segment E-postabonnenter, obrázok `ukens_kjoleskapsrens_square.jpg` je už v Shopify Súboroch) · št 10. 12. večer anketa v IG Story (agent povedie) · Story odkaz-nálepka na IG sa cez Metricool nedá → ak chceš klikací odkaz v Story, pridaj ho ručne v appke.
+**Ručne (Luk):** e-mail v Messaging na ne 6. 12. 9:30 — texty na kopírovanie `02_PRACA/emaily/2026-12-06_nyhetsbrev_Ukens_produkt_Kjoleskapsrens.md` (+ obrázok s play `ukens_kjoleskapsrens_email_video.jpg` → odkaz na video mp4) (segment E-postabonnenter, obrázok `ukens_kjoleskapsrens_square.jpg` je už v Shopify Súboroch) · št 10. 12. večer anketa v IG Story (agent povedie) · Story odkaz-nálepka na IG sa cez Metricool nedá → ak chceš klikací odkaz v Story, pridaj ho ručne v appke.
 
 ## Popis produktu pre kampaň (Luk 2. 12.)
 Do nórskeho PDF pridaná sekcia „Om produktet – fra produktbeskrivelsen“: čo to je, čo odstraňuje a výsledok, na čo sa používa, postup (pretrepať, nastriekať, 2–3 min, vlhká handra, bez oplachovania, ~100 ml/m²), tip Isokor Polish, skladovanie — z popisu produktu na webe (preklad výrobcu). Vynechané len „og bakterier“.
