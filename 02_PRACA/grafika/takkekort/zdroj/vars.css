@@ -1,0 +1,11 @@
+@font-face{font-family:'Caveat0';src:url('fonts/Caveat_Wnz6HAc5bAfYB2Q7YjYYmg8.woff2');font-weight:400 700;}
+@font-face{font-family:'Caveat1';src:url('fonts/Caveat_Wnz6HAc5bAfYB2Q7ZjYY.woff2');font-weight:400 700;}
+@font-face{font-family:'Caveat2';src:url('fonts/Caveat_Wnz6HAc5bAfYB2Q7aDYYmg8.woff2');font-weight:400 700;}
+@font-face{font-family:'Caveat3';src:url('fonts/Caveat_Wnz6HAc5bAfYB2Q7azYYmg8.woff2');font-weight:400 700;}
+@font-face{font-family:'HomemadeApple0';src:url('fonts/HomemadeApple_Qw3EZQFXECDrI2q789EKQZJob0x6XHg.woff2');font-weight:400;}
+@font-face{font-family:'MrsSaintDelafield0';src:url('fonts/MrsSaintDelafield_v6-IGZDIOVXH9xtmTZfRagunqBw5WC62QKcnL_ub.woff2');font-weight:400;}
+@font-face{font-family:'MrsSaintDelafield1';src:url('fonts/MrsSaintDelafield_v6-IGZDIOVXH9xtmTZfRagunqBw5WC62QKknLw.woff2');font-weight:400;}
+@font-face{font-family:'ReenieBeanie0';src:url('fonts/ReenieBeanie_z7NSdR76eDkaJKZJFkkjuvWxXPq1qw.woff2');font-weight:400;}
+@font-face{font-family:'Sacramento0';src:url('fonts/Sacramento_buEzpo6gcdjy0EiZMBUG4C0f_Q.woff2');font-weight:400;}
+@font-face{font-family:'Sacramento1';src:url('fonts/Sacramento_buEzpo6gcdjy0EiZMBUG4CMf_exL.woff2');font-weight:400;}
+:root{--hand:'Caveat0','Caveat1','Caveat2','Caveat3',cursive;--script:'MrsSaintDelafield0','MrsSaintDelafield1',cursive;--apple:'HomemadeApple0',cursive;}
