@@ -79,7 +79,8 @@
     "hotovost",
     "vipps",
     "faktura_dodavatela",
-    "zaplatila_druha_firma"
+    "zaplatila_druha_firma",
+    "shopify_payments"
   ],
   "typy_aktivit": [
     "marketing",

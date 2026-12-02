@@ -2,12 +2,17 @@
 
 *Generuje `python3 _nastroje/banka.py 2026` z `banka/2026.json` — ručne neupravuj.*
 
-Účet 2907.31.44580 (Agder Sparebank) · výpisy 7 (1. 1.–31. 10.) · pohybov 31 · spárované **31** · treba riešiť **0**
+Účet 2907.31.44580 (Agder Sparebank) · výpisy 9 (1. 1.–2. 12.) · pohybov 56 · spárované **56** · treba riešiť **0**
 
 Zostatky sedia na všetkých výpisoch ✔
 
 ## Treba riešiť
 - nič ✔
+
+## Doklady zaplatené z účtu, ktoré na výpisoch nie sú
+- 1. 12. 1 313 — Vegårshei Eiendom 1 AS (`faktura:VegarsheiEiendom-184820056`)
+- 2. 12. 77 — PostNord (`faktura:PostNord-4286400`)
+- 2. 12. 77 — PostNord (`faktura:PostNord-4286417`)
 
 ## Pohyby podľa výpisov
 
@@ -76,3 +81,38 @@ Zostatky sedia na všetkých výpisoch ✔
 | 31. 10. | Bankový poplatok: Mobilgiro m/kid | −3 | ✅ agenda 31. 10. Agder Sparebank |
 | 31. 10. | Bankový poplatok: Mobilgiro m/meld | −3 | ✅ agenda 31. 10. Agder Sparebank |
 | 31. 10. | Bankový poplatok: Visa varekjøp | −2 | ✅ agenda 31. 10. Agder Sparebank |
+
+### Výpis 8 · 1. 11.–30. 11. · zostatok 2 269,59 → 812,77
+
+| Dátum | Pohyb | Suma | Doklad |
+|---|---|---:|---|
+| 2. 11. | Fra: 2938 13 10130 (Lukas Hric Liten Husservice) | 10 000 | ✅ Luk vracia pôžičku do AS (poslané z účtu živnosti) — Luk 2. 12. |
+| 2. 11. | Til: Ragde Eiendom AS / Vegårshei Eiendom 1 AS — Depositum Vegårshei, leie av lokale | −11 000 | ✅ depozit za lokál Hovlandsveien 1, 1. časť (spolu 21 375) — záloha AS, nie náklad (Luk 2. 12.) |
+| 9. 11. | Karta 9.11 JYSK N552 Arendal | −391 | ✅ agenda 9. 11. JYSK Arendal |
+| 11. 11. | Fra: Lukas Hric (Brukskonto) | 2 000 | ✅ Luk vracia pôžičku do AS — Luk 2. 12. |
+| 11. 11. | Karta 11.11 JYSK N607 Bamle Stathelle | −782 | ✅ agenda 11. 11. JYSK Stathelle (Bamble) |
+| 12. 11. | Karta 11.11 JYSK N557 Larvik | −1 173 | ✅ agenda 11. 11. JYSK Larvik |
+| 16. 11. | Karta 13.11 JYSK N552 Arendal | −777,40 | ✅ agenda 13. 11. JYSK Arendal |
+| 16. 11. | Fra: Lukas Hric (Brukskonto) | 1 500 | ✅ Luk vracia pôžičku do AS — Luk 2. 12. |
+| 16. 11. | Til: Ragde Eiendom AS / Vegårshei Eiendom 1 AS | −1 313 | ✅ agenda 4. 11. Vegårshei Eiendom 1 AS |
+| 18. 11. | Vipps utbetaling 2000007, Vippsnr 1141880 | 1 984,50 | ✅ čiastočná úhrada: Vipps kasa (2 019,85) |
+| 18. 11. | Karta *2133 17.11 Anthropic Claude Sub | −183,20 | ✅ agenda 17. 11. Anthropic Ireland |
+| 23. 11. | Karta 20.11 JULA Arendal | −677 | ✅ agenda 20. 11. JULA Arendal |
+| 23. 11. | Karta 20.11 Kjosavik AS (NorEngros) Arendal | −996,76 | ✅ agenda 20. 11. NorEngros Kjosavik Arendal |
+| 25. 11. | Karta *2133 24.11 PostNord AS | −75 | ✅ agenda 24. 11. PostNord |
+| 26. 11. | Fra: 9750 06 14955 FILIAL AF BANKING CIRCLE (Shopify Payments) | 340,02 | ✅ čiastočná úhrada: E-shop #1041 (349) |
+| 26. 11. | Karta *2133 25.11 PostNord AS | −75 | ✅ agenda 25. 11. PostNord |
+| 27. 11. | Fra: 9750 06 14955 FILIAL AF BANKING CIRCLE (Shopify Payments) | 340,02 | ✅ čiastočná úhrada: E-shop #1042 (349) |
+| 30. 11. | Bankový poplatok: Mobilgiro m/meld | −3 | ✅ agenda 30. 11. Agder Sparebank |
+| 30. 11. | Bankový poplatok: Mobilgiro m/kid | −3 | ✅ agenda 30. 11. Agder Sparebank |
+| 30. 11. | Bankový poplatok: Visa varekjøp 5 trans. | −10 | ✅ agenda 30. 11. Agder Sparebank |
+| 30. 11. | Bankový poplatok: Varekjøp 6 trans. | −12 | ✅ agenda 30. 11. Agder Sparebank |
+| 30. 11. | Karta *2133 28.11 PostNord AS | −75 | ✅ agenda 28. 11. PostNord |
+| 30. 11. | Karta *2133 28.11 PostNord AS | −75 | ✅ agenda 28. 11. PostNord |
+
+### Výpis 9 · 1. 12.–2. 12. · zostatok 812,77 → 15 644,85
+
+| Dátum | Pohyb | Suma | Doklad |
+|---|---|---:|---|
+| 1. 12. | Fra: Vegårshei kommune | 14 350 | ✅ Faktura 20 |
+| 2. 12. | Betaling (Shopify Payments, výplata #1043 + #1044) | 482,08 | ✅ čiastočná úhrada: E-shop #1043 (248) |
