@@ -31,6 +31,8 @@ https://isokor-skandinavia.no/products/isokor-kjoleskapsrens
 Ukens produkt: Isokor Kjøleskapsrens – rent kjøleskap før jul, 119,20 kr (20 % rabatt)
 ```
 
+**Farba tlačidla:** pozadie `#1f4d36` (tmavozelená ako web a obrázok), text `#ffffff`.
+
 **Text tlačidla:**
 ```
 Se Kjøleskapsrens
