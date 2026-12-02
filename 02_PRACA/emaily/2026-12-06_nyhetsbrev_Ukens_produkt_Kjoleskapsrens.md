@@ -16,11 +16,10 @@ Kjøleskapsrens for 119,20 kr fram til fredag. Ingen kode – rabatten trekkes i
 
 ## Poradie blokov (šablóna Prázdny)
 1. Logo
-2. **Obrázok** `ukens_kjoleskapsrens_square.jpg` (Shopify Súbory) → odkaz na produkt, alt text nižšie
+2. **Obrázok** `ukens_kjoleskapsrens_email.jpg` (fľaša, „Rent kjøleskap før jul“, 119,20 kr, tlačidlo — Luk 2. 12.) → odkaz na produkt, alt text nižšie
 3. **Text 1**
 4. **Tlačidlo** „Se Kjøleskapsrens“ → odkaz na produkt
-5. **Obrázok** `ukens_kjoleskapsrens_email_foto.jpg` (Lina pri chladničke, bez play) → odkaz na produkt (video je na stránke produktu), alt text nižšie
-6. **Text 2**
+5. **Text 2** (druhý obrázok netreba)
 
 **Odkaz na produkt (obrázok 1 + tlačidlo):**
 ```
@@ -29,19 +28,12 @@ https://isokor-skandinavia.no/products/isokor-kjoleskapsrens
 
 **Alt text obrázka 1:**
 ```
-Isokor Kjøleskapsrens – ukens produkt, 20 % rabatt
+Ukens produkt: Isokor Kjøleskapsrens – rent kjøleskap før jul, 119,20 kr (20 % rabatt)
 ```
 
 **Text tlačidla:**
 ```
 Se Kjøleskapsrens
-```
-
-**Odkaz obrázka 2:** rovnaký odkaz na produkt (video je pod fotkou produktu).
-
-**Alt text obrázka 2:**
-```
-Lina vasker kjøleskapet med Isokor Kjøleskapsrens
 ```
 
 **Text 1:**
@@ -79,5 +71,5 @@ www.isokor-skandinavia.no
 ```
 
 ## Pred naplánovaním
-- Odoslať test na mobil → kliknúť na oba obrázky aj tlačidlo (všetky vedú na produkt, kde je video).
+- Odoslať test na mobil → kliknúť na obrázok aj tlačidlo (obrázok aj tlačidlo vedú na produkt, kde je aj video).
 - **Naplánovať** (nie „Odoslať ihneď“) → nedeľa 6. 12. 2026, 9:30.

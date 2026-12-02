@@ -54,6 +54,25 @@
   .steg .side { position:absolute; right:64px; bottom:48px; font-weight:800; font-size:26px; letter-spacing:.18em; color:#6b7f71; }
   .steg .tag { position:absolute; left:40px; top:40px; font-weight:800; letter-spacing:.2em; text-transform:uppercase; font-size:24px;
     background:var(--cream); color:var(--green); padding:.55em 1.1em .5em; border-radius:999px; }
+
+  /* e-mail: jednoduchá karta na šírku */
+  .ep { position:relative; width:100vw; height:100vh; display:grid; grid-template-columns:46% 54%; background:var(--cream); overflow:hidden; }
+  .ep .img { position:relative; overflow:hidden; }
+  .ep .img img { width:100%; height:100%; object-fit:cover; object-position:50% 58%; }
+  .ep .badge2 { position:absolute; left:calc(46% - 95px); top:44px; width:190px; height:190px; border-radius:50%; background:var(--red); color:#fff;
+    display:flex; flex-direction:column; align-items:center; justify-content:center; box-shadow:0 14px 30px rgba(120,20,10,.35); transform:rotate(-8deg); z-index:2; }
+  .ep .badge2 b { font-weight:800; font-size:62px; line-height:.9; letter-spacing:-.02em; }
+  .ep .badge2 span { font-weight:700; font-size:17px; letter-spacing:.14em; text-transform:uppercase; margin-top:6px; }
+  .ep .txt { padding:70px 64px 56px 110px; display:flex; flex-direction:column; justify-content:center; background:radial-gradient(90% 70% at 70% 30%, #ffffff 0%, var(--cream) 70%); }
+  .ep .k { align-self:flex-start; font-weight:800; letter-spacing:.2em; text-transform:uppercase; font-size:18px; background:var(--green); color:var(--cream); padding:9px 18px 8px; border-radius:999px; }
+  .ep h1 { font-family:"DM Serif Display",serif; font-weight:400; color:var(--green); font-size:68px; line-height:1.02; margin-top:24px; }
+  .ep p { font-size:26px; font-weight:600; color:#3c5a47; margin-top:16px; line-height:1.3; }
+  .ep .pr { margin-top:30px; display:flex; align-items:baseline; gap:16px; }
+  .ep .pr .n { font-family:"DM Serif Display",serif; font-size:96px; color:var(--green); line-height:1; }
+  .ep .pr .n small { font-family:"Assistant"; font-weight:700; font-size:34px; margin-left:4px; }
+  .ep .pr .w { font-size:26px; font-weight:600; color:#6b7f71; text-decoration:line-through; text-decoration-thickness:3px; }
+  .ep .end { font-size:21px; font-weight:700; color:var(--red); margin-top:8px; }
+  .ep .cta { align-self:flex-start; margin-top:30px; background:var(--green); color:#fff; font-weight:800; font-size:26px; padding:18px 34px; border-radius:999px; }
 </style>
 </head>
 <body>
@@ -90,6 +109,12 @@ function kort(tittel, sub) {
 
 if (m === 'kort') root.innerHTML = kort(U.tittel, U.undertittel);
 if (m === 'forside') { root.innerHTML = kort(U.karusell_forside, 'Fire enkle steg. Bla videre →'); document.querySelector('h1').style.fontSize = (S.h1 * .78) + 'px'; }
+if (m === 'epost') {
+  root.innerHTML = `<div class="ep"><div class="img"><img src="${U.epost_foto || U.flaske_foto}"></div><div class="badge2"><b>−20&nbsp;%</b><span>hele uken</span></div>
+    <div class="txt"><div class="k">Ukens produkt</div><h1>${esc(U.epost_tittel)}</h1><p>${esc(U.epost_tekst)}</p>
+    <div class="pr"><span class="n">${esc(U.na)}<small>kr</small></span><span class="w">før ${esc(U.for)} kr</span></div>
+    <div class="end">${esc(U.uke)} · rabatten trekkes i kassen</div><div class="cta">${esc(U.epost_knapp)} →</div></div></div>`;
+}
 if (m === 'steg') {
   const i = +q.get('i'); const s = U.steg[i];
   root.innerHTML = `<div class="steg"><div class="bilde"><img src="${s.foto}" style="object-position:50% ${s.pos ?? 45}%"><div class="tag">Ukens produkt</div></div><div class="nr">${esc(s.nr)}</div>

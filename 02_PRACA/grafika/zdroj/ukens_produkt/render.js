@@ -15,6 +15,7 @@ const jobs = [
   ['portrait', 'forside', null, 1080, 1350, 'karusell_1'],
   ...U.steg.map((_, i) => ['portrait', 'steg', i, 1080, 1350, `karusell_${i + 2}`]),
   ['portrait', 'kort', null, 1080, 1350, `karusell_${U.steg.length + 2}`],
+  ...(U.epost_tittel ? [['epost', 'epost', null, 1200, 800, 'email']] : []),
 ];
 
 (async () => {
