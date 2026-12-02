@@ -30,7 +30,7 @@
 - ⚠️ **−20 % zo 149 = 119,20 kr** — písať presne, nezaokrúhľovať (cena v pokladni musí sedieť s reklamou).
 - ⚠️ **Cena „før"** = najnižšia verejná cena za posledných 30 dní (nórske pravidlá). Ak bol produkt v akcii, „før"-cenu neuvádzať, len „20 % rabatt".
 - ⚠️ Nyhetsbrev ide segmentu **„E-postabonnenter"** (aj ľudia z okienka na webe, ktorí nenakúpili) → **nikdy „takk for at du handlet"**.
-- ⚠️ Tvrdenia: žiadne baktérie / „99,99 %" / „uten kjemikalier" / „ufarlig" — staré texty na webe ich majú, preberať opatrne.
+- ⚠️ Tvrdenia: „fjerner opptil 99,99 % av proteinforurensning" (matrester, organisk smuss) **smieme** — je na etikete a ide o čistenie, nie dezinfekciu (Luk 2. 12.); nikdy ho nespájať s baktériami. Žiadne „uten kjemikalier" / „ufarlig".
 - ⚠️ Balíky (Badepakken, Kjøkkenpakken) do zľavy nedávať — majú vlastnú cenu s dopravou; v e-maile môžu byť ako P.S.
 - ⚠️ Ankety v Story Metricool nevie → Luk ručne v appke. TikTok foto len JPEG. Metricool nevie mazať príspevky.
 
