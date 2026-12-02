@@ -1,3 +1,17 @@
 {
-  "zaznamy": []
+  "zaznamy": [
+    {
+      "datum": "2026-11-30",
+      "typ": "vydavok",
+      "suma": 0,
+      "suma_eur": 16.2,
+      "mva": 0,
+      "kategoria": "telefon_internet",
+      "kto": "Google Cloud EMEA Limited (Irsko)",
+      "popis": "Google Workspace 1.–30. 11. 2026, faktúra 5757912565 (Fakturerings-ID 2604-5268-4275), 16,20 € bez MVA. ⚠️ SUMA V NOK CHÝBA — doplniť zo screenshotu výpisu živnosti (Luk dodá). Zahraničná služba bez nórskej MVA (snudd avregning rieši účtovníčka). Na faktúre doména isokor.skandinavia@gmail.com (e-mail AS), faktúra znie na živnosť.",
+      "platba": "ucet_zivnosti",
+      "doklad": true,
+      "zdroj": "faktura:Google-5757912565"
+    }
+  ]
 }
