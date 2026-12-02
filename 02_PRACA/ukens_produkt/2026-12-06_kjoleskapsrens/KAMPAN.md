@@ -69,7 +69,7 @@ Denne uken er det Isokor Kjøleskapsrens.
 
 Før julematen skal inn, trenger de fleste kjøleskap en skikkelig runde. Det er sjelden selve vaskingen som er problemet. Det er lukten av vaskemiddel rett ved siden av maten, og at man må skylle etterpå.
 
-Kjøleskapsrensen er laget for akkurat dette. Du rister flasken, sprayer på hyller, vegger og dørlister, lar det virke i 2–3 minutter og tørker av med en fuktig klut. Ingen skylling – maten kan settes rett inn igjen. Den fjerner opptil 99,99 % av proteinforurensning – altså matrester og organisk smuss – avfetter uten striper og tar vond lukt. Den kan brukes i kjøleskap, fryser og kjøleboks, innvendig og utvendig.
+Kjøleskapsrensen er laget for akkurat dette. Du rister flasken, sprayer på hyller, vegger og dørlister, lar det virke i 2–3 minutter og tørker av med en fuktig klut. Ingen skylling – maten kan settes rett inn igjen. Den fjerner opptil 99,99 % av proteinforurensning – altså matrester og organisk smuss – avfetter uten striper og tar vond lukt. Den kan brukes i kjøleskap, fryser og kjøleboks, innvendig og utvendig, og på kjøkkenbenker, hyller og plast-, glass- og metalldeler på apparater.
 
 Den er naturlig, biologisk nedbrytbar og sertifisert med V-Label.
 
@@ -151,7 +151,7 @@ isokor-skandinavia.no/blogs/nyheter/slik-far-du-et-skinnende-rent-kjoleskap-helt
 
 #kjøleskap #rengjøringstips #julevask
 ```
-**Blog (existujúci článok 31. 7.):** pred zdieľaním navrhujem opraviť 3 vety — inak by sme v týždni posielali ľudí na tvrdenia, ktorým sa vyhýbame:
+**Blog (existujúci článok 31. 7.):** ✅ **Luk 2. 12.: e-shop a blog ostávajú, ako sú** (text výrobcu). Pôvodný návrh agenta bol opraviť 3 vety — inak by sme v týždni posielali ľudí na tvrdenia, ktorým sa vyhýbame:
 - „Fjerner opptil 99,99 % av proteinforurensning … eliminere usynlige bakterier" → **99,99 % proteinforurensning nechať** (je na etikete výrobcu, ide o čistenie — odstránenie zvyškov jedla a organickej špiny), ale **vyhodiť „bakterier“** (tvrdenie o baktériách = biocíd). Luk 2. 12.: nie je to dezinfekcia, odstraňuje proteínové znečistenie, zvyšky jedla, odmasťuje.
 - „helt uten kjemikalier / kjemikaliefri" (aj v nadpise) → „med naturlige ingredienser" (všetko je chémia; Forbrukertilsynet také tvrdenie nemá rád). URL článku nechať, mení sa len text.
 - „helt ufarlig" → „skånsom".
@@ -183,6 +183,9 @@ isokor-skandinavia.no/products/isokor-kjoleskapsrens
 3. Naplánujem v Metricoole ne–pi podľa kalendára; pošlem ti odkazy na plánovač.
 4. Ty: e-mail v Messaging (postup `07_SCHEMY/NEDELNY_EMAIL.md`, segment **E-postabonnenter**), test na mobil, naplánovať ne 9:30.
 5. Ne po 10:30 overím zverejnenie (PUBLISHED + odkaz); po 14. 12. výsledky sem.
+
+## Popis produktu pre kampaň (Luk 2. 12.)
+Do nórskeho PDF pridaná sekcia „Om produktet – fra produktbeskrivelsen“: čo to je, čo odstraňuje a výsledok, na čo sa používa, postup (pretrepať, nastriekať, 2–3 min, vlhká handra, bez oplachovania, ~100 ml/m²), tip Isokor Polish, skladovanie — z popisu produktu na webe (preklad výrobcu). Vynechané len „og bakterier“.
 
 ## Výsledky (po 14. 12.)
 *(doplní agent)*
