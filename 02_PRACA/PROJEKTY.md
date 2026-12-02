@@ -64,7 +64,7 @@
 
 ## Firemný systém → produkt HUGSA (vlastné použitie + predaj firmám) — od 29. 11. 2026
 - **Čo:** faktúry, dodacie listy, klienti, sledovanie financií, priebežné raporty pre malé firmy; dane a výpočty robí účtovník
-- **Stav:** 🟢 základ beží pre AS aj živnosť (`_nastroje/faktura.py`, `folgeseddel.py`, `agenda.py`, `kjorebok.py`, `firmy.py`); ✅ zoznam klientov (29. 11., `_nastroje/klienti.py`, `02_PRACA/klienti/`)
+- **Stav:** 🟢 základ beží pre AS aj živnosť (`_nastroje/faktura.py`, `folgeseddel.py`, `agenda.py`, `kjorebok.py`, `firmy.py`); ✅ zoznam klientov (29. 11., `_nastroje/klienti.py`, `02_PRACA/klienti/`) · ✅ banka AS jan–nov spárovaná 56/56 (2. 12., `_nastroje/banka.py`), e-shop + poplatky v agende, MVA v Shopify zapnuté
 - **Produkt:** `11_PRODUKT/HUGSA/` v1.0 návrh — mozog bez kurzu a bez Lukových údajov, `/nastav` s fázou „firma a dokumenty“; dodáva Isokor Skandinavia AS (neskôr iná firma); ✅ firemné nástroje + faktúra podľa fotky (29. 11.), ⏳ **ďalší doplnok: evidencia pracovného času** (začiatok/koniec, projekt, pauzy, raport), ⏳ skúška na reálnom klientovi, ⏳ overiť ochrannú známku; kniha jázd ✖ (GPS)
 - **Pravidlo:** stavať pre ľubovoľnú firmu, Isokor má prednosť → `08_ROZHODNUTIA/2026-11-29_smer_isokor_a_firemny_system.md`
 
