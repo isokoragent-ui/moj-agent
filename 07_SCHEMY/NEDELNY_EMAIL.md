@@ -7,7 +7,7 @@
 1. **Do štvrtka:** agent napíše text (nórsky, `03_STYL/HLAS.md`) do `02_PRACA/emaily/RRRR-MM-DD_nyhetsbrev_<tema>.md` → Luk schváli.
 2. Messaging → **Vytvoriť správu** → E-mail → šablóna **Prázdny** → Vybrať.
 3. Príjemca: segment **„Nyhetsbrev – kunder med kjøp“** (kupujúci so súhlasom; vytvorený agentom cez API, 23 ľudí k 28. 10.). Predmet + Text ukážky.
-4. Obsah zhora: logo → obrázok (URL = produkt, alt text) → jeden textový blok (skopírovať celý text naraz) → tlačidlo s odkazom na produkt.
+4. Obsah zhora: logo → obrázok (URL = produkt, alt text) → jeden textový blok (skopírovať celý text naraz) → tlačidlo s odkazom na produkt. Farba tlačidla `#1f4d36`, text biely `#ffffff` (Luk 2. 12.).
 5. **Odoslať test** → Luk otvorí na mobile, klikne na obrázok aj tlačidlo.
 6. Skontrolovať → **Naplánovať** (NIE „Odoslať ihneď“) → ne 9:30.
 7. Pondelok: agent zapíše otvorenia / kliky / predaje / odhlásenia do súboru e-mailu.
