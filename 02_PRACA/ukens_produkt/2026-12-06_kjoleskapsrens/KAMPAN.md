@@ -25,11 +25,11 @@
 | `ukens_kjoleskapsrens_square.jpg` 1080×1080 | e-mail, piatok, TikTok foto |
 | `ukens_kjoleskapsrens_story.jpg` 1080×1920 | Story FB/IG, Snapchat |
 | `ukens_kjoleskapsrens_karusell_1–6.jpg` 1080×1350 | návod „Slik vasker du kjøleskapet" (ut) |
-| `ukens_kjoleskapsrens_reel_9x16.mp4` 14,9 s, pôvodná melódia z Lukovho videa | Reels, TikTok, YouTube Shorts (po) |
+| `ukens_kjoleskapsrens_reel_9x16.mp4` 17,4 s, **Linin hlas** + titulky + cenový panel | Reels, TikTok, YouTube Shorts (po) |
 | `materialy/video_original_Luk.mp4` | Lukov originál (15 s) |
 | `Kampanjeplan_Ukens_produkt_Kjoleskapsrens_NO.pdf` | **celý plán po nórsky pre kolegyňu** (7 strán; zdroj `dokument/kampanje_no.html`) |
 
-Reel = Lukovo video (0–11,9 s) s nórskymi titulkami → záverečná karta s cenou (3,4 s). **Zvuk = pôvodná melódia z videa** (Luk 1. 12.; spúšťač `--povodny-zvuk`). Koniec originálu (fľaša „FRIDGE CLEANER" so starou anglickou etiketou) som vystrihol — na webe a v grafikách je nórska etiketa „Kjøleskapsrens".
+Reel (2. 12.) = **Linino ostré video s nahovoreným hlasom** (`materialy/video_Lina_hlas.mp4`) + titulky podľa jej textovej verzie („Rist flasken og spray på“ → „La det virke 2–3 minutter“ → „Tørk av med fuktig klut“ → „Isokor Fridge Cleaner – rent kjøleskap til jul“) + na zábere fľaše cenový panel −20 % / 119,20 kr, posledný záber podržaný 2,5 s. Skript `reel_hlas.py`. **Fľaša s pôvodnou etiketou „Fridge Cleaner“ ostáva zámerne** (Luk 2. 12.: najprv dopredáme túto edíciu, nová nórska etiketa neskôr) — aj v grafikách je fotka tejto fľaše. Postup v textoch zjednotený s Linou: pretrepať, nastriekať, nechať pôsobiť 2–3 min, utrieť vlhkou handrou.
 Zdroj grafík: `02_PRACA/grafika/zdroj/ukens_produkt/` (šablóna pre každý týždeň).
 
 ---
@@ -69,7 +69,7 @@ Denne uken er det Isokor Kjøleskapsrens.
 
 Før julematen skal inn, trenger de fleste kjøleskap en skikkelig runde. Det er sjelden selve vaskingen som er problemet. Det er lukten av vaskemiddel rett ved siden av maten, og at man må skylle etterpå.
 
-Kjøleskapsrensen er laget for akkurat dette. Du sprayer på hyller, vegger og dørlister, lar det virke et lite øyeblikk og tørker av. Ingen skylling – maten kan settes rett inn igjen. Den fjerner matrester og vond lukt, og kan brukes i kjøleskap, fryser og kjøleboks, innvendig og utvendig.
+Kjøleskapsrensen er laget for akkurat dette. Du rister flasken, sprayer på hyller, vegger og dørlister, lar det virke i 2–3 minutter og tørker av med en fuktig klut. Ingen skylling – maten kan settes rett inn igjen. Den fjerner matrester og vond lukt, og kan brukes i kjøleskap, fryser og kjøleboks, innvendig og utvendig.
 
 Den er naturlig, biologisk nedbrytbar og sertifisert med V-Label.
 
@@ -110,7 +110,7 @@ Hver søndag løfter vi fram ett nytt produkt.
 
 ## 3) Po 7. 12. 19:00 — Reel · IG + FB Reels, TikTok, YouTube Shorts
 ```
-Spray, tørk av – ferdig. Kjøleskapet klart til julematen, uten å skylle etterpå.
+Rist, spray, la virke 2–3 minutter og tørk av. Kjøleskapet klart til julematen, uten å skylle etterpå.
 
 Ukens produkt: Isokor Kjøleskapsrens, 20 % rabatt t.o.m. fredag 11. desember.
 isokor-skandinavia.no
@@ -118,16 +118,17 @@ isokor-skandinavia.no
 #kjøleskap #julevask #rengjøringstips #renhold #isokor
 ```
 YouTube názov: **Slik vasker du kjøleskapet uten å skylle etterpå | Isokor Kjøleskapsrens**
-Titulky vo videu: „Kjøleskapet før julematen?" → „Spray på, la det virke" → „Tørk av. Ingen skylling." → „Naturlig og biologisk nedbrytbar" → karta s cenou.
+Vo videu hovorí Lina; titulky: „Rist flasken og spray på" → „La det virke 2–3 minutter" → „Tørk av med fuktig klut" → „Isokor Fridge Cleaner – rent kjøleskap til jul" + cena.
 
 ## 4) Ut 8. 12. 10:30 — karusel návod (6 slajdov) · FB, IG · Threads slajdy 1, 2, 4, 6
 ```
 Slik vasker du kjøleskapet – uten å skylle etterpå 👇
 
 1. Tøm hyllene og ta ut skuffene.
-2. Spray på. Hyller, vegger og dørlister. La det virke et lite øyeblikk.
-3. Tørk av med en ren mikrofiberklut.
-4. Sett maten rett inn. Ingen skylling.
+2. Rist flasken og spray på hyller, vegger og dørlister.
+3. La det virke i 2–3 minutter.
+4. Tørk av med en fuktig klut.
+5. Sett maten rett inn. Ingen skylling.
 
 Lagre innlegget til juleklargjøringen.
 
