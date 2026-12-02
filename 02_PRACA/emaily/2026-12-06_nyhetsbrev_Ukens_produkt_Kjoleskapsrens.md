@@ -19,7 +19,7 @@ Kjøleskapsrens for 119,20 kr fram til fredag. Ingen kode – rabatten trekkes i
 2. **Obrázok** `ukens_kjoleskapsrens_square.jpg` (Shopify Súbory) → odkaz na produkt, alt text nižšie
 3. **Text 1**
 4. **Tlačidlo** „Se Kjøleskapsrens“ → odkaz na produkt
-5. **Obrázok** `ukens_kjoleskapsrens_email_video.jpg` (play) → odkaz na video, alt text nižšie
+5. **Obrázok** `ukens_kjoleskapsrens_email_foto.jpg` (Lina pri chladničke, bez play) → odkaz na produkt (video je na stránke produktu), alt text nižšie
 6. **Text 2**
 
 **Odkaz na produkt (obrázok 1 + tlačidlo):**
@@ -37,14 +37,11 @@ Isokor Kjøleskapsrens – ukens produkt, 20 % rabatt
 Se Kjøleskapsrens
 ```
 
-**Odkaz na video (obrázok 2 s play):**
-```
-https://cdn.shopify.com/s/files/1/0719/7389/6371/files/ukens_kjoleskapsrens_reel_9x16.mp4?v=1796222173
-```
+**Odkaz obrázka 2:** rovnaký odkaz na produkt (video je pod fotkou produktu).
 
 **Alt text obrázka 2:**
 ```
-Se hvordan Isokor Kjøleskapsrens brukes – video
+Lina vasker kjøleskapet med Isokor Kjøleskapsrens
 ```
 
 **Text 1:**
@@ -66,7 +63,7 @@ Denne uken koster den 119,20 kr i stedet for 149 kr. Du trenger ingen kode – r
 
 **Text 2:**
 ```
-Se på videoen hvordan Lina vasker kjøleskapet – det tar bare noen minutter.
+På produktsiden finner du en kort video der Lina viser hvordan det gjøres – det tar bare noen minutter.
 
 Et lite tips: tørk også over gummilistene på døra. Der samler det seg mest, og det er ofte der lukten sitter.
 
@@ -82,5 +79,5 @@ www.isokor-skandinavia.no
 ```
 
 ## Pred naplánovaním
-- Odoslať test na mobil → kliknúť na oba obrázky aj tlačidlo (produkt, video sa musí prehrať).
+- Odoslať test na mobil → kliknúť na oba obrázky aj tlačidlo (všetky vedú na produkt, kde je video).
 - **Naplánovať** (nie „Odoslať ihneď“) → nedeľa 6. 12. 2026, 9:30.
