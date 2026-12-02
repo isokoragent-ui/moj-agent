@@ -1,0 +1,64 @@
+{
+  "zaznamy": [
+    {
+      "datum": "2026-12-01",
+      "typ": "vydavok",
+      "suma": 1313.0,
+      "mva": 25,
+      "kategoria": "obchod_dielna",
+      "kto": "Vegårshei Eiendom 1 AS",
+      "popis": "Faktúra 184820056 — nájom Hovlandsveien 1, december 2026: nájom 7 500 − zľava 7 500 = 0, spoločné náklady (fellesutgifter) 1 050 + MVA 262,50 (+0,50 zaokr.). Splatná 1. 12., zaplatená z účtu AS 2. 12. (na faktúre „BET.“).",
+      "platba": "firemny_ucet",
+      "doklad": true,
+      "zdroj": "faktura:VegarsheiEiendom-184820056"
+    },
+    {
+      "datum": "2026-12-01",
+      "typ": "prijem",
+      "suma": 248.0,
+      "mva": 25,
+      "kanal": "eshop",
+      "kto": "E-shop #1045",
+      "popis": "Shopify objednávka #1045 — Isokor Muggfjerner (149 + doprava 99), doručenie Seim. Platba Shopify Payments; suma s MVA (v Shopify je daň 0 — MVA počíta agenda/účtovníčka).",
+      "platba": "shopify_payments",
+      "doklad": true,
+      "zdroj": "shopify:#1045"
+    },
+    {
+      "datum": "2026-12-02",
+      "typ": "vydavok",
+      "suma": 77.0,
+      "mva": 25,
+      "kategoria": "doprava",
+      "kto": "PostNord",
+      "popis": "Zásielka 5 kg (Service Point, pakkeautomat) do Seim — e-shop #1045, objednávka 1003816897, transakcia 4286400 (10:22) — 61,60 + MVA 15,40. Karta AS (Visa). Pozor: PostNord zdražil 75 → 77.",
+      "platba": "firemna_karta",
+      "doklad": true,
+      "zdroj": "faktura:PostNord-4286400"
+    },
+    {
+      "datum": "2026-12-02",
+      "typ": "vydavok",
+      "suma": 77.0,
+      "mva": 25,
+      "kategoria": "doprava",
+      "kto": "PostNord",
+      "popis": "Zásielka 5 kg (Service Point, pakkeautomat) do Grimstadu — e-shop #1046, objednávka 1003816914, transakcia 4286417 (10:24) — 61,60 + MVA 15,40. Karta AS (Visa).",
+      "platba": "firemna_karta",
+      "doklad": true,
+      "zdroj": "faktura:PostNord-4286417"
+    },
+    {
+      "datum": "2026-12-02",
+      "typ": "prijem",
+      "suma": 349.0,
+      "mva": 25,
+      "kanal": "eshop",
+      "kto": "E-shop #1046",
+      "popis": "Shopify objednávka #1046 — Isokor Badepakken, doručenie Grimstad. Platba Shopify Payments; suma s MVA (v Shopify je daň 0 — MVA počíta agenda/účtovníčka).",
+      "platba": "shopify_payments",
+      "doklad": true,
+      "zdroj": "shopify:#1046"
+    }
+  ]
+}
