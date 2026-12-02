@@ -1,6 +1,6 @@
 # Ukens produkt č. 1 — Isokor Kjøleskapsrens · ne 6. 12. – pi 11. 12. 2026
 
-*Pripravil agent 1. 12. 2026 (ut) · okno „Ukens produkt" · stav: 📝 **čaká na Lukovo „áno"** — nič nie je naplánované ani zverejnené, zľava nie je vytvorená.*
+*Pripravil agent 1. 12. 2026 (ut) · okno „Ukens produkt" · stav: ✅ **NAPLÁNOVANÉ 2. 12. (Luk „áno")** — zľava vytvorená, príspevky v Metricoole; ručne: e-mail (Messaging), anketa št.*
 *Postup, ako to beží každý týždeň → `07_SCHEMY/UKENS_PRODUKT.md`*
 
 ## Produkt (overené cez Shopify API 1. 12.)
@@ -94,7 +94,7 @@ www.isokor-skandinavia.no
 ```
 Ukens produkt: Isokor Kjøleskapsrens – 20 % rabatt hele uken 🧊
 
-Før julematen skal inn, trenger kjøleskapet en runde. Spray på, la det virke litt og tørk av. Ingen skylling – maten kan settes rett inn igjen.
+Før julematen skal inn, trenger kjøleskapet en runde. Rist, spray på, la virke 2–3 minutter og tørk av. Ingen skylling.
 
 Naturlig · Biologisk nedbrytbar · V-Label
 
@@ -183,6 +183,27 @@ isokor-skandinavia.no/products/isokor-kjoleskapsrens
 3. Naplánujem v Metricoole ne–pi podľa kalendára; pošlem ti odkazy na plánovač.
 4. Ty: e-mail v Messaging (postup `07_SCHEMY/NEDELNY_EMAIL.md`, segment **E-postabonnenter**), test na mobil, naplánovať ne 9:30.
 5. Ne po 10:30 overím zverejnenie (PUBLISHED + odkaz); po 14. 12. výsledky sem.
+
+
+## ✅ NAPLÁNOVANÉ 2. 12. 2026 (Luk „áno“)
+**Zľava:** `gid://shopify/DiscountAutomaticNode/1280551387315` „Ukens produkt – Kjøleskapsrens −20 %“, automatická, len produkt Isokor Kjøleskapsrens, 0.2, ne 6. 12. 00:00 – pi 11. 12. 23:59 Oslo, kombinuje sa len s dopravou; stav **SCHEDULED** (overené čítaním).
+
+**Shopify Súbory (verejné odkazy, `?v=1796222173`):** `cdn.shopify.com/s/files/1/0719/7389/6371/files/` + ukens_kjoleskapsrens_portrait.jpg · _square.jpg · _story.jpg · _karusell_1–5.jpg · _reel_9x16.mp4 (GenericFile, plná kvalita).
+
+**Metricool (autoPublish):**
+| Kedy (Oslo) | Čo | Siete | Plánovač |
+|---|---|---|---|
+| ne 6. 12. 10:30 | príspevok „Ukens produkt“ (portrait) | FB, IG, Threads | [odkaz](https://app.metricool.com/planner/calendar?blogId=7484747&openWithPostUuid=-4522798093556758427) |
+| ne 6. 12. 10:35 | Google publikácia (square) | Google | [odkaz](https://app.metricool.com/planner/calendar?blogId=7484747&openWithPostUuid=-5597787110003947290) |
+| ne 6. 12. 12:00 | Story | FB, IG | [odkaz](https://app.metricool.com/planner/calendar?blogId=7484747&openWithPostUuid=515531481283971256) |
+| po 7. 12. 19:00 | Reel (Linin hlas) | FB Reel, IG Reel, TikTok, YouTube Short | [odkaz](https://app.metricool.com/planner/calendar?blogId=7484747&openWithPostUuid=-7317287902562071274) |
+| ut 8. 12. 10:30 | karusel 6 | FB, IG | [odkaz](https://app.metricool.com/planner/calendar?blogId=7484747&openWithPostUuid=-2973185268591933026) |
+| ut 8. 12. 10:30 | karusel 4 | Threads | [odkaz](https://app.metricool.com/planner/calendar?blogId=7484747&openWithPostUuid=125253297259825126) |
+| st 9. 12. 10:30 | tip „3 steder“ + blog | FB, IG, Threads | [odkaz](https://app.metricool.com/planner/calendar?blogId=7484747&openWithPostUuid=2560072823125197797) |
+| pi 11. 12. 10:30 | „Siste dag“ (square) | FB, IG, Threads | [odkaz](https://app.metricool.com/planner/calendar?blogId=7484747&openWithPostUuid=4736678417848746544) |
+| pi 11. 12. 12:00 | Story | FB, IG | [odkaz](https://app.metricool.com/planner/calendar?blogId=7484747&openWithPostUuid=-1166105884072917494) |
+
+**Ručne (Luk):** e-mail v Messaging na ne 6. 12. 9:30 (segment E-postabonnenter, obrázok `ukens_kjoleskapsrens_square.jpg` je už v Shopify Súboroch) · št 10. 12. večer anketa v IG Story (agent povedie) · Story odkaz-nálepka na IG sa cez Metricool nedá → ak chceš klikací odkaz v Story, pridaj ho ručne v appke.
 
 ## Popis produktu pre kampaň (Luk 2. 12.)
 Do nórskeho PDF pridaná sekcia „Om produktet – fra produktbeskrivelsen“: čo to je, čo odstraňuje a výsledok, na čo sa používa, postup (pretrepať, nastriekať, 2–3 min, vlhká handra, bez oplachovania, ~100 ml/m²), tip Isokor Polish, skladovanie — z popisu produktu na webe (preklad výrobcu). Vynechané len „og bakterier“.
