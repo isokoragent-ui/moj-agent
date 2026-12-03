@@ -76,4 +76,4 @@ Jeden e-mail týždenne – a nezmeškáš žiadnu akciu. Každú nedeľu predst
 
 ## Shot pod hlas „e-post / tips / nyheter“ (3. 12.)
 `video_nyhetsbrev/shot_epost_15s_bez_zvuku.mp4` — 15 s, 1080×1920, bez zvuku a textu (hlas dorobí Luk):
-0–6,5 s scrollovanie nyhetsbrevu v mobile (Lukova nahrávka obrazovky, orezané lišty) · 6,5–10 s Lina strieka a utiera chladničku (tip) · 10–12,5 s Junior (novinka) · 12,5–15 s Sofarens; fotky s pomalým priblížením.
+0–6,5 s scrollovanie nyhetsbrevu v mobile (Lukova nahrávka obrazovky, orezané lišty) · 6,5–10 s Lina strieka a utiera chladničku (tip) · 10–12,5 s Junior (novinka) · 12,5–15 s Sofarens v obývačke so sivým gaučom (`grafika/zdroj/sofarens/sofarens_obyvacka_9x16.png` — pozadie z AI fotky, stará fľaša vymazaná, nová NO fľaša); fotky s pomalým priblížením.
