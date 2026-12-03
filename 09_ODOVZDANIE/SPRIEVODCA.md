@@ -1,6 +1,6 @@
 # Sprievodca — kde som
 
-*Deň 47 od začiatku · 12 z 16 míľnikov · aktualizuje sa samo pri každom štarte*
+*Deň 48 od začiatku · 12 z 16 míľnikov · aktualizuje sa samo pri každom štarte*
 
   ✅ Agent ťa pozná
   ✅ Agent vie, ako znieš
