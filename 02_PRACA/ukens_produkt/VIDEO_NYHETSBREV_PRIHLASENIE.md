@@ -73,3 +73,7 @@ Jeden e-mail týždenne – a nezmeškáš žiadnu akciu. Každú nedeľu predst
 - Odkaz v bio na Instagrame: úvodná stránka webu (na IG sa odkaz v texte nedá kliknúť).
 - Kedy: najlepšie **sobota pred nedeľou s nyhetsbrevom** — nech sa ľudia prihlásia ešte pred odoslaním. Opakovať raz za mesiac ako Story.
 - ⚠️ Pravidlo: v texte sľubujeme len to, čo naozaj robíme — 1 e-mail týždenne, 20 % na produkt týždňa, odhlásenie kedykoľvek.
+
+## Shot pod hlas „e-post / tips / nyheter“ (3. 12.)
+`video_nyhetsbrev/shot_epost_15s_bez_zvuku.mp4` — 15 s, 1080×1920, bez zvuku a textu (hlas dorobí Luk):
+0–6,5 s scrollovanie nyhetsbrevu v mobile (Lukova nahrávka obrazovky, orezané lišty) · 6,5–10 s Lina strieka a utiera chladničku (tip) · 10–12,5 s Junior (novinka) · 12,5–15 s Sofarens; fotky s pomalým priblížením.
