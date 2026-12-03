@@ -78,3 +78,7 @@ Jeden e-mail týždenne – a nezmeškáš žiadnu akciu. Každú nedeľu predst
 `video_nyhetsbrev/shot_epost_15s_bez_zvuku.mp4` — 15 s, 1080×1920, bez zvuku a textu (hlas dorobí Luk):
 0–3 s obálka priletí a točí sa, odznak „1“, otvorí sa, vyjde list = nyhetsbrev a priblíži sa na celú obrazovku (`video_nyhetsbrev/zdroj/intro.html` + `rend.js`, Playwright po snímkach) · 3–7,5 s scrollovanie nyhetsbrevu v mobile · 7,5–10,5 s Lina strieka a utiera chladničku (tip) · 10,5–12,75 s Junior (novinka) · 12,75–15 s Cleaner v kuchyni (Lukov obrázok → `grafika/zdroj/cleaner_kuchyna_9x16.png`).
 Odložené: Sofarens v obývačke `grafika/zdroj/sofarens/sofarens_obyvacka_9x16.png`.
+
+## Ukážka prihlásenia na webe (3. 12.)
+`video_nyhetsbrev/ukazka_prihlasenie_na_webe.mp4` — 18 s, 1080×1920, bez zvuku. Z Lukovej nahrávky obrazovky (37 s): vystrihnutý Google, písanie adresy a čakanie; orezaná lišta s časom, karty a adresný riadok. Úvod „Få ukens tilbud på e-post / Slik melder du deg på“ · úvodná stránka a scroll k formuláru · klik do poľa, e-mail (**rozmazaný** — lukas@…), odoslanie · stránka s hCaptcha · záver „Meld deg på nyhetsbrevet / Ukens produkt −20 % hver søndag / isokor-skandinavia.no“. Počas ukážky hore logo, dole adresa webu. Karty: `zdroj/cards.html` + `cards.js`; logo webu ako PNG: `grafika/zdroj/logo_isokor_web_tmave.png`.
+⚠️ Po odoslaní web ukáže hCaptcha „I am human“ — v nahrávke nie je potvrdenie prihlásenia.
