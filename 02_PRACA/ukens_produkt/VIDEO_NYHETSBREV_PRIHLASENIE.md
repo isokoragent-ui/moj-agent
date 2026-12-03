@@ -74,6 +74,7 @@ Jeden e-mail týždenne – a nezmeškáš žiadnu akciu. Každú nedeľu predst
 - Kedy: najlepšie **sobota pred nedeľou s nyhetsbrevom** — nech sa ľudia prihlásia ešte pred odoslaním. Opakovať raz za mesiac ako Story.
 - ⚠️ Pravidlo: v texte sľubujeme len to, čo naozaj robíme — 1 e-mail týždenne, 20 % na produkt týždňa, odhlásenie kedykoľvek.
 
-## Shot pod hlas „e-post / tips / nyheter“ (3. 12.)
+## Shot pod hlas „e-post / tips / nyheter“ (3. 12., v2)
 `video_nyhetsbrev/shot_epost_15s_bez_zvuku.mp4` — 15 s, 1080×1920, bez zvuku a textu (hlas dorobí Luk):
-0–6,5 s scrollovanie nyhetsbrevu v mobile (Lukova nahrávka obrazovky, orezané lišty) · 6,5–10 s Lina strieka a utiera chladničku (tip) · 10–12,5 s Junior (novinka) · 12,5–15 s Sofarens v obývačke so sivým gaučom (`grafika/zdroj/sofarens/sofarens_obyvacka_9x16.png` — pozadie z AI fotky, stará fľaša vymazaná, nová NO fľaša); fotky s pomalým priblížením.
+0–3 s obálka priletí a točí sa, odznak „1“, otvorí sa, vyjde list = nyhetsbrev a priblíži sa na celú obrazovku (`video_nyhetsbrev/zdroj/intro.html` + `rend.js`, Playwright po snímkach) · 3–7,5 s scrollovanie nyhetsbrevu v mobile · 7,5–10,5 s Lina strieka a utiera chladničku (tip) · 10,5–12,75 s Junior (novinka) · 12,75–15 s Cleaner v kuchyni (Lukov obrázok → `grafika/zdroj/cleaner_kuchyna_9x16.png`).
+Odložené: Sofarens v obývačke `grafika/zdroj/sofarens/sofarens_obyvacka_9x16.png`.
