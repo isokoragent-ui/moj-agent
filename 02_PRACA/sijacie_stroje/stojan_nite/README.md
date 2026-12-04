@@ -14,3 +14,10 @@
 - Vizualizácia: `3d_pohlad_a.png` (4 dlaždice na stene, 60 cievok), `_b` (detail z boku), `_p` (na podložke tlačiarne).
 - ⚠️ Priemer kolíka zatiaľ odhad (7 mm) — Luk zmeria otvor dutinky a vyberie 6/7/8. Najprv vytlačiť jeden kolík na skúšku.
 - ⚠️ Podložka tlačiarne musí mať aspoň 215×200 mm (napr. Ender 3 220×220 stačí).
+
+## Spájanie dlaždíc v2 — puzzle zámky (4. 12., zatiaľ len vizuál)
+- `navrh_spoj_v1.png` (+ `3d_spoj_rozlozene.png`, `3d_spoj_spojene.png`). Hore/vpravo výstupok, dole/vľavo drážka;
+  krčok 7 mm, hlavička Ø 11 mm, vôľa 0,2 mm; 2 zámky na hranu (x 39/165, y 64,5/129,5).
+- Doska zmenšená na 204 × 195 mm (so zámkami 219,5 × 210,5 → podložka 220×220). Stĺpce kolíkov od x=18, skrutky x 39/165.
+- `model/stojan.py` už generuje verziu so zámkami (`*_puzzle`), súbory na tlač ešte NEexportované — čaká na Lukovo „áno“ k vizuálu.
+- Zámok drží do strany; spredu drží trenie + skrutky do steny (nie skutočné cvaknutie).
