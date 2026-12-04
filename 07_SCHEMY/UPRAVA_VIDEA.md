@@ -51,9 +51,9 @@ isokor-skandinavia.no/products/peisglassrens
 
 ## Čistenie hovoreného slova (ozvena, šum) — 2026-12-04
 - Luk strihá v **PowerDirector** (Android, plná verzia) — strih, stopy, titulky áno, čistenie zvuku nie.
-- Odporúčané: **Auphonic** (auphonic.com, prehliadač, bez reklám, 2 h/mesiac zadarmo) → zapnúť
-  *Noise & Reverb Reduction*; vrátiť ako novú zvukovú stopu do PowerDirectora, pôvodnú stlmiť.
-- Záloha: LALAL.AI (odstránenie ozveny, platí sa za minúty).
+- ✅ **Používame: Cleanvoice** (https://app.cleanvoice.ai/beta, v prehliadači, Lukov účet).
+  Overené v praxi 4. 12. 2026 na videu o nyhetsbrevi: Luk „perfektné, žiadne pripomienky“,
+  dobrá cena aj výsledok. Vyčistený zvuk → nová stopa v PowerDirectori, pôvodnú stlmiť.
+- Alternatívy (neskúšané): Auphonic (Noise & Reverb Reduction, 2 h/mes. zadarmo), LALAL.AI.
 - ⚠️ Adobe Podcast Enhance: Lukovi vyskakuje reklama, ktorá sa nedá zavrieť (4. 12.) — nepoužívať.
 - ⚠️ ffmpeg u agenta vyčistí šum a hlasitosť, ale silnú ozvenu len čiastočne.
-- Neoverené v praxi — po prvom videu doplniť, či to stačilo.
