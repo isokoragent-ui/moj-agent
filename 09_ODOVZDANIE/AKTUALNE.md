@@ -2,7 +2,7 @@
 
 *Prepisuje `/odovzdaj` na konci každého rozhovoru. Agent to číta ako prvé.*
 
-**Naposledy:** 2026-12-04 Oslo, cloudová relácia (claude.ai, Luk na tablete), okno „Zvuk/video“ (čistenie hlasu + texty k videu o nyhetsbrevi). Ostatné body nižšie sú z iných okien.
+**Naposledy:** 2026-12-04 Oslo, cloudová relácia (claude.ai, Luk na tablete), okno „Zvuk/video“ (čistenie hlasu = Cleanvoice, video o nyhetsbrevi zverejnené). Ostatné body nižšie sú z iných okien.
 
 ## Hotové naposledy
 - **4. 12. — Video „Meld deg på nyhetsbrevet“ ZVEREJNENÉ** (okno Zvuk/video): Luk dal ručne Reel na IG (https://www.instagram.com/reel/Dghvi8cNZPN/) → zdieľané na FB a ďalšie siete; trvalé, pripnúť. Texty IG/FB, TikTok, LinkedIn v `02_PRACA/ukens_produkt/VIDEO_NYHETSBREV_PRIHLASENIE.md`. Sponzorovanie Luk zváži večer/5. 12. (cieľ návštevy webu, Nórsko). Výsledky si Luk sleduje sám. Čistenie zvuku: **Cleanvoice** (overené) → `07_SCHEMY/UPRAVA_VIDEA.md`.
