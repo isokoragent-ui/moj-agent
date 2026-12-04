@@ -46,6 +46,7 @@
   (nano-keramická vrstva)
 - **Súvisí:** firma = a.s. (prácu môže robiť aj živnosť pre a.s.)
 - ✅ **Isokor Junior (Baby Cleaner)** — v e-shope od 19. 11. 2026 (149 kr, 20 ks, na úvodnej stránke v „Populært før jul“) → `02_PRACA/web_podstranky/NAVRH_Junior.md`
+- ⏸ **neskôr – Cleanvoice API (Luk 4. 12.):** Cleanvoice (čistenie hlasu, `07_SCHEMY/UPRAVA_VIDEA.md`) má API kľúče → prepojiť s agentom, keď bude viac videí (agent by čistil zvuk sám pri strihu). Zatiaľ netreba.
 - ⏸ **neskôr – štruktúra firiem (Luk 28. 10., zatiaľ len plán):** Isokor Skandinavia AS = marketing pre NO/DK/SE; nové firmy **Isokor Norge** (vlastná „nórska produkcia“ – dovoz koncentrátov a superkoncentrátov, riedenie v Nórsku), neskôr **Isokor Danmark** a **Isokor Sverige** (to isté). Súvisí: bezpečnostné karty DA/SV — technicky jednoduché (preklad z nórskych modulov + národné čísla/predpisy), **dodávateľa v 1.3 doplniť, až budú firmy**. ⚠️ Kto riedi, je pre karty **výrobca/formulátor**: zriedený výrobok môže mať inú klasifikáciu → nové zloženie, vlastná karta, nálepka a vlastné UFI/PCN na každú firmu.
 
 ### Služby s najväčším potenciálom (finančne veľmi zaujímavé)
