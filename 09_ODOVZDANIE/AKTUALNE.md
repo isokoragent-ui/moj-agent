@@ -2,7 +2,7 @@
 
 *Prepisuje `/odovzdaj` na konci každého rozhovoru. Agent to číta ako prvé.*
 
-**Naposledy:** 2026-12-04 Oslo, cloudová relácia (claude.ai, Luk na tablete), okno „Zvuk/video“ (čistenie hlasu = Cleanvoice, video o nyhetsbrevi zverejnené). Ostatné body nižšie sú z iných okien.
+**Naposledy:** 2026-12-04 Oslo, cloudová relácia (claude.ai, Luk na tablete), okno „Zvuk/video“ (Cleanvoice, video o nyhetsbrevi zverejnené, otázka k Wixu Skredderstuen). Ostatné body nižšie sú z iných okien.
 
 ## Hotové naposledy
 - **4. 12. — Video „Meld deg på nyhetsbrevet“ ZVEREJNENÉ** (okno Zvuk/video): Luk dal ručne Reel na IG (https://www.instagram.com/reel/Dghvi8cNZPN/) → zdieľané na FB a ďalšie siete; trvalé, pripnúť. Texty IG/FB, TikTok, LinkedIn v `02_PRACA/ukens_produkt/VIDEO_NYHETSBREV_PRIHLASENIE.md`. Sponzorovanie Luk zváži večer/5. 12. (cieľ návštevy webu, Nórsko). Výsledky si Luk sleduje sám. Čistenie zvuku: **Cleanvoice** (overené) → `07_SCHEMY/UPRAVA_VIDEA.md`.
@@ -107,6 +107,7 @@
 19. Higgsfield: kľúč z chatu zrušiť. Sprievodca: „pridať test do over.py“ — ponúknuť znova.
 
 ## Pozor (čo by ďalšieho vypálilo)
+- ⚠️ **Skredderstuen je na Wixe:** manželkin agent má Wix konektor (obsah áno), ale **tému a rozloženie cez konektor nezmení** — robí sa v editore Wixu (krok po kroku alebo AI v editore). Nič ďalšie sa nastaviť nedá → `02_PRACA/sijacie_stroje/README.md`.
 - ⚠️ **Instagram sa z cloudu neotvorí** (curl → spojenie odmietnuté, 4. 12.) a ručne zverejnený Reel Metricool hneď nevidí → kontrolu zverejnenia robí Luk v mobile.
 - ✅ **Čistenie hlasu vo videu = Cleanvoice** (app.cleanvoice.ai/beta, overené Lukom 4. 12.); Adobe Podcast nie (reklama sa nedá zavrieť) → `07_SCHEMY/UPRAVA_VIDEA.md`.
 - **HUGSA vs. Lukove nástroje:** `11_PRODUKT/HUGSA/_nastroje/` sú samostatné kópie (iné polia: klient/meno/riadky). Lukove `_nastroje/` nemeniť kvôli produktu. Pred každým zabalením `bash _nastroje/produkt_kontrola.sh` (výnimka len `DODAVATEL.md`).
