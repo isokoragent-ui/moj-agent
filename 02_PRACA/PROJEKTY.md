@@ -3,6 +3,7 @@
 *Jeden blok = jeden projekt. Stav aktualizuj pri každom `/odovzdaj`.*
 
 ## Opravy šijacích strojov — Systua på Vegårshei / Skredderstuen (firma manželky, od 19. 11. 2026)
+- **Dielňa (4. 12.):** 🟡 stojan na nite z 3D tlače (model hotový, zámky vizuál) + návrh čiel strihacieho stola (galantéria na predaj / nite pre kurzistky) → `02_PRACA/sijacie_stroje/stojan_nite/`, `stol_cela/`; čaká na Lukove rozmery.
 - **Čo:** Luk opravuje šijacie stroje popri Isokore (po večeroch); agent robí z fotiek a videí z opráv marketing — videá na siete a web
 - **Stav:** 🟢 prvý Reel „Service på symaskin“ (19. 11.) schválený, s vlastnou hudbou → manželka zverejní; 17 fotiek (Singer 676G, Janome MC3500)
 - **Web:** `www.skredderstuen.no` · **Jazyk:** všetko po nórsky · **Siete:** FB + IG + web — zverejňuje manželka ručne, agent dodá video + text
