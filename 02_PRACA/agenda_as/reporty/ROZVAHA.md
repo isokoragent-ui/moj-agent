@@ -1,78 +1,66 @@
-# Priebežná rozvaha k 3. 12. 2026
+# Rozvaha k 5. 12. 2026
 
-*Isokor - Skandinavia AS · 6. 11. 2026 – 3. 12. 2026 · vygenerované 3. 12. 2026 · sumy v NOK*
+*Isokor - Skandinavia AS · súvaha (balanse) · vygenerované 5. 12. 2026 · sumy v NOK*
 
-## Rozvaha od začiatku
+*Čo firma má (aktíva) a z čoho je to zaplatené (vlastné imanie + dlhy). Obe strany sa musia rovnať. Presnú ročnú súvahu robí účtovníčka — toto je priebežný stav z našich dát.*
 
-| | Spolu |
-|---|---:|
-| Príjmy bez MVA | 15 127,88 |
-| Výdavky bez MVA | 6 814,29 |
-| **Výsledok** | **8 313,59** |
-| MVA vybraná (výstup) | 3 781,97 |
-| MVA zaplatená (vstup, odpočet) | 1 501,23 |
-| MVA na odvod | 2 280,74 |
-| Najazdené km | 536 |
+## Aktíva — čo firma má
 
-Priemer na mesiac (30 dní): výsledok **8 907,42** · cieľ 40 000–50 000.
+| Aktíva *(Eiendeler)* | 5. 12. 2026 | 1. 1. 2026 |
+|---|---:|---:|
+| Pohľadávky voči odberateľom *(Kundefordringer)* | 5 600 | 0 |
+| Peniaze na ceste (Shopify, Vipps) *(Andre fordringer)* | 946 | 0 |
+| Pôžička Lukovi (akcionár) *(Lån til aksjonær)* | 12 000 | 0 |
+| Depozit za lokál Hovlandsveien 1 *(Depositum)* | 11 000 | 0 |
+| Banka (účet AS) *(Bankinnskudd)* | 15 644,85 | 38 719 |
+| **Aktíva spolu** | **45 190,85** | **38 719** |
 
-## Príjmy podľa kanála
+## Pasíva — vlastné imanie a dlhy
 
-| Kanál | Počet | S MVA | Bez MVA | MVA |
-|---|---:|---:|---:|---:|
-| Faktúry — počítajú sa z 02_PRACA/faktury, sem NEzapisovať | 2 | 14 750 | 11 800 | 2 950 |
-| E-shop isokor-skandinavia.no (Shopify) | 7 | 2 140 | 1 712 | 428 |
-| Predaj v obchode Myra, Vegårshei | 1 | 2 019,85 | 1 615,88 | 403,97 |
+| Pasíva *(Egenkapital og gjeld)* | 5. 12. 2026 | 1. 1. 2026 |
+|---|---:|---:|
+| **Vlastné imanie spolu** *(Sum egenkapital)* | **39 895,18** | **38 719** |
+| Záväzky voči dodávateľom *(Leverandørgjeld)* | 1 544 | 0 |
+| MVA na odvod *(Skyldige offentlige avgifter)* | 2 280,74 | 0 |
+| Dlh voči Lukovi (utlegg) *(Annen kortsiktig gjeld)* | 940 | 0 |
+| Dlh voči živnosti *(Annen kortsiktig gjeld)* | 530,93 | 0 |
+| **Krátkodobé dlhy spolu** *(Sum kortsiktig gjeld)* | **5 295,67** | **0** |
+| **Pasíva spolu** | **45 190,85** | **38 719** |
 
-## Príjmy podľa oblasti (zárobok na hodinu)
+## Čo z toho čítať
 
-| Oblasť | Počet | Bez MVA | Hodiny | Kr/h | vs. hranica 1 119 |
-|---|---:|---:|---:|---:|---|
-| Výroba na zákazku (lavice, drevo) | 1 | 11 480 | 14,0 | 820 | ⚠️ pod |
-| bez oblasti | 8 | 3 327,88 | — | — |  |
-| Produkty Isokor (predaj) | 1 | 320 | — | — |  |
+- **Vlastné imanie 39 895,18** — toľko by firme zostalo, keby všetko predala za účtovnú hodnotu a zaplatila všetky dlhy.
+- **Peniaze + čo príde čoskoro 22 190,85 vs. krátkodobé dlhy 5 295,67** — pokryté ✅
+- ⚠️ **Pôžička Lukovi 12 000** — v Nórsku sa pôžička akcionárovi zdaňuje ako dividenda; vrátiť do 31. 12. alebo prebrať s účtovníčkou.
+- Depozit 11 000 je záloha, nie náklad — peniaze sa vrátia pri skončení nájmu.
 
-*Kr/h = príjem bez MVA ÷ hodiny (práca + cesta, všetci ľudia), pred materiálom a nákladmi. Bez hodín sa nedá zrátať — doplň `hodiny` k príjmu alebo faktúre.*
+## Kto dlhuje firme (neuhradené faktúry a príjmy)
 
-## Výdavky podľa kategórie
+| Doklad | Čo | Suma |
+|---|---|---:|
+| faktura:22 | Faktura 22 · Vidas Stakionis · splatná 14. 11. 2026 | 5 200 |
+| faktura:21 | Faktura 21 · Esso Vegårshei · splatná 29. 11. 2026 | 400 |
 
-| Kategória | Počet | S MVA | Bez MVA | MVA na odpočet | Podiel |
-|---|---:|---:|---:|---:|---:|
-| Obchod a dielňa Myra — zariadenie, nájom, energie | 8 | 6 348,16 | 5 078,53 | 1 269,63 | 75 % |
-| Shopify, Metricool, aplikácie, domény | 2 | 714,13 | 714,13 | 0 | 10 % |
-| Náradie a vybavenie | 1 | 627 | 501,60 | 125,40 | 7 % |
-| PostNord, Bring, preprava tovaru | 7 | 531 | 424,80 | 106,20 | 6 % |
-| Bankové a platobné poplatky (Shopify Payments, Vipps) | 6 | 95,23 | 95,23 | 0 | 1 % |
+## Komu dlhuje firma (doklady bez platby vo výpise)
 
-## 10 najväčších výdavkov
+| Doklad | Čo | Suma |
+|---|---|---:|
+| faktura:VegarsheiEiendom-184820056 | 1. 12. 2026 · Vegårshei Eiendom 1 AS | 1 313 |
+| faktura:PostNord-4286400 | 2. 12. 2026 · PostNord | 77 |
+| faktura:PostNord-4286417 | 2. 12. 2026 · PostNord | 77 |
+| faktura:PostNord-4291133 | 3. 12. 2026 · PostNord | 77 |
 
-| Dátum | Kto | Čo | Suma |
-|---|---|---|---:|
-| 1. 12. 2026 | Vegårshei Eiendom 1 AS | Faktúra 184820056 — nájom Hovlandsveien 1, december 2026: nájom 7 500 − zľava 7 500 = 0, spoločné náklady (fellesutgifter) 1 050 + MVA 262,50 (+0,50 zaokr.). Splatná 1. 12., zaplatená z účtu AS 2. 12. (na faktúre „BET.“). | 1 313 |
-| 11. 11. 2026 | JYSK Larvik | 3× písací stôl ASTRUP 60×120 čierny (B2B -8 %) — zariadenie obchod/dielňa Myra | 1 173 |
-| 20. 11. 2026 | NorEngros Kjosavik Arendal | 2× papierové poháre 25 cl termo (198,76), servítky 3L 24 cm biele (99), papierové utierky Senterrull Plus 1 karton (699) — spotrebný materiál obchod/dielňa Myra. Netto 797,41 + MVA 199,35. | 996,76 |
-| 11. 11. 2026 | JYSK Stathelle (Bamble) | 2× písací stôl ASTRUP 60×120 čierny (B2B -8 %) — zariadenie obchod/dielňa Myra | 782 |
-| 13. 11. 2026 | JYSK Arendal | Rohožka FRYTLE 60×120 + 4× záclona ORUST 140×300 — obchod Myra | 777,40 |
-| 20. 11. 2026 | JULA Arendal | 2× úložná polica MDF (à 249) + kávovar 600 W 1,25 l (179) — obchod/dielňa Myra. Netto 541,60 + MVA 135,40. Na bločku karta *5802 (BankAxept, bezkontaktne) — Luk 24. 11.: platba odišla z účtu AS. | 677 |
-| 16. 11. 2026 | Megaflis Agderparken | 2× sada skrutkovačov Bahco (BE9881 + SPOR/PH/PZ 6 dielov) | 627 |
-| 6. 11. 2026 | Shopify | Faktúra 617644565 — Shopify predplatné 389 + aplikácie 141,93. Zahraničná služba bez nórskej MVA (snudd avregning rieši účtovníčka). Zaplatené kartou živnosti Visa *6155 → AS dlhuje živnosti. | 530,93 |
-| 9. 11. 2026 | JYSK Arendal | 1× písací stôl ASTRUP 60×120 čierny (B2B -8 %) — zariadenie obchod/dielňa Myra | 391 |
-| 9. 11. 2026 | Megaflis Agderparken | Dekoračná fólia D-C-FIX Concrete 67,5×200 + D-C-FIX DIY kit + Bahco čepele 18 mm — obchod/dielňa Myra | 238 |
+## Kontrola
 
-## Jazdy (z Kjørebok)
-
-- 9. 11. 2026: Arendal (JYSK, Sagvannsveien 52 · Megaflis, Sørsvannsveien 4 D) og tilbake — 108 km
-- 11. 11. 2026: Stathelle (JYSK Bamble, Langrønningen 6) – Larvik (JYSK, Elveveien 135) og tilbake — 212 km
-- 13. 11. 2026: Arendal (JYSK, Sagvannsveien 52) og tilbake — 108 km
-- 16. 11. 2026: Arendal (Megaflis, Sørsvannsveien 4 D) og tilbake — 108 km
-
-## Aktivity (marketing, predaj, stretnutia)
-
-*Žiadne zapísané aktivity.*
+Vlastné imanie 1. 1. 2026 38 719 + výsledok od 1. 1. 2026 1 176,18 = **39 895,18** · zo súvahy **39 895,18** → ✅ sedí
 
 ## Treba riešiť
 
-- **Výdavky bez papierového dokladu: 6** — bez bločku/faktúry ich účtovníčka neuzná: 2026-11-18 Vipps 35,35; 2026-11-26 Shopify Payments 8,98; 2026-11-27 Shopify Payments 8,98; 2026-11-30 Shopify Payments 6,96; 2026-11-30 Shopify Payments 6,96; 2026-11-30 Agder Sparebank 28
-- **Zaplatené súkromne: 865** — firma to dlhuje Lukovi (utlegg), treba preplatiť z firemného účtu.
-- **Zaplatila druhá firma: 530,93** — zaplatené kartou živnosti (Visa *6155) — AS to dlhuje živnosti, treba vyrovnať z účtu AS. (2026-11-06 Shopify 530,93)
-- Nezaplatené faktúry: 2 za 5 600, **po splatnosti: 21, 22**
+- Banka je zapísaná len po **2. 12. 2026** (výpis). Platby po tomto dni ešte nie sú v rozvahe — neuhradené faktúry dodávateľov a peniaze na ceste môžu byť už zaplatené.
+- **Akciový kapitál nie je zapísaný** — nájdeš ho v ročnej závierke 2025 (årsregnskap) alebo v Brønnøysunde. Kým chýba, vlastné imanie je len jedno číslo.
+- **Otváracia súvaha k 1. 1. 2026 je neúplná** — známa je len banka 38 719. Ostatné položky (pohľadávky, dlhy, zásoby, vlastné imanie k 31. 12. 2025) sú v ročnej závierke 2025 od účtovníčky → doplniť do `rozvaha.json`.
+- Zásoby tovaru (Isokor produkty na sklade) nie sú inventarizované — k 31. 12. treba spočítať kusy × nákupná cena (pre ročnú závierku).
+- Faktúra živnosť → AS za november (~13 500) ešte nie je vystavená — keď príde, zapísať do agendy (zvýši náklady aj dlh voči živnosti).
+- Rezervované v banke 2. 12. (ešte nie vo výpise): 2. časť depozitu 10 375, nájom dec 1 313, PostNord 77 × 2 — po zaúčtovaní doplniť výpis 9.
+
+*Ako to vzniká: `python3 _nastroje/rozvaha.py [dátum]` — banka z výpisov, faktúry, agenda, ručné zápisy v `02_PRACA/agenda_as/rozvaha.json`.*

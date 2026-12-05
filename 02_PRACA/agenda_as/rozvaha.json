@@ -1,0 +1,25 @@
+{
+  "poznamka": "Podklad pre _nastroje/rozvaha.py. Otváracia súvaha k 1. 1. 2026, akciový kapitál, ručné zápisy (zápočty bez pohybu v banke), inventúra zásob. Kladné čísla = zostatok účtu (aktívum aj dlh). Bankové pohyby sa do súvahy zaraďujú poľom \"ucet\" priamo v banka/<rok>.json.",
+  "otvaracia_suvaha": {
+    "datum": "2026-01-01",
+    "polozky": {
+      "banka": 38719.0
+    },
+    "zdroj": "Banka = zostatok na začiatku výpisu 1 (1. 1. 2026).",
+    "chyba": "**Otváracia súvaha k 1. 1. 2026 je neúplná** — známa je len banka 38 719. Ostatné položky (pohľadávky, dlhy, zásoby, vlastné imanie k 31. 12. 2025) sú v ročnej závierke 2025 od účtovníčky → doplniť do `rozvaha.json`."
+  },
+  "akciovy_kapital": null,
+  "rucne_zapisy": [
+    {
+      "datum": "2026-10-12",
+      "popis": "Zápočet: zvyšok faktúry živnosti 528 (12 000) proti pôžičke Lukovi (Luk 30. 11.).",
+      "par": "faktura:zivnost-528",
+      "zmeny": {"dodavatelia": -12000, "pozicka_luk": -12000}
+    }
+  ],
+  "inventura_zasob": [],
+  "caka": [
+    "Faktúra živnosť → AS za november (~13 500) ešte nie je vystavená — keď príde, zapísať do agendy (zvýši náklady aj dlh voči živnosti).",
+    "Rezervované v banke 2. 12. (ešte nie vo výpise): 2. časť depozitu 10 375, nájom dec 1 313, PostNord 77 × 2 — po zaúčtovaní doplniť výpis 9."
+  ]
+}
