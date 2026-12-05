@@ -357,7 +357,8 @@
      "von": 0,
      "dnu": 10000,
      "typ": "prevod_zivnost",
-     "par": "vysvetlene:Luk vracia pôžičku do AS (poslané z účtu živnosti) — Luk 2. 12."
+     "par": "vysvetlene:Luk vracia pôžičku do AS (poslané z účtu živnosti) — Luk 2. 12.",
+     "ucet": "pozicka_luk"
     },
     {
      "datum": "2026-11-02",
@@ -366,7 +367,8 @@
      "dnu": 0,
      "typ": "ine",
      "par": "vysvetlene:depozit za lokál Hovlandsveien 1, 1. časť (spolu 21 375) — záloha AS, nie náklad (Luk 2. 12.)",
-     "ref": "50290729343"
+     "ref": "50290729343",
+     "ucet": "depozit"
     },
     {
      "datum": "2026-11-09",

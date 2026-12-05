@@ -18,7 +18,8 @@ POUŽITIE:
     python3 _nastroje/agenda.py tyzden 2026-11-12     # ISO týždeň, v ktorom je dátum
     python3 _nastroje/agenda.py mesiac 2026-11        # mesačný raport
     python3 _nastroje/agenda.py termin 2026-11-12     # MVA termín (2 mesiace), v ktorom je dátum
-    python3 _nastroje/agenda.py prehlad               # priebežná rozvaha od 6. 11. 2026 po dnes + aktuálny termín
+    python3 _nastroje/agenda.py prehlad               # priebežný prehľad od 6. 11. 2026 po dnes + aktuálny termín (→ PREHLAD.md)
+    (skutočná rozvaha a výsledovka: python3 _nastroje/rozvaha.py)
     python3 _nastroje/agenda.py kontrola 2026-11      # skontroluje záznamy mesiaca
     python3 _nastroje/agenda.py rozpocet 2026-11      # NÁVRH rozpočtu z priemeru posledných 3 celých mesiacov
     (bez dátumu = dnes / tento týždeň / tento mesiac)
@@ -235,7 +236,7 @@ def raport(druh, od, do, pred_od, pred_do, nazov, subor):
           f"| Najazdené km | {r['km']}" + (f" (jazdy bez km: {r['km_chyba']})" if r["km_chyba"] else "") + f" | {p['km']} | |", ""]
 
     if druh == "prehlad":
-        L[4:14] = ["## Rozvaha od začiatku", "", "| | Spolu |", "|---|---:|",
+        L[4:14] = ["## Súhrn od začiatku", "", "| | Spolu |", "|---|---:|",
                    f"| Príjmy bez MVA | {kr(r['prijem_netto'])} |", f"| Výdavky bez MVA | {kr(r['vydavok_netto'])} |",
                    f"| **Výsledok** | **{kr(r['vysledok'])}** |",
                    f"| MVA vybraná (výstup) | {kr(r['mva_von'])} |", f"| MVA zaplatená (vstup, odpočet) | {kr(r['mva_dnu'])} |",
@@ -466,8 +467,8 @@ def main():
     elif druh == "prehlad":
         od = date.fromisoformat(nast().get("agenda_od") or nast()["mva_registrovana_od"])
         do = date.fromisoformat(arg) if arg else dnes
-        raport("prehlad", od, do, od, od - timedelta(days=1), f"Priebežná rozvaha k {dt(do)}",
-               KOREN / "reporty" / "ROZVAHA.md")
+        raport("prehlad", od, do, od, od - timedelta(days=1), f"Priebežný prehľad od registrácie MVA k {dt(do)}",
+               KOREN / "reporty" / "PREHLAD.md")
         t_od, t_do = termin_rozsah(do)
         r = spocitaj(t_od, min(t_do, do), nast())
         print(f"\nAktuálny MVA termín {dt(t_od)} – {dt(t_do)}: zatiaľ na odvod {kr(r['mva_von'] - r['mva_dnu'])}")
