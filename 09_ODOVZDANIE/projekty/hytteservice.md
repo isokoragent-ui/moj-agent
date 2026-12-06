@@ -8,19 +8,20 @@
 - **Schémy:** `07_SCHEMY/NOVA_SLUZBA_NA_WEB.md`
 
 ## Stav
-**Naposledy:** 2026-12-06 — projekt založený rozdelením spoločného AKTUALNE.md (obsah nižšie prenesený bez zmeny).
+**Naposledy:** 2026-12-06 — upratané: hotové veci zhrnuté, neaktuálne zmazané (pôvodný text v `09_ODOVZDANIE/archiv/AKTUALNE_2026-12-06_pred_projektami.md`).
+Beží od 29. 10.: `/pages/hytteservice`, podmienky `/pages/vilkar-hytteservice`, kolekcia + 5 produktov, v menu. Oblasť Vegårshei, Tvedestrand, Risør. Ceny → `08_ROZHODNUTIA/2026-10-29_hytteservice_ceny.md`.
 
 ## Nedokončené — pokračovať tu
-0. 🏡 **Isokor Hytteservice — beží od 29. 10.** → `02_PRACA/hytteservice/README.md`: isokor-skandinavia.no/pages/hytteservice + podmienky + kolekcia + 5 produktov živé, v menu. **Over zverejnenie** (`getScheduledPosts`/publicUrl): pi 30. 10. 10:30 FB+IG+Threads, 10:35 Google, 12:00 Stories IG+FB; so 31. 10. 11:00 Reels IG+FB, TikTok, YouTube Shorts (video); po 2. 11. 10:30 video 16:9 Facebook + YouTube. Grafika + video: `02_PRACA/grafika/hytteservice/`; úvodná stránka — Luk vkladá sekciu „Bilde med tekst“ v editore (agent vedie po jednom kroku). **Luk:** pozrieť stránku na mobile, príspevok do FB skupín, Finn, list hyttevel, leták (`REKLAMA_NO.md`). Po každej objednávke: agent pripraví e-mail (`EMAIL_PO_OBJEDNAVKE_NO.md`) ako koncept v Gmaile. Ceny → `08_ROZHODNUTIA/2026-10-29_hytteservice_ceny.md`.
+1. **Luk:** pozrieť stránku na mobile · príspevky do FB skupín · Finn · list hyttevel · leták (`02_PRACA/hytteservice/REKLAMA_NO.md`) · úvodná stránka — sekcia „Bilde med tekst“ v editore (agent vedie po jednom kroku).
+2. ⚠️ **AS je v MVA od 6. 11.** → overiť, či ceny Hytteservice na webe sú s MVA a či text „endelige priser“ treba zmeniť na „inkl. mva“ (zmena ceny = Lukovo „áno“).
+3. Reklama Rust + Hytteservice (Agder) čaká na fotky pred/po → projekt marketing.
+4. Po každej objednávke: agent pripraví e-mail (`02_PRACA/hytteservice/EMAIL_PO_OBJEDNAVKE_NO.md`) ako koncept v Gmaile; Tilsynslogg `python3 _nastroje/tilsynslogg.py`.
 
 ## Pozor (čo by ďalšieho vypálilo)
-- Hytteservice: kým AS nie je v MVA, na webe „endelige priser“, nie „inkl. mva“. Sneh a senzory nesľubovať.
+- Sneh a senzory nesľubovať; bez pohotovosti, bez zamestnanca.
+- Nové stránky na šablónu `tjenester`/`sertifikater` (predvolená má galériu náhrobkov).
 
-## Hotové (história, najnovšie hore)
-- **29. 10. — Isokor Hytteservice spustené** (nová služba, Isokor Skandinavia AS): analýza trhu Agder → koncept (zatvorenie na zimu, kontrola každých 14 dní s Tilsynslogg pre poisťovňu, otvorenie na jar; bez pohotovosti, bez zamestnanca, sneh a senzory nie sú v cene) → web `/pages/hytteservice` + `/pages/vilkar-hytteservice` + kolekcia + 5 produktov (ceny konečné 11 990 / 15 990 kr celá sezóna), v hlavnom menu. Oblasť len Vegårshei, Tvedestrand, Risør. → `02_PRACA/hytteservice/README.md`, rozhodnutia `08_ROZHODNUTIA/2026-10-29_hytteservice_*.md`.
-- **29. 10. — Podklady:** checklisty, e-mail po objednávke (NO), `_nastroje/tilsynslogg.py` (PDF pre poisťovňu), reklamné texty `REKLAMA_NO.md`, texty pre kolegyňu (`02_PRACA/spravy/`).
-- **29. 10. — Grafika a video** z Lukových fotiek: banner 1920×800 + mobil, videá 1920×800, 16:9, 9:16 — s vlastnou hudbou (`02_PRACA/grafika/hytteservice/`).
-- **29. 10. — Naplánované v Metricoole:** pi 30. 10. 10:30 FB+IG+Threads, 10:35 Google, 12:00 Stories IG+FB · so 31. 10. 11:00 Reels IG+FB, TikTok, YouTube Shorts · po 2. 11. 10:30 video 16:9 FB + YouTube.
-- **29. 10. — Web:** galéria náhrobných kameňov preč zo stránok Hytteservice a „Vårt Magasin“ (šablóny `tjenester`/`sertifikater`, téma nezmenená). Menu zálohované v `02_PRACA/zalohy/`.
+## Hotové (súhrn)
+- **29. 10.:** analýza trhu Agder, koncept, web + podmienky + 5 produktov, Tilsynslogg pre poisťovňu, checklisty, e-mail po objednávke, reklamné texty, banner a videá s vlastnou hudbou, príspevky v Metricoole.
 
-ĎALŠÍ KROK: pozri Nedokončené.
+ĎALŠÍ KROK: overiť ceny vzhľadom na MVA; Luk rozdistribuuje reklamu (FB skupiny, Finn, leták).
