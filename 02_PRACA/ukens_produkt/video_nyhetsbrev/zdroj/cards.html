@@ -1,0 +1,22 @@
+<!DOCTYPE html><html><head><style>
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Arial,Helvetica,sans-serif}
+.card{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:radial-gradient(circle at 50% 40%,#2a6346,#1f4d36 60%,#163a28);color:#fbf8f2}
+.card.on{display:flex}
+.logo{width:620px;background:#fbf8f2;padding:34px 44px;border-radius:28px;margin-bottom:90px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+h1{font-family:Georgia,'Times New Roman',serif;font-size:84px;line-height:1.12;font-weight:700;padding:0 80px}
+.sub{font-size:44px;margin-top:40px;color:#dfe9db}
+.pill{margin-top:70px;background:#fbf8f2;color:#1f4d36;font-weight:700;font-size:46px;padding:26px 54px;border-radius:60px}
+.tag{margin-top:46px;background:#c8372d;color:#fff;font-weight:700;font-size:40px;padding:16px 36px;border-radius:40px}
+#frame{position:absolute;inset:0;display:none;background:#fbf8f2}
+#frame.on{display:block}
+#frame .top{position:absolute;left:0;right:0;top:0;height:204px;display:flex;align-items:center;justify-content:center;border-bottom:3px solid #e6dfd2}
+#frame .top img{width:440px}
+#frame .bot{position:absolute;left:0;right:0;bottom:0;height:204px;display:flex;align-items:center;justify-content:center;border-top:3px solid #e6dfd2;color:#1f4d36;font-weight:700;font-size:46px}
+#frame .hole{position:absolute;left:0;right:0;top:204px;height:1512px;background:#f0f}
+</style></head><body>
+<div class="card" id="intro"><img class="logo" src="logo_dark.png"><h1>Få ukens tilbud på e-post</h1><div class="sub">Slik melder du deg på</div></div>
+<div class="card" id="outro"><img class="logo" src="logo_dark.png"><h1>Meld deg på nyhetsbrevet</h1><div class="tag">Ukens produkt −20 % hver søndag</div><div class="pill">isokor-skandinavia.no</div></div>
+<div id="frame"><div class="top"><img src="logo_dark.png"></div><div class="hole"></div><div class="bot">isokor-skandinavia.no</div></div>
+<script>function show(id){document.querySelectorAll('.card,#frame').forEach(e=>e.classList.remove('on'));document.getElementById(id).classList.add('on')}</script>
+</body></html>

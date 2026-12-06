@@ -59,6 +59,30 @@
       "platba": "shopify_payments",
       "doklad": true,
       "zdroj": "shopify:#1046"
+    },
+    {
+      "datum": "2026-12-02",
+      "typ": "prijem",
+      "suma": 349.0,
+      "mva": 25,
+      "kanal": "eshop",
+      "kto": "E-shop #1047",
+      "popis": "Shopify objednávka #1047 (2. 12. 22:25) — Isokor Badepakken, doručenie Oslo. Platba Shopify Payments; suma s MVA (v Shopify je daň 0 — MVA počíta agenda/účtovníčka).",
+      "platba": "shopify_payments",
+      "doklad": true,
+      "zdroj": "shopify:#1047"
+    },
+    {
+      "datum": "2026-12-03",
+      "typ": "vydavok",
+      "suma": 77.0,
+      "mva": 25,
+      "kategoria": "doprava",
+      "kto": "PostNord",
+      "popis": "Zásielka 5 kg (Service Point, pakkeautomat) do Osla — e-shop #1047, objednávka 1003821630, transakcia 4291133 (11:31) — 61,60 + MVA 15,40. Karta AS (Visa).",
+      "platba": "firemna_karta",
+      "doklad": true,
+      "zdroj": "faktura:PostNord-4291133"
     }
   ]
 }

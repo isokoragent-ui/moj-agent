@@ -48,3 +48,12 @@ isokor-skandinavia.no/products/peisglassrens
 #peis #vedovn #rengjøring #isokor
 
 - ⚠️ **Artlist hudba sa z cloudu nestiahne** (`cms-public-artifacts.artlist.io` blokované proxy, overené 29. 10. 2026), hoci `download_track` vráti odkaz. Náhrada: vlastná krátka hudba z `02_PRACA/grafika/hytteservice/hudba.py` (numpy → WAV → ffmpeg mux), bez licenčných problémov.
+
+## Čistenie hovoreného slova (ozvena, šum) — 2026-12-04
+- Luk strihá v **PowerDirector** (Android, plná verzia) — strih, stopy, titulky áno, čistenie zvuku nie.
+- ✅ **Používame: Cleanvoice** (https://app.cleanvoice.ai/beta, v prehliadači, Lukov účet).
+  Overené v praxi 4. 12. 2026 na videu o nyhetsbrevi: Luk „perfektné, žiadne pripomienky“,
+  dobrá cena aj výsledok. Vyčistený zvuk → nová stopa v PowerDirectori, pôvodnú stlmiť.
+- Alternatívy (neskúšané): Auphonic (Noise & Reverb Reduction, 2 h/mes. zadarmo), LALAL.AI.
+- ⚠️ Adobe Podcast Enhance: Lukovi vyskakuje reklama, ktorá sa nedá zavrieť (4. 12.) — nepoužívať.
+- ⚠️ ffmpeg u agenta vyčistí šum a hlasitosť, ale silnú ozvenu len čiastočne.

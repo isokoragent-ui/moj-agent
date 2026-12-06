@@ -1,0 +1,66 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>body{margin:0;width:1900px;height:1150px;background:#f3efe8;font-family:Arial;color:#2b2b2b}</style></head><body>
+<svg id="s" width="1900" height="1150"></svg><script>
+const s=document.getElementById('s'),NS='http://www.w3.org/2000/svg';
+const el=(t,a,p=s)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e};
+const tx=(x,y,t,o={},p=s)=>{const e=el('text',Object.assign({x,y,'font-size':18,fill:'#333'},o),p);e.textContent=t;return e};
+const K=7; // px per cm
+const pal=['#c0392b','#e67e22','#f1c40f','#27ae60','#16a085','#2980b9','#8e44ad','#d35400','#2c3e50','#7f8c8d','#ecf0f1','#1a1a1a','#a0522d','#e84393'];
+let seed=3;const R=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
+tx(40,48,'Čelá strihacieho stola – návrh rozloženia',{'font-size':34,'font-weight':'bold'});
+tx(42,80,'Panel ~100 × 70 cm na každom konci (preglejka 12 mm, priskrutkovaná na lub a spodný hranol) · rozmery overiť metrom',{'font-size':18,fill:'#666'});
+function panel(ox,oy,title,sub,bg){
+ el('rect',{x:ox-14,y:oy-14,width:100*K+28,height:70*K+28,fill:'#d8b07a',rx:4}); // drevený rám (konštrukcia)
+ el('rect',{x:ox,y:oy,width:100*K,height:70*K,fill:bg});
+ tx(ox,oy-34,title,{'font-size':24,'font-weight':'bold'});tx(ox,oy-58+82+70*K+30,sub,{'font-size':16,fill:'#666'});
+}
+function shelf(ox,y,w){el('rect',{x:ox,y,width:w,height:10,fill:'#c99a5b'});el('rect',{x:ox,y:y+10,width:w,height:4,fill:'rgba(0,0,0,.15)'});}
+function price(x,y){el('rect',{x,y,width:34,height:12,fill:'#fff',stroke:'#bbb'});tx(x+17,y+10,'kr',{'font-size':9,'text-anchor':'middle',fill:'#999'})}
+function zipper(x,y,len,c){el('rect',{x:x-6,y,width:12,height:len,fill:c,rx:2});el('line',{x1:x,y1:y+4,x2:x,y2:y+len-3,stroke:'#ddd','stroke-width':2,'stroke-dasharray':'2 2'});el('rect',{x:x-3,y:y+2,width:6,height:10,fill:'#bbb',rx:1});el('circle',{cx:x,cy:y-4,r:3,fill:'none',stroke:'#888','stroke-width':1.5})}
+function roll(cx,cy,r,c){el('circle',{cx,cy,r,fill:c});el('circle',{cx,cy,r:r*.75,fill:'none',stroke:'rgba(255,255,255,.35)'});el('circle',{cx,cy,r:r*.35,fill:'#f5efe4'})}
+function jar(x,y,c){el('rect',{x,y,width:38,height:44,fill:'rgba(220,235,245,.6)',stroke:'#9ab',rx:5});for(let i=0;i<9;i++)el('circle',{cx:x+7+(i%3)*12,cy:y+14+Math.floor(i/3)*12,r:5,fill:c,stroke:'rgba(0,0,0,.2)'});el('rect',{x:x+2,y:y-6,width:34,height:7,fill:'#c99a5b',rx:2})}
+function spool(cx,cy,c){el('rect',{x:cx-15,y:cy-18,width:30,height:28,fill:c,rx:3});el('ellipse',{cx,cy:cy-18,rx:15,ry:6,fill:c,stroke:'rgba(0,0,0,.25)'});el('ellipse',{cx,cy:cy-18,rx:4,ry:2,fill:'#eee'})}
+// ===== ČELO PRE ZÁKAZNÍKOV =====
+let ox=60,oy=150;panel(ox,oy,'A) ČELO K PULTU – galantéria na predaj (vidí zákazník)','biela preglejka ako doska stola, police a lišty v tóne dreva konštrukcie','#fbfaf7');
+el('rect',{x:ox,y:oy,width:100*K,height:44,fill:'#2f4f4f'});tx(ox+350,oy+29,'SKREDDERSTUEN · TILBEHØR',{'font-size':20,fill:'#fff','text-anchor':'middle','letter-spacing':3});
+// shelf 1: jars of buttons + measuring tapes
+shelf(ox+10,oy+130,100*K-20);for(let i=0;i<12;i++)jar(ox+22+i*56,oy+82,pal[i]);for(let i=0;i<6;i++)price(ox+30+i*112,oy+146);
+tx(ox+100*K-12,oy+76,'gombíky v pohároch',{'font-size':13,'text-anchor':'end',fill:'#888'});
+// pegboard zone zips
+const pz=oy+175;el('rect',{x:ox+10,y:pz,width:100*K-20,height:180,fill:'#efe7da'});
+for(let i=0;i<40;i++)for(let j=0;j<10;j++)el('circle',{cx:ox+24+i*17,cy:pz+12+j*17,r:1.6,fill:'#cdbfa8'});
+for(let i=0;i<26;i++){zipper(ox+34+i*25,pz+22,[80,95,110,125][i%4],pal[i%pal.length]);}
+tx(ox+20,pz+168,'zipsy na háčikoch – podľa farby a dĺžky',{'font-size':13,fill:'#888'});
+// shelf 2: elastic rolls and bias tape
+shelf(ox+10,oy+430,100*K-20);
+for(let i=0;i<9;i++)roll(ox+45+i*48,oy+403,22,['#fff','#111','#e8d8c3','#fff','#111','#c0392b','#2980b9','#fff','#111'][i]);
+for(let i=0;i<6;i++){el('rect',{x:ox+480+i*36,y:oy+372,width:28,height:56,fill:'#fff',stroke:'#bbb'});el('rect',{x:ox+484+i*36,y:oy+380,width:20,height:40,fill:pal[i+3]})}
+tx(ox+45,oy+365,'gumy (rolky)',{'font-size':13,fill:'#888'});tx(ox+480,oy+365,'šikmé prúžky / stuhy',{'font-size':13,fill:'#888'});
+for(let i=0;i<6;i++)price(ox+30+i*112,oy+446);
+el('rect',{x:ox,y:oy+465,width:100*K,height:25,fill:'#e7e2d8'});
+// ===== DRUHÁ STRANA – KURZY =====
+ox=1060;oy=150;panel(ox,oy,'B) ZADNÉ ČELO – pre kurzistky (k šijacím stolom)','nite, zipsy na prácu, ihly a drobnosti – všetko na dosah, bez cenoviek','#f6f3ee');
+// thread tiles column: 3 tiles stacked
+const tw=20.4*K,th=19.5*K,tx0=ox+24;
+for(let t=0;t<3;t++){const ty=oy+22+t*(th+4);el('rect',{x:tx0,y:ty,width:tw,height:th,fill:'#fff',stroke:'#ccc',rx:4});
+ for(let r=0;r<3;r++)for(let c=0;c<5;c++)spool(tx0+15+c*29.4,ty+38+r*45,`hsl(${((t*15+r*5+c)/45*330)|0},60%,${r%2?42:56}%)`);}
+tx(tx0,oy+10,'nite: 3 dlaždice pod sebou = 45 cievok',{'font-size':13,fill:'#888'});
+// zips on rods
+const zx=ox+200;tx(zx,oy+30,'zipsy na tyčiach (kolíčky)',{'font-size':13,fill:'#888'});
+for(let r=0;r<2;r++){const y=oy+50+r*150;el('rect',{x:zx,y,width:300,height:7,fill:'#9a7a50',rx:3});for(let i=0;i<14;i++)zipper(zx+14+i*21,y+12,110-(i%3)*15,pal[(i+r*5)%pal.length]);}
+// needles & small things
+const nx=ox+525;
+el('rect',{x:nx,y:oy+40,width:150,height:16,fill:'#555',rx:3});tx(nx,oy+32,'magnetická lišta – nožnice, pinzeta',{'font-size':13,fill:'#888'});
+el('path',{d:`M ${nx+20} ${oy+56} l 0 70 M ${nx+60} ${oy+56} l 6 80 M ${nx+110} ${oy+56} l -4 60`,stroke:'#999','stroke-width':4});
+for(let i=0;i<2;i++)for(let j=0;j<3;j++){const x=nx+j*52,y=oy+175+i*62;el('rect',{x,y,width:46,height:52,fill:'#fff',stroke:'#aaa',rx:3});el('rect',{x:x+4,y:y+30,width:38,height:18,fill:'#e9ddc8'});tx(x+23,y+20,['ihly','špendl.','cievky','páračky','krieda','metre'][i*3+j],{'font-size':11,'text-anchor':'middle',fill:'#555'})}
+tx(nx,oy+168,'krabičky / priehradky',{'font-size':13,fill:'#888'});
+for(let i=0;i<8;i++){el('rect',{x:nx+6+i*18,y:oy+330,width:3,height:26,fill:'#999'});el('circle',{cx:nx+7.5+i*18,cy:oy+356,r:7,fill:pal[i],opacity:.8})}
+tx(nx,oy+322,'kolíky na cievočky (bobiny)',{'font-size':13,fill:'#888'});
+el('rect',{x:ox,y:oy+465,width:100*K,height:25,fill:'#e7e2d8'});
+// notes
+const L=['ODPORÚČANIE','• Preglejka 12 mm, biela farba alebo lak – zakryje konštrukciu, drží skrutky aj háčiky.',
+'• Čelo A: hore nápis, 2 plytké police s lištou (8 cm hĺbka), v strede perforovaná doska na zipsy.',
+'• Spodných ~10 cm nechať prázdnych (topánky, vysávač).',
+'• Čelo B: 3 naše dlaždice na nite pod sebou (1 rad), vedľa zipsy, ihly, drobnosti.',
+'• Police a tyče z bukových/borovicových líšt – ladí s konštrukciou stola.'];
+L.forEach((t,i)=>tx(60,850+i*30,t,{'font-size':i?18:20,'font-weight':i?'normal':'bold'}));
+s.appendChild(Object.assign(document.createElementNS(NS,'image'),{}));const im=el('image',{x:1060,y:745,width:540,height:405,href:'mockup.jpg'});tx(1060,735,'Ako by vyzeralo čelo A na stole (orientačne)',{'font-size':18,'font-weight':'bold'});</script></body></html>

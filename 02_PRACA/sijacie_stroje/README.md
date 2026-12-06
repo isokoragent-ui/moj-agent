@@ -61,3 +61,8 @@ zvuk stroja, ktorý znovu šije. Nič korporátne.
 - `01_originaly/hudba/The_Measured_Step.mp3` — vlastný inštrumentál (bez spevu,
   Luk 19. 11. 2026), 2:59, ~117 BPM; pokojný medzidiel 41,7–45,5 s, plný nástup
   46,1 s, ďalší vrchol 141–170 s. Použitý vo Reeli v4.
+
+## Web skredderstuen.no (Wix) — čo vie agent (Luk 4. 12. 2026)
+- Manželkin agent (claude.ai) má **Wix konektor**: texty, blog, produkty, služby áno.
+- ⚠️ **Tému a rozloženie stránok cez konektor nezmení** — Wix ukladá dizajn v editore (nie ako súbory kódu ako Shopify téma), verejné API naň nie je. Nič ďalšie sa nastaviť nedá.
+- Postup na dizajn: agent pripraví presnú zmenu → vedie manželku v editore Wixu po jednom kroku (KÓD #7); alebo AI asistent priamo v editore Wixu.
