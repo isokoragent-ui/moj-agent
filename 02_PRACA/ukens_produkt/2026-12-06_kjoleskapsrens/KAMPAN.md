@@ -207,6 +207,14 @@ isokor-skandinavia.no/products/isokor-kjoleskapsrens
 
 **Video na stránke produktu (2. 12., Luk):** Linina verzia s hudbou (`materialy/video_Lina_hudba.mp4` → H.264 `grafika/kjoleskapsrens_produktvideo.mp4`) pridaná k produktu Kjøleskapsrens ako 2. médium (`gid://shopify/Video/34236532261043`, READY). Shopify ho zmenší na 606×1080 — na stránke produktu to stačí.
 
+
+### ✅ Overené ne 6. 12. 12:15 (agent)
+- Zľava **ACTIVE** (použitá 0× k 12:15).
+- 10:30 FB [príspevok](https://facebook.com/122216737250920172/posts/122227317440920172) · IG [príspevok](https://www.instagram.com/p/DgmiYQJCFMa/) · Threads [príspevok](https://www.threads.com/@isokor_skandinavia/post/DgmibxVDVUS) — PUBLISHED
+- 10:35 Google [publikácia](https://local.google.com/place?id=5296335594512313323&use=posts&lpsid=CAIQACoeChxtc3BfaDp3eU82RmFicEhJTFZfTmQtUzBvUWh3) — PUBLISHED
+- 12:00 Story FB [odkaz](https://facebook.com/122216737250920172/posts/2540899663085113) · IG [odkaz](https://www.instagram.com/stories/isokor_skandinavia/4046119239026263124) — PUBLISHED
+- E-mail (Messaging) agent overiť nevie (nemá API) — či odišiel o 9:30, vidí Luk v Messaging.
+
 ## Popis produktu pre kampaň (Luk 2. 12.)
 Do nórskeho PDF pridaná sekcia „Om produktet – fra produktbeskrivelsen“: čo to je, čo odstraňuje a výsledok, na čo sa používa, postup (pretrepať, nastriekať, 2–3 min, vlhká handra, bez oplachovania, ~100 ml/m²), tip Isokor Polish, skladovanie — z popisu produktu na webe (preklad výrobcu). Vynechané len „og bakterier“.
 
