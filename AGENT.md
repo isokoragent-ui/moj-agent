@@ -169,4 +169,5 @@ Terminál a zajtrajšok nesmú byť dva oddelené svety.
   číta a zapisuje len ten projekt. Celkový pohľad len na požiadanie.
 - Nový projekt: agent navrhne, po „áno“ založí súbor + riadok v rozcestníku.
 - Pôvodný celý súbor pred rozdelením: `09_ODOVZDANIE/archiv/AKTUALNE_2026-12-06_pred_projektami.md`.
+- Prehľad na tlač: `09_ODOVZDANIE/Prehlad_projektov.pdf` — po zmene projektov vygenerovať znova `python3 09_ODOVZDANIE/dokument/projekty_pdf.py`. V projektoch držať „Hotové (súhrn)“ krátke, neaktuálne body mazať (Luk 6. 12.).
 ## MOJE_DOPLNKY_KONIEC

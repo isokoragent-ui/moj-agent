@@ -8,20 +8,22 @@
 - **Schémy:** —
 
 ## Stav
-**Naposledy:** 2026-12-06 — projekt založený rozdelením spoločného AKTUALNE.md (obsah nižšie prenesený bez zmeny).
+**Naposledy:** 2026-12-06 — upratané: hotové veci zhrnuté, neaktuálne zmazané (pôvodný text v `09_ODOVZDANIE/archiv/AKTUALNE_2026-12-06_pred_projektami.md`).
+Dnes je 6. 12. — termíny na follow-up (4. 12.) prešli.
 
 ## Nedokončené — pokračovať tu
-- 🧪 **Sklenárska firma chce fľaše na test** (okno E-mail Halvor, 26. 11.): Luk pošle 2–3 produkty na test (výnimka, šablóna to sľúbila), odpoveď pýta adresu, potom spätná väzba + stretnutie → `02_PRACA/emaily/2026-11-26_sklo_odpoved_testovanie.md`. Luk odošle; doplniť, ktorá firma. Šablóna pre sklenárske firmy opravená (bez ponuky fliaš na test).
-- 🌿 **Sunkost – kategorikoordinátor** (okno E-mail Halvor, 26. 11.): NO e-mail – Isokor Skandinavia, 100 % prírodná séria pre domácnosť, výroba v Nórsku, dialóg aj na jar → `02_PRACA/emaily/2026-11-26_Sunkost_kategorikoordinator.md`. **Luk odoslal 26. 11.** (ručne, upravený) → čakáme; INCI, dermatologické správy, V-Label certifikáty mať po ruke.
-0e. 🪟 **Sklenárske firmy – prvé oslovenie** (okno E-mail Halvor, 23. 11.): NO e-mail pre majiteľov (zábradlia, balkóny, sklo) — Cleaner, Glosy (novinka), Polisher, LMS; 2 cesty: vlastné použitie / odporúčanie za 15–20 %. Návrh → `02_PRACA/emaily/2026-11-23_sklenarske_firmy_prve_oslovenie.md`. Čaká na Lukovu kontrolu. **Zoznam 15 firiem** (8× A) → `02_PRACA/emaily/2026-11-23_sklenarske_firmy_ZOZNAM.md`; chýbajú e-maily a mená majiteľov (weby firiem z cloudu blokované).
-0g. 🪟 **Fermin Bjerke Rodriguez – Profilco** (okno E-mail Halvor, 23. 11.): follow-up po Boligmesse Fornebu (čistenie/impregnácia skla, hrdzavé škvrny) odoslaný 23. 11. (Luk ručne) → čakáme na termín stretnutia (nov. / po Novom roku); ak do ~pi 4. 12. nič → navrhnúť follow-up. → `02_PRACA/emaily/2026-11-23_Fermin_Profilco_oppfolging_messe.md`
-0h. 🦟 **Halvor – GreenGuard po sezóne** (okno E-mail Halvor, 23. 11.): e-mail odoslaný (Luk ručne) → čakáme na termín stretnutia. Na stretnutí: koľko sa predalo z 12 ks na skúšku, zvyšok zobrať späť, ponuka 2027 (GreenGuard + Cleaner, Kjøleskapsrens, Eco Neutral, Sofarens, feriepakker camping/bobil). Ak do ~pi 4. 12. neodpovie → navrhnúť follow-up. → `02_PRACA/emaily/2026-11-23_Halvor_GreenGuard_etter_sesong.md`
-4. ✉️ **Smajli** (montér skla, spolupráca) — e-mail **Luk odoslal ručne** (oznámil 29. 10.); čakáme na odpoveď. Ak nepríde, follow-up **št 5. 11. 2026** (agent pripomenie).
+1. 🪟 **Fermin Bjerke Rodriguez – Profilco** (follow-up po Boligmesse odoslaný 23. 11.): termín 4. 12. prešiel → **agent navrhne follow-up** (po „áno“ odošle Luk). `02_PRACA/emaily/2026-11-23_Fermin_Profilco_oppfolging_messe.md`
+2. 🦟 **Halvor – GreenGuard po sezóne** (e-mail 23. 11.): termín 4. 12. prešiel → **navrhnúť follow-up**. Na stretnutí: predaj z 12 ks, zvyšok späť, ponuka 2027 (GreenGuard + Cleaner, Kjøleskapsrens, EcoNeutral, Sofarens, feriepakker). `02_PRACA/emaily/2026-11-23_Halvor_GreenGuard_etter_sesong.md`
+3. 🧪 **Sklenárska firma chce fľaše na test:** Luk pošle 2–3 produkty, odpoveď pýta adresu (`02_PRACA/emaily/2026-11-26_sklo_odpoved_testovanie.md`); doplniť, ktorá firma.
+4. 🪟 **Sklenárske firmy – prvé oslovenie:** návrh e-mailu čaká na Lukovu kontrolu (`…/2026-11-23_sklenarske_firmy_prve_oslovenie.md`); zoznam 15 firiem (`…_ZOZNAM.md`) — chýbajú e-maily a mená majiteľov.
+5. 🌿 **Sunkost** (odoslané 26. 11.): čakáme; mať po ruke INCI, dermatologické správy, V-Label certifikáty.
+6. ✉️ **Smajli** (e-mail 29. 10.): odpoveď neznáma — Luk povie, či odpísal; inak follow-up.
 
 ## Pozor (čo by ďalšieho vypálilo)
-(nič)
+- E-maily posiela Luk ručne, agent pripraví text (nikdy v Lukovom mene bez kontroly).
+- Weby firiem sú z cloudu často blokované → kontakty dodá Luk.
 
-## Hotové (história, najnovšie hore)
-- **Smajli:** e-mail Luk odoslal ručne (29. 10.) — čaká sa na odpoveď.
+## Hotové (súhrn)
+- **Okt–nov 2026:** oslovení Smajli, Profilco (Fermin), Halvor (GreenGuard), Sunkost; šablóna pre sklenárske firmy; zoznam 15 sklenárskych firiem.
 
-ĎALŠÍ KROK: pozri Nedokončené.
+ĎALŠÍ KROK: navrhnúť follow-up Ferminovi a Halvorovi (termín 4. 12. prešiel).
