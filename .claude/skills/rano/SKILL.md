@@ -5,7 +5,7 @@ description: Ranný prehľad — kde sme skončili, čo visí najdlhšie, jedna 
 
 # /rano — jedna obrazovka na začiatok dňa
 
-Prečítaj (nič sa nepýtaj): `09_ODOVZDANIE/AKTUALNE.md`, posledné 2 zápisy
+Prečítaj (nič sa nepýtaj): `09_ODOVZDANIE/AKTUALNE.md` + všetky `09_ODOVZDANIE/projekty/*.md` (len `## Stav`, `## Nedokončené` a `ĎALŠÍ KROK`), posledné 2 zápisy
 v `06_DENNIK/`, `02_PRACA/PROJEKTY.md`, `02_PRACA/LUDIA.md`,
 `09_ODOVZDANIE/SPRIEVODCA.md`. Ak je v `05_PRISTUPY/` pripojený kalendár
 alebo pošta, načítaj dnešok / neprečítané — **len od skutočných ľudí**, nie

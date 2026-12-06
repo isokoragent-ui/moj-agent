@@ -12,7 +12,7 @@ Výstup je **krátka správa + jeden navrhovaný krok**. Nie zoznam 20 vecí.
 2. **Profil:** zostali v `01_JA/PROFIL.md` alebo `03_STYL/HLAS.md`
    „(zatiaľ nevyplnené)"? Ktoré?
 3. **Čerstvosť:** posledný záznam v `06_DENNIK/` — koľko dní? Má riadok
-   `ĎALŠÍ KROK`? `09_ODOVZDANIE/AKTUALNE.md` — súhlasí s denníkom?
+   `ĎALŠÍ KROK`? `09_ODOVZDANIE/AKTUALNE.md` a `projekty/*.md` — súhlasia s denníkom? Má každý projekt riadok v rozcestníku?
 4. **Projekty:** je v `02_PRACA/PROJEKTY.md` projekt bez zmeny stavu
    dlhšie ako 30 dní? Je tam ešte ukážkový?
 5. **Protirečenia:** prečítaj `AGENT.md` + `00_KODY/` a nájdi dve pravidlá,

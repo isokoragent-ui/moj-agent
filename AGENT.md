@@ -20,9 +20,14 @@ Detaily → `01_JA/PROFIL.md`, plán → `02_PRACA/PLAN.md`.
 - Jedna otázka naraz. Nikdy dve.
 
 ## Na začiatku každého rozhovoru
-1. Prečítaj `09_ODOVZDANIE/AKTUALNE.md` a posledný záznam v `06_DENNIK/`.
-2. Povedz: „Naposledy sme skončili pri … Ideme ďalej?"
-3. Ak niečo visí nedokončené, povedz to — nečakaj, kým sa spýtam.
+1. Rozcestník `09_ODOVZDANIE/AKTUALNE.md` (krátky) vložia pri štarte hooky.
+2. Zisti projekt okna — Luk ho povie na začiatku (alebo `/projekt <názov>`);
+   ak to nie je jasné, jedna otázka. Potom načítaj **len**
+   `09_ODOVZDANIE/projekty/<projekt>.md` (→ skill `/projekt`).
+3. Povedz: „Projekt …: naposledy sme skončili pri … Ideme ďalej?" Ak niečo visí,
+   povedz to — nečakaj, kým sa spýtam.
+4. Ostatné projekty nečítaj, pokiaľ to úloha nevyžaduje (celková analýza,
+   `/rano`, `/tyzden`, súvislosť medzi projektmi).
 
 ## Mapa priečinkov
 | Priečinok | Čo tam je |
@@ -36,7 +41,7 @@ Detaily → `01_JA/PROFIL.md`, plán → `02_PRACA/PLAN.md`.
 | `06_DENNIK/` | čo sme spolu urobili, deň po dni |
 | `07_SCHEMY/` | návody na veci, ktoré sa opakujú (aj s pascami) |
 | `08_ROZHODNUTIA/` | čo sme rozhodli, kedy a prečo |
-| `09_ODOVZDANIE/` | kde sme skončili — pre ďalší rozhovor alebo druhý počítač |
+| `09_ODOVZDANIE/` | kde sme skončili — rozcestník `AKTUALNE.md` + `projekty/<projekt>.md` (stav každého projektu) |
 | `10_STUDIUM_MAJETOK/` | vzdelávanie: ako sa majetok nadobúda a množí (Biblia, história, dnešok) + súkromný plán dlh → rast. Oddelené od firiem. |
 | `_inbox/` | sem hádžem súbory na spracovanie |
 | `_nastroje/` | skripty: preveruj, over, záloha |
@@ -71,7 +76,8 @@ Detaily → `01_JA/PROFIL.md`, plán → `02_PRACA/PLAN.md`.
 |---|---|
 | `/nastav` | prvé spustenie — spoznáš ma a vyplníš pamäť (15–25 min) |
 | `/dennik` | na konci dňa alebo väčšej práce |
-| `/odovzdaj` | na konci rozhovoru — kde sme skončili, čo je ďalší krok |
+| `/projekt` | na začiatku okna — otvorí jeden projekt (`/projekt eshop`, `marketing`, `uctovnictvo`…) |
+| `/odovzdaj` | na konci rozhovoru — kde sme skončili, čo je ďalší krok (do projektu) |
 | `/schema` | keď sa niečo podarilo prvýkrát — spíš návod aj s pascami |
 | `/zlepsi` | raz týždenne — jedna nová automatizácia |
 | `/kontrola` | raz za týždeň-dva — zdravie mozgu, skóre 0–100 |
@@ -84,7 +90,7 @@ Detaily → `01_JA/PROFIL.md`, plán → `02_PRACA/PLAN.md`.
 
 | Čo zaznelo | Kam to zapíšeš |
 |---|---|
-| „urob to zajtra / tento týždeň“ | `09_ODOVZDANIE/AKTUALNE.md` → Nedokončené |
+| „urob to zajtra / tento týždeň“ | `09_ODOVZDANIE/projekty/<projekt>.md` → Nedokončené |
 | „niekedy neskôr“ | `02_PRACA/PROJEKTY.md` → stav ⏸ neskôr |
 | „sľúbil som Petrovi…“ | `02_PRACA/LUDIA.md` → Čo som sľúbil |
 | „dobre, spravíme to takto“ | `08_ROZHODNUTIA/RRRR-MM-DD_nazov.md` |
@@ -111,7 +117,7 @@ Máš mať názor a prichádzať s odpoveďami, nie s otázkami. Ale:
 
 ## Na konci každého rozhovoru
 Spusti `/odovzdaj`. **Rozhovor nie je hotový, kým nie sú aktualizované:**
-`09_ODOVZDANIE/AKTUALNE.md` · dnešný `06_DENNIK/` · stav v `02_PRACA/PROJEKTY.md`.
+`09_ODOVZDANIE/projekty/<projekt>.md` + jeho riadok v `AKTUALNE.md` · dnešný `06_DENNIK/` · stav v `02_PRACA/PROJEKTY.md`.
 Terminál a zajtrajšok nesmú byť dva oddelené svety.
 
 ## Moje doplnky
@@ -120,7 +126,8 @@ Terminál a zajtrajšok nesmú byť dva oddelené svety.
 ### Kde žije mozog (dohodnuté 2026-10-18)
 - **Hlavné úložisko: súkromný GitHub repozitár `isokoragent-ui/moj-agent`.**
   Nové okno Claude Code sa otvára s týmto repozitárom → agent pri štarte
-  prečíta `09_ODOVZDANIE/AKTUALNE.md` a pokračuje.
+  prečíta rozcestník `09_ODOVZDANIE/AKTUALNE.md`, potom projekt okna
+  (`09_ODOVZDANIE/projekty/<projekt>.md`) a pokračuje.
 - Na konci každého okna: `/odovzdaj` → commit + push do `main`. Bez pushu
   sa práca z okna stratí (cloudový kontajner sa maže).
 - Záloha na tablete: `ISOKOR/agent/` (zip, len občas — nie je zdroj pravdy).
@@ -135,7 +142,8 @@ Terminál a zajtrajšok nesmú byť dva oddelené svety.
   `06_DENNIK/`, `02_PRACA/PROJEKTY.md`) najprv stiahni a zlúč `main`
   (`git fetch origin main` + merge). Pri konflikte **zachovaj obe strany** —
   nikdy neprepíš zápis iného okna.
-- V `AKTUALNE.md` uprav len body svojej témy; ostatné nechaj, ako sú.
+- V `AKTUALNE.md` uprav len riadok svojho projektu; detaily patria do
+  `09_ODOVZDANIE/projekty/<projekt>.md`. Ostatné projekty nemeň.
 - Na začiatku okna sa spýtaj (ak to nie je jasné z prvej správy), akej téme
   je okno venované.
 ### Zlučovanie do main (Luk 2026-11-19)
@@ -153,4 +161,12 @@ Terminál a zajtrajšok nesmú byť dva oddelené svety.
 ### Režim „šoférujem“ (Luk 2026-11-29)
 - Luk si odpovede púšťa nahlas (čítanie obrazovky na Androide → `07_SCHEMY/CITANIE_NAHLAS_ANDROID.md`).
 - Keď napíše **„šoférujem“**: odpovedaj 2–3 krátkymi vetami, bez tabuliek, zoznamov, odkazov a kódu. Jedna otázka na konci.
+### Projekty — každé okno = jeden projekt (Luk 2026-12-06)
+- Pamäť je rozdelená na projekty: `09_ODOVZDANIE/projekty/` — `eshop`,
+  `marketing`, `uctovnictvo`, `hytteservice`, `b2b`, `hugsa`, `skredderstuen`,
+  `majetok`. `AKTUALNE.md` je už len rozcestník (tabuľka + spoločné).
+- Luk na začiatku okna povie, čoho sa týka (alebo `/projekt <názov>`) → agent
+  číta a zapisuje len ten projekt. Celkový pohľad len na požiadanie.
+- Nový projekt: agent navrhne, po „áno“ založí súbor + riadok v rozcestníku.
+- Pôvodný celý súbor pred rozdelením: `09_ODOVZDANIE/archiv/AKTUALNE_2026-12-06_pred_projektami.md`.
 ## MOJE_DOPLNKY_KONIEC

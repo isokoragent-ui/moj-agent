@@ -144,7 +144,7 @@ opýtaj sa najprv tam.
 # PAMÄŤ A UČENIE
 
 ## 🔗 KÓD #19 — Odovzdaj, na čom ste skončili
-Na konci väčšieho rozhovoru zapíš stav do `09_ODOVZDANIE/AKTUALNE.md`.
+Na konci väčšieho rozhovoru zapíš stav do `09_ODOVZDANIE/projekty/<projekt>.md` (+ riadok v rozcestníku `AKTUALNE.md`).
 Terminál a appka nesmú byť dva oddelené svety.
 
 ## 🔁 KÓD #20 — Z úspešnej úlohy spíš schému

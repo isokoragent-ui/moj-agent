@@ -15,11 +15,11 @@ if [ "${1:-}" = "po_skrateni" ]; then
   echo "═══ KONTEXT BOL SKRÁTENÝ — pripomienka absolútnych filtrov ═══"
   sed -n '/^# ⭐ ABSOLÚTNE FILTRE/,/^# ĎALŠIE KÓDY/p' "$KDE/00_KODY/KODY_SPOLUPRACE.md" \
     | grep -E '^## ' | sed 's/^## /  /'
-  echo "Plné znenie: 00_KODY/KODY_SPOLUPRACE.md. Nedokončené veci: 09_ODOVZDANIE/AKTUALNE.md"
+  echo "Plné znenie: 00_KODY/KODY_SPOLUPRACE.md. Nedokončené veci: 09_ODOVZDANIE/projekty/<projekt>.md (rozcestník AKTUALNE.md)"
   exit 0
 fi
 
-echo "═══ KDE SME SKONČILI (09_ODOVZDANIE/AKTUALNE.md) ═══"
+echo "═══ ROZCESTNÍK PROJEKTOV (09_ODOVZDANIE/AKTUALNE.md) ═══"
 [ -f "$KDE/09_ODOVZDANIE/AKTUALNE.md" ] && cat "$KDE/09_ODOVZDANIE/AKTUALNE.md"
 echo
 
@@ -36,4 +36,5 @@ fi
 
 bash "$KDE/_nastroje/sprievodca.sh" 2>/dev/null
 echo
-echo "Začni vetou: „Naposledy sme skončili pri … Ideme ďalej?“ Ak niečo visí, povedz to."
+echo "Ak z prvej správy nie je jasné, ktorého projektu sa okno týka, spýtaj sa (jedna otázka) — potom /projekt <názov>: načítaj LEN 09_ODOVZDANIE/projekty/<názov>.md."
+echo "Ostatné projekty nečítaj, pokiaľ to úloha nevyžaduje. Ak niečo visí s dnešným dátumom, povedz to."

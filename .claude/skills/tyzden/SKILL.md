@@ -8,7 +8,7 @@ description: Týždenný pohľad späť — čo sa naozaj stalo, čo visí, čo 
 Týždenný pohľad je miesto, kde sa dozvieš, ako týždeň *naozaj* išiel, nie ako
 si myslíš, že išiel.
 
-1. Prečítaj posledných 7 dní v `06_DENNIK/`, `09_ODOVZDANIE/AKTUALNE.md`,
+1. Prečítaj posledných 7 dní v `06_DENNIK/`, `09_ODOVZDANIE/AKTUALNE.md`, `09_ODOVZDANIE/projekty/*.md`,
    `02_PRACA/PROJEKTY.md`, `02_PRACA/LUDIA.md`, `04_RUTINY/` (Čo už agent
    prebral), `09_ODOVZDANIE/SPRIEVODCA.md`. Nič sa nepýtaj.
 2. Odpovedz v tomto tvare, po slovensky, bez povzbudzovania:
