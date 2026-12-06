@@ -8,7 +8,7 @@
 - **Schémy:** `07_SCHEMY/UKENS_PRODUKT.md`, `07_SCHEMY/NEDELNY_EMAIL.md`, `07_SCHEMY/PRISPEVOK_SOCIALNE_SIETE.md`, `07_SCHEMY/UPRAVA_VIDEA.md`, `07_SCHEMY/OVERENIE_DOMENY_EMAIL.md`
 
 ## Stav
-**Naposledy:** 2026-12-06 — upratané: hotové veci zhrnuté, neaktuálne zmazané (pôvodný text v `09_ODOVZDANIE/archiv/AKTUALNE_2026-12-06_pred_projektami.md`).
+**Naposledy:** 2026-12-06 večer, okno „Ukens produkt“ — nedeľa overená (zľava ACTIVE, príspevky PUBLISHED); projekt uprataný.
 Beží **Ukens produkt č. 1 Kjøleskapsrens** (6.–11. 12.) → `02_PRACA/ukens_produkt/2026-12-06_kjoleskapsrens/KAMPAN.md`.
 
 ## Nedokončené — pokračovať tu
