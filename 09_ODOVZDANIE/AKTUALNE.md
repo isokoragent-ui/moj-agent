@@ -2,7 +2,7 @@
 
 *Krátky prehľad. Detail každého projektu je v `09_ODOVZDANIE/projekty/<projekt>.md`. Na začiatku okna Luk povie, čoho sa týka (alebo `/projekt <názov>`) → agent načíta len ten súbor. `/odovzdaj` zapíše detail do projektu a sem len jeden riadok.*
 
-**Naposledy:** 2026-12-06 (nedeľa) Oslo, okno „Ukens produkt“ — pamäť rozdelená na projekty a uprataná (Luk 6. 12.; hotové zhrnuté, neaktuálne zmazané). Pôvodný celý súbor: `09_ODOVZDANIE/archiv/AKTUALNE_2026-12-06_pred_projektami.md`.
+**Naposledy:** 2026-12-06 (nedeľa) večer Oslo, okno „Ukens produkt“ — pamäť rozdelená na projekty a uprataná, PDF `09_ODOVZDANIE/Prehlad_projektov.pdf`. Pôvodný celý súbor: `09_ODOVZDANIE/archiv/AKTUALNE_2026-12-06_pred_projektami.md`.
 
 ## Projekty
 | Projekt | Otvor | Stav / najbližší krok |
