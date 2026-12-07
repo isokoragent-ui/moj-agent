@@ -2,14 +2,14 @@
 
 *Krátky prehľad. Detail každého projektu je v `09_ODOVZDANIE/projekty/<projekt>.md`. Na začiatku okna Luk povie, čoho sa týka (alebo `/projekt <názov>`) → agent načíta len ten súbor. `/odovzdaj` zapíše detail do projektu a sem len jeden riadok.*
 
-**Naposledy:** 2026-12-06 (nedeľa) večer Oslo, okno „Ukens produkt“ — pamäť rozdelená na projekty a uprataná, PDF `09_ODOVZDANIE/Prehlad_projektov.pdf`. Pôvodný celý súbor: `09_ODOVZDANIE/archiv/AKTUALNE_2026-12-06_pred_projektami.md`.
+**Naposledy:** 2026-12-07 (pondelok) 09:50 Oslo, okno „PostNord #1048“ (účtovníctvo) — PostNord 77 kr a príjem e-shop #1048 v agende AS.
 
 ## Projekty
 | Projekt | Otvor | Stav / najbližší krok |
 |---|---|---|
 | 🛒 E-shop | `/projekt eshop` | produktové karty 28/37 (zostáva FVE, SW, Wash-In, FVP); po Novom roku téma PO SVIATKOCH 2027; SEO krok 1 |
 | 📣 Marketing | `/projekt marketing` | Ukens produkt Kjøleskapsrens beží (ne 6. 12. overené ✅); po 7. 12. 19:20 overiť Reel; št 10. 12. anketa; ďalší produkt ne 13. 12. (video do st 9. 12.) |
-| 🧾 Účtovníctvo (AS + živnosť) | `/projekt uctovnictvo` | rozvaha AS čaká na závierku 2025; Google Workspace suma NOK; faktúra živnosť → AS ~13 500 |
+| 🧾 Účtovníctvo (AS + živnosť) | `/projekt uctovnictvo` | 7. 12. PostNord + e-shop #1048 zapísané (poplatok Vipps po výplate); rozvaha AS čaká na závierku 2025; faktúra živnosť → AS ~13 500 |
 | 🏡 Hytteservice | `/projekt hytteservice` | beží od 29. 10.; overiť ceny vzhľadom na MVA; Luk rozdistribuuje reklamu |
 | 🤝 Obchod B2B | `/projekt b2b` | follow-up Fermin (Profilco) a Halvor — termín 4. 12. prešiel; čakáme Sunkost, sklenári |
 | 🧩 HUGSA (firemný agent) | `/projekt hugsa` | Luk premýšľa — moduly nestavať; otvorené otázky a)–c) |

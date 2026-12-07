@@ -1,27 +1,27 @@
-# Priebežný prehľad od registrácie MVA k 5. 12. 2026
+# Priebežný prehľad od registrácie MVA k 7. 12. 2026
 
-*Isokor - Skandinavia AS · 6. 11. 2026 – 5. 12. 2026 · vygenerované 5. 12. 2026 · sumy v NOK*
+*Isokor - Skandinavia AS · 6. 11. 2026 – 7. 12. 2026 · vygenerované 7. 12. 2026 · sumy v NOK*
 
 ## Súhrn od začiatku
 
 | | Spolu |
 |---|---:|
-| Príjmy bez MVA | 15 127,88 |
-| Výdavky bez MVA | 6 814,29 |
-| **Výsledok** | **8 313,59** |
-| MVA vybraná (výstup) | 3 781,97 |
-| MVA zaplatená (vstup, odpočet) | 1 501,23 |
-| MVA na odvod | 2 280,74 |
+| Príjmy bez MVA | 15 326,28 |
+| Výdavky bez MVA | 6 875,89 |
+| **Výsledok** | **8 450,39** |
+| MVA vybraná (výstup) | 3 831,57 |
+| MVA zaplatená (vstup, odpočet) | 1 516,63 |
+| MVA na odvod | 2 314,94 |
 | Najazdené km | 536 |
 
-Priemer na mesiac (30 dní): výsledok **8 313,59** · cieľ 40 000–50 000.
+Priemer na mesiac (30 dní): výsledok **7 922,24** · cieľ 40 000–50 000.
 
 ## Príjmy podľa kanála
 
 | Kanál | Počet | S MVA | Bez MVA | MVA |
 |---|---:|---:|---:|---:|
 | Faktúry — počítajú sa z 02_PRACA/faktury, sem NEzapisovať | 2 | 14 750 | 11 800 | 2 950 |
-| E-shop isokor-skandinavia.no (Shopify) | 7 | 2 140 | 1 712 | 428 |
+| E-shop isokor-skandinavia.no (Shopify) | 8 | 2 388 | 1 910,40 | 477,60 |
 | Predaj v obchode Myra, Vegårshei | 1 | 2 019,85 | 1 615,88 | 403,97 |
 
 ## Príjmy podľa oblasti (zárobok na hodinu)
@@ -29,7 +29,7 @@ Priemer na mesiac (30 dní): výsledok **8 313,59** · cieľ 40 000–50 000.
 | Oblasť | Počet | Bez MVA | Hodiny | Kr/h | vs. hranica 1 119 |
 |---|---:|---:|---:|---:|---|
 | Výroba na zákazku (lavice, drevo) | 1 | 11 480 | 14,0 | 820 | ⚠️ pod |
-| bez oblasti | 8 | 3 327,88 | — | — |  |
+| bez oblasti | 9 | 3 526,28 | — | — |  |
 | Produkty Isokor (predaj) | 1 | 320 | — | — |  |
 
 *Kr/h = príjem bez MVA ÷ hodiny (práca + cesta, všetci ľudia), pred materiálom a nákladmi. Bez hodín sa nedá zrátať — doplň `hodiny` k príjmu alebo faktúre.*
@@ -38,10 +38,10 @@ Priemer na mesiac (30 dní): výsledok **8 313,59** · cieľ 40 000–50 000.
 
 | Kategória | Počet | S MVA | Bez MVA | MVA na odpočet | Podiel |
 |---|---:|---:|---:|---:|---:|
-| Obchod a dielňa Myra — zariadenie, nájom, energie | 8 | 6 348,16 | 5 078,53 | 1 269,63 | 75 % |
+| Obchod a dielňa Myra — zariadenie, nájom, energie | 8 | 6 348,16 | 5 078,53 | 1 269,63 | 74 % |
 | Shopify, Metricool, aplikácie, domény | 2 | 714,13 | 714,13 | 0 | 10 % |
 | Náradie a vybavenie | 1 | 627 | 501,60 | 125,40 | 7 % |
-| PostNord, Bring, preprava tovaru | 7 | 531 | 424,80 | 106,20 | 6 % |
+| PostNord, Bring, preprava tovaru | 8 | 608 | 486,40 | 121,60 | 7 % |
 | Bankové a platobné poplatky (Shopify Payments, Vipps) | 6 | 95,23 | 95,23 | 0 | 1 % |
 
 ## 10 najväčších výdavkov
