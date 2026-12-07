@@ -9,28 +9,28 @@
 | Aktíva *(Eiendeler)* | 7. 12. 2026 | 1. 1. 2026 |
 |---|---:|---:|
 | Pohľadávky voči odberateľom *(Kundefordringer)* | 5 600 | 0 |
-| Peniaze na ceste (Shopify, Vipps) *(Andre fordringer)* | 946 | 0 |
+| Peniaze na ceste (Shopify, Vipps) *(Andre fordringer)* | 1 194 | 0 |
 | Pôžička Lukovi (akcionár) *(Lån til aksjonær)* | 12 000 | 0 |
 | Depozit za lokál Hovlandsveien 1 *(Depositum)* | 11 000 | 0 |
 | Banka (účet AS) *(Bankinnskudd)* | 15 644,85 | 38 719 |
-| **Aktíva spolu** | **45 190,85** | **38 719** |
+| **Aktíva spolu** | **45 438,85** | **38 719** |
 
 ## Pasíva — vlastné imanie a dlhy
 
 | Pasíva *(Egenkapital og gjeld)* | 7. 12. 2026 | 1. 1. 2026 |
 |---|---:|---:|
-| **Vlastné imanie spolu** *(Sum egenkapital)* | **39 833,58** | **38 719** |
+| **Vlastné imanie spolu** *(Sum egenkapital)* | **40 031,98** | **38 719** |
 | Záväzky voči dodávateľom *(Leverandørgjeld)* | 1 621 | 0 |
-| MVA na odvod *(Skyldige offentlige avgifter)* | 2 265,34 | 0 |
+| MVA na odvod *(Skyldige offentlige avgifter)* | 2 314,94 | 0 |
 | Dlh voči Lukovi (utlegg) *(Annen kortsiktig gjeld)* | 940 | 0 |
 | Dlh voči živnosti *(Annen kortsiktig gjeld)* | 530,93 | 0 |
-| **Krátkodobé dlhy spolu** *(Sum kortsiktig gjeld)* | **5 357,27** | **0** |
-| **Pasíva spolu** | **45 190,85** | **38 719** |
+| **Krátkodobé dlhy spolu** *(Sum kortsiktig gjeld)* | **5 406,87** | **0** |
+| **Pasíva spolu** | **45 438,85** | **38 719** |
 
 ## Čo z toho čítať
 
-- **Vlastné imanie 39 833,58** — toľko by firme zostalo, keby všetko predala za účtovnú hodnotu a zaplatila všetky dlhy.
-- **Peniaze + čo príde čoskoro 22 190,85 vs. krátkodobé dlhy 5 357,27** — pokryté ✅
+- **Vlastné imanie 40 031,98** — toľko by firme zostalo, keby všetko predala za účtovnú hodnotu a zaplatila všetky dlhy.
+- **Peniaze + čo príde čoskoro 22 438,85 vs. krátkodobé dlhy 5 406,87** — pokryté ✅
 - ⚠️ **Pôžička Lukovi 12 000** — v Nórsku sa pôžička akcionárovi zdaňuje ako dividenda; vrátiť do 31. 12. alebo prebrať s účtovníčkou.
 - Depozit 11 000 je záloha, nie náklad — peniaze sa vrátia pri skončení nájmu.
 
@@ -53,7 +53,7 @@
 
 ## Kontrola
 
-Vlastné imanie 1. 1. 2026 38 719 + výsledok od 1. 1. 2026 1 114,58 = **39 833,58** · zo súvahy **39 833,58** → ✅ sedí
+Vlastné imanie 1. 1. 2026 38 719 + výsledok od 1. 1. 2026 1 312,98 = **40 031,98** · zo súvahy **40 031,98** → ✅ sedí
 
 ## Treba riešiť
 

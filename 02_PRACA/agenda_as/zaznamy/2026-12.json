@@ -85,6 +85,18 @@
       "zdroj": "faktura:PostNord-4291133"
     },
     {
+      "datum": "2026-12-05",
+      "typ": "prijem",
+      "suma": 248.0,
+      "mva": 25,
+      "kanal": "eshop",
+      "kto": "E-shop #1048",
+      "popis": "Shopify objednávka #1048 (5. 12. 10:32) — Isokor Muggfjerner 149 + doprava 99, doručenie Kolsås. MVA 49,60 (v Shopify už vypočítaná). Zaplatené cez Vipps/MobilePay v e-shope (pokus kartou cez Shopify Payments zlyhal). Poplatok Vipps doplniť po výplate.",
+      "platba": "vipps",
+      "doklad": true,
+      "zdroj": "shopify:#1048"
+    },
+    {
       "datum": "2026-12-07",
       "typ": "vydavok",
       "suma": 77.0,
