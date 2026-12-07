@@ -215,6 +215,11 @@ isokor-skandinavia.no/products/isokor-kjoleskapsrens
 - 12:00 Story FB [odkaz](https://facebook.com/122216737250920172/posts/2540899663085113) · IG [odkaz](https://www.instagram.com/stories/isokor_skandinavia/4046119239026263124) — PUBLISHED
 - E-mail (Messaging) agent overiť nevie (nemá API) — či odišiel o 9:30, vidí Luk v Messaging.
 
+
+### ✅ Reel overený po 7. 12. 19:46 (agent)
+Video sa zverejňovalo ~30 min (o 19:20 ešte PUBLISHING) — pri videu normálne.
+- FB [Reel](https://facebook.com/reel/1475720973951619) · IG [Reel](https://www.instagram.com/reel/DgqF7KDPYSI/) · TikTok [video](https://www.tiktok.com/@isokorskandinavia/video/7716633735973637409) · YouTube [Short](https://www.youtube.com/shorts/rhdZaAniHFw) — PUBLISHED
+
 ## Popis produktu pre kampaň (Luk 2. 12.)
 Do nórskeho PDF pridaná sekcia „Om produktet – fra produktbeskrivelsen“: čo to je, čo odstraňuje a výsledok, na čo sa používa, postup (pretrepať, nastriekať, 2–3 min, vlhká handra, bez oplachovania, ~100 ml/m²), tip Isokor Polish, skladovanie — z popisu produktu na webe (preklad výrobcu). Vynechané len „og bakterier“.
 

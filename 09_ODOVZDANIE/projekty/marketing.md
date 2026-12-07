@@ -12,7 +12,7 @@
 Beží **Ukens produkt č. 1 Kjøleskapsrens** (6.–11. 12.) → `02_PRACA/ukens_produkt/2026-12-06_kjoleskapsrens/KAMPAN.md`.
 
 ## Nedokončené — pokračovať tu
-1. 🧊 **Ukens produkt Kjøleskapsrens 6.–11. 12.:** ✅ ne 6. 12. overené (zľava ACTIVE, príspevky PUBLISHED). **Agent:** po 7. 12. 19:20 overiť Reel (pripomienka nastavená). **št 10. 12. večer** anketa v IG Story — agent vedie po krokoch (postup v `07_SCHEMY/UKENS_PRODUKT.md`; pozadie = záber zo začiatku videa). Po 14. 12. výsledky (predaje so zľavou, e-mail, dosah) do KAMPAN.md. E-shop a blog ostávajú (99,99 % proteinforurensning OK, nič neopravovať).
+1. 🧊 **Ukens produkt Kjøleskapsrens 6.–11. 12.:** ✅ ne 6. 12. overené (zľava ACTIVE, príspevky PUBLISHED). ✅ po 7. 12. Reel PUBLISHED na FB, IG, TikTok, YouTube (odkazy v KAMPAN.md). **št 10. 12. večer** anketa v IG Story — agent vedie po krokoch (postup v `07_SCHEMY/UKENS_PRODUKT.md`; pozadie = záber zo začiatku videa). Po 14. 12. výsledky (predaje so zľavou, e-mail, dosah) do KAMPAN.md. E-shop a blog ostávajú (99,99 % proteinforurensning OK, nič neopravovať).
 2. 📦 **Ukens produkt č. 2 — ne 13. 12.:** návrh Peisglassrens (`02_PRACA/ukens_produkt/README.md`); Luk vyberie a pošle video do st 9. 12. (cez Drive, nie Messenger); agent do št pripraví (`uker/<datum>.json` → `render.js`, `reel_hlas.py`, e-mailový obrázok `epost`), Metricool + zľava po „áno“, e-mail zadá Luk.
 3. 📹 **Video „Meld deg på nyhetsbrevet“** (zverejnené 4. 12. https://www.instagram.com/reel/Dghvi8cNZPN/): Luk pripne na profily, zváži sponzorovanie (Nórsko, návštevy webu); výsledky sleduje sám.
 4. ✉️ **Automatické e-maily** (`02_PRACA/EMAIL_AUTOMATIZACIE_PLAN.md`): plán čaká na „áno“ — fáza 1 opustená pokladňa, poďakovanie, hodnotenie po 15 dňoch (v Messaging sú už návrhy „Vi har lagret handlekurven din“ a „Fullfør bestillingen din“). Po „áno“ agent napíše NO texty, Luk zadá.
@@ -35,4 +35,4 @@ Beží **Ukens produkt č. 1 Kjøleskapsrens** (6.–11. 12.) → `02_PRACA/uken
 - **Okt–nov 2026:** Badepakken a Kjøkkenpakken (349 kr s dopravou) s grafikami, videami a príspevkami; LMS karusel; nedeľné nyhetsbrevy od 1. 11.; plagáty do obchodu (balíky 249 kr); Black Friday 15 % (27. 11.).
 - **1.–6. 12.:** systém **Ukens produkt** (šablóna grafík a Reelov, schéma), č. 1 Kjøleskapsrens naplánovaný a overený; video „Meld deg på nyhetsbrevet“ zverejnené; takkekort so zľavou TAKK10 hotová na tlač.
 
-ĎALŠÍ KROK: po 7. 12. 19:20 overiť Reel; do st 9. 12. vybrať produkt na 13. 12. a poslať video.
+ĎALŠÍ KROK: do st 9. 12. vybrať produkt na 13. 12. a poslať video; št 10. 12. večer anketa.

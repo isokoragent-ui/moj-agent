@@ -8,7 +8,7 @@
 | Projekt | Otvor | Stav / najbližší krok |
 |---|---|---|
 | 🛒 E-shop | `/projekt eshop` | produktové karty 28/37 (zostáva FVE, SW, Wash-In, FVP); po Novom roku téma PO SVIATKOCH 2027; SEO krok 1 |
-| 📣 Marketing | `/projekt marketing` | Ukens produkt Kjøleskapsrens beží (ne 6. 12. overené ✅); po 7. 12. 19:20 overiť Reel; št 10. 12. anketa; ďalší produkt ne 13. 12. (video do st 9. 12.) |
+| 📣 Marketing | `/projekt marketing` | Ukens produkt Kjøleskapsrens beží (príspevky ne + Reel po overené ✅); št 10. 12. anketa; ďalší produkt ne 13. 12. (video do st 9. 12.) |
 | 🧾 Účtovníctvo (AS + živnosť) | `/projekt uctovnictvo` | 7. 12. PostNord + e-shop #1048 zapísané (poplatok Vipps po výplate); rozvaha AS čaká na závierku 2025; faktúra živnosť → AS ~13 500 |
 | 🏡 Hytteservice | `/projekt hytteservice` | beží od 29. 10.; overiť ceny vzhľadom na MVA; Luk rozdistribuuje reklamu |
 | 🤝 Obchod B2B | `/projekt b2b` | follow-up Fermin (Profilco) a Halvor — termín 4. 12. prešiel; čakáme Sunkost, sklenári |
