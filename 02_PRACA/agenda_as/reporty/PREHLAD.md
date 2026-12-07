@@ -6,22 +6,22 @@
 
 | | Spolu |
 |---|---:|
-| Príjmy bez MVA | 15 127,88 |
+| Príjmy bez MVA | 15 326,28 |
 | Výdavky bez MVA | 6 875,89 |
-| **Výsledok** | **8 251,99** |
-| MVA vybraná (výstup) | 3 781,97 |
+| **Výsledok** | **8 450,39** |
+| MVA vybraná (výstup) | 3 831,57 |
 | MVA zaplatená (vstup, odpočet) | 1 516,63 |
-| MVA na odvod | 2 265,34 |
+| MVA na odvod | 2 314,94 |
 | Najazdené km | 536 |
 
-Priemer na mesiac (30 dní): výsledok **7 736,24** · cieľ 40 000–50 000.
+Priemer na mesiac (30 dní): výsledok **7 922,24** · cieľ 40 000–50 000.
 
 ## Príjmy podľa kanála
 
 | Kanál | Počet | S MVA | Bez MVA | MVA |
 |---|---:|---:|---:|---:|
 | Faktúry — počítajú sa z 02_PRACA/faktury, sem NEzapisovať | 2 | 14 750 | 11 800 | 2 950 |
-| E-shop isokor-skandinavia.no (Shopify) | 7 | 2 140 | 1 712 | 428 |
+| E-shop isokor-skandinavia.no (Shopify) | 8 | 2 388 | 1 910,40 | 477,60 |
 | Predaj v obchode Myra, Vegårshei | 1 | 2 019,85 | 1 615,88 | 403,97 |
 
 ## Príjmy podľa oblasti (zárobok na hodinu)
@@ -29,7 +29,7 @@ Priemer na mesiac (30 dní): výsledok **7 736,24** · cieľ 40 000–50 000.
 | Oblasť | Počet | Bez MVA | Hodiny | Kr/h | vs. hranica 1 119 |
 |---|---:|---:|---:|---:|---|
 | Výroba na zákazku (lavice, drevo) | 1 | 11 480 | 14,0 | 820 | ⚠️ pod |
-| bez oblasti | 8 | 3 327,88 | — | — |  |
+| bez oblasti | 9 | 3 526,28 | — | — |  |
 | Produkty Isokor (predaj) | 1 | 320 | — | — |  |
 
 *Kr/h = príjem bez MVA ÷ hodiny (práca + cesta, všetci ľudia), pred materiálom a nákladmi. Bez hodín sa nedá zrátať — doplň `hodiny` k príjmu alebo faktúre.*
