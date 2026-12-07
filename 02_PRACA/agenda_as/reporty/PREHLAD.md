@@ -1,20 +1,20 @@
-# Priebežný prehľad od registrácie MVA k 5. 12. 2026
+# Priebežný prehľad od registrácie MVA k 7. 12. 2026
 
-*Isokor - Skandinavia AS · 6. 11. 2026 – 5. 12. 2026 · vygenerované 5. 12. 2026 · sumy v NOK*
+*Isokor - Skandinavia AS · 6. 11. 2026 – 7. 12. 2026 · vygenerované 7. 12. 2026 · sumy v NOK*
 
 ## Súhrn od začiatku
 
 | | Spolu |
 |---|---:|
 | Príjmy bez MVA | 15 127,88 |
-| Výdavky bez MVA | 6 814,29 |
-| **Výsledok** | **8 313,59** |
+| Výdavky bez MVA | 6 875,89 |
+| **Výsledok** | **8 251,99** |
 | MVA vybraná (výstup) | 3 781,97 |
-| MVA zaplatená (vstup, odpočet) | 1 501,23 |
-| MVA na odvod | 2 280,74 |
+| MVA zaplatená (vstup, odpočet) | 1 516,63 |
+| MVA na odvod | 2 265,34 |
 | Najazdené km | 536 |
 
-Priemer na mesiac (30 dní): výsledok **8 313,59** · cieľ 40 000–50 000.
+Priemer na mesiac (30 dní): výsledok **7 736,24** · cieľ 40 000–50 000.
 
 ## Príjmy podľa kanála
 
@@ -38,10 +38,10 @@ Priemer na mesiac (30 dní): výsledok **8 313,59** · cieľ 40 000–50 000.
 
 | Kategória | Počet | S MVA | Bez MVA | MVA na odpočet | Podiel |
 |---|---:|---:|---:|---:|---:|
-| Obchod a dielňa Myra — zariadenie, nájom, energie | 8 | 6 348,16 | 5 078,53 | 1 269,63 | 75 % |
+| Obchod a dielňa Myra — zariadenie, nájom, energie | 8 | 6 348,16 | 5 078,53 | 1 269,63 | 74 % |
 | Shopify, Metricool, aplikácie, domény | 2 | 714,13 | 714,13 | 0 | 10 % |
 | Náradie a vybavenie | 1 | 627 | 501,60 | 125,40 | 7 % |
-| PostNord, Bring, preprava tovaru | 7 | 531 | 424,80 | 106,20 | 6 % |
+| PostNord, Bring, preprava tovaru | 8 | 608 | 486,40 | 121,60 | 7 % |
 | Bankové a platobné poplatky (Shopify Payments, Vipps) | 6 | 95,23 | 95,23 | 0 | 1 % |
 
 ## 10 najväčších výdavkov

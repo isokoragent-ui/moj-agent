@@ -83,6 +83,18 @@
       "platba": "firemna_karta",
       "doklad": true,
       "zdroj": "faktura:PostNord-4291133"
+    },
+    {
+      "datum": "2026-12-07",
+      "typ": "vydavok",
+      "suma": 77.0,
+      "mva": 25,
+      "kategoria": "doprava",
+      "kto": "PostNord",
+      "popis": "Zásielka 5 kg (Service Point, pakkeautomat) do Kolsås — e-shop #1048, objednávka 1003834381, transakcia 4303884 (09:33) — 61,60 + MVA 15,40. Karta AS (Visa). Kvittering prišla e-mailom (PDF).",
+      "platba": "firemna_karta",
+      "doklad": true,
+      "zdroj": "faktura:PostNord-4303884"
     }
   ]
 }
