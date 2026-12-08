@@ -5,7 +5,7 @@
 ## O projekte
 - **Čo:** Isokor Skandinavia AS a živnosť: agenda dokladov, faktúry, dodacie listy, banka a párovanie, Vipps, MVA, rozvaha, kniha jázd, pošta s dokladmi, raporty pre účtovníčku. ⚠️ Dve firmy nemiešať (KÓD #25).
 - **Súbory:** `02_PRACA/agenda_as/`, `02_PRACA/zivnost/`, `02_PRACA/faktury/`, `02_PRACA/folgesedler/`, `02_PRACA/kjorebok/`, `02_PRACA/klienti/`; nástroje `_nastroje/agenda.py`, `faktura.py`, `banka.py`, `rozvaha.py`, `kjorebok.py`, `folgeseddel.py`, `firmy.py`, `klienti.py`
-- **Schémy:** —
+- **Schémy:** `07_SCHEMY/POSTNORD_KVITTERING_SHOPIFY.md` — PostNord kvittering → Shopify → agenda AS. **Robí sa samo bez pýtania** (Luk 8. 12.) pri `/rano` a pri otvorení tohto okna.
 
 ## Stav
 **Naposledy:** 2026-12-08 ~19:00, okno „PostNord #1049“ — PostNord 77 kr (8. 12., transakcia 4312785) spárovaný s e-shop #1049 (218,20 kr, Shopify Payments, poplatok 6,36); raporty a rozvaha prepočítané.

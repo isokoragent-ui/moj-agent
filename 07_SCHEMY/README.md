@@ -26,3 +26,4 @@ schéma mať — najmä tie pasce.
 - `ZVEREJNENIE_TEMY.md` — nová/sezónna téma e-shopu von, návrat späť, pasce (17. 11. 2026)
 - `CITANIE_NAHLAS_ANDROID.md` — odpovede agenta čítané nahlas na Androide (Xiaomi), režim „šoférujem“ (2026-11-29)
 - `AI_CHAT_SHOPIFY_INBOX.md` — AI chat na e-shope: persona, Kunnskapsbase, politiky, chat do témy (2026-11-29)
+- `POSTNORD_KVITTERING_SHOPIFY.md` — PostNord kvittering z pošty → Shopify objednávka → agenda AS; beží samo pri /rano (2026-12-08)
