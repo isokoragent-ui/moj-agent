@@ -11,6 +11,10 @@ v `06_DENNIK/`, `02_PRACA/PROJEKTY.md`, `02_PRACA/LUDIA.md`,
 alebo pošta, načítaj dnešok / neprečítané — **len od skutočných ľudí**, nie
 newslettre a notifikácie. Ak prístup zlyhá, povedz to jedným riadkom a pokračuj.
 
+**PostNord kvitteringy (bez pýtania):** nové „Kvittering“ od noreply.no@postnord.no
+spáruj so Shopify a zapíš do agendy AS podľa `07_SCHEMY/POSTNORD_KVITTERING_SHOPIFY.md`.
+Do výstupu jeden riadok `ZAEVIDOVANÉ: PostNord … → #…`; nejasnú zhodu nezapisuj, daj ju ako otázku.
+
 Odpovedz v tomto tvare, po slovensky, krátko:
 
 ```
