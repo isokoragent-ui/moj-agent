@@ -107,6 +107,42 @@
       "platba": "firemna_karta",
       "doklad": true,
       "zdroj": "faktura:PostNord-4303884"
+    },
+    {
+      "datum": "2026-12-08",
+      "typ": "prijem",
+      "suma": 218.2,
+      "mva": 25,
+      "kanal": "eshop",
+      "kto": "E-shop #1049",
+      "popis": "Shopify objednávka #1049 (8. 12. 09:17) — Isokor Kjøleskapsrens 149 − zľava 29,80 (20 %, Ukens produkt) + doprava 99, doručenie Oslo. MVA 43,64 (v Shopify už vypočítaná). Platba Shopify Payments.",
+      "platba": "shopify_payments",
+      "doklad": true,
+      "zdroj": "shopify:#1049"
+    },
+    {
+      "datum": "2026-12-08",
+      "typ": "vydavok",
+      "suma": 6.36,
+      "mva": 0,
+      "kategoria": "poplatky",
+      "kto": "Shopify Payments",
+      "popis": "Poplatok Shopify Payments za objednávku #1049 (2 % + 2 kr), strhne sa z výplaty. Finančná služba bez MVA.",
+      "platba": "shopify_payments",
+      "doklad": false,
+      "zdroj": "shopify-poplatok:#1049"
+    },
+    {
+      "datum": "2026-12-08",
+      "typ": "vydavok",
+      "suma": 77.0,
+      "mva": 25,
+      "kategoria": "doprava",
+      "kto": "PostNord",
+      "popis": "Zásielka 5 kg (Service Point, pakkeautomat) do Osla — e-shop #1049, objednávka 1003843282, transakcia 4312785 (18:30), sendingsnr. 70581500529585765 — 61,60 + MVA 15,40. Karta AS (Visa). Kvittering prišla e-mailom (PDF).",
+      "platba": "firemna_karta",
+      "doklad": true,
+      "zdroj": "faktura:PostNord-4312785"
     }
   ]
 }

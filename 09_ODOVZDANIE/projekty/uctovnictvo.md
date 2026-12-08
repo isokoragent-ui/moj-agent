@@ -8,7 +8,7 @@
 - **Schémy:** —
 
 ## Stav
-**Naposledy:** 2026-12-07 09:50, okno „PostNord #1048“ — do agendy AS zapísaný PostNord 77 kr (7. 12.) a príjem e-shop #1048 (248 kr, Vipps); raporty a rozvaha prepočítané.
+**Naposledy:** 2026-12-08 ~19:00, okno „PostNord #1049“ — PostNord 77 kr (8. 12., transakcia 4312785) spárovaný s e-shop #1049 (218,20 kr, Shopify Payments, poplatok 6,36); raporty a rozvaha prepočítané.
 AS je v MVA od 6. 11. 2026 (25 %, termín každé 2 mesiace). Výpisy AS jan–nov spárované, december priebežne. Ďalšia faktúra AS = **č. 23**.
 
 ## Nedokončené — pokračovať tu
@@ -33,6 +33,7 @@ AS je v MVA od 6. 11. 2026 (25 %, termín každé 2 mesiace). Výpisy AS jan–n
 - E-shop objednávka môže byť zaplatená cez **Vipps/MobilePay** (nie Shopify Payments) — over `transactions` (status SUCCESS); poplatok vtedy nie je v Shopify, ale vo výplate Vipps.
 
 ## Hotové (súhrn)
+- **8. 12.:** PostNord 77 kr (4312785) + e-shop #1049 (218,20 s MVA, zľava 20 % Ukens produkt) + poplatok Shopify 6,36.
 - **7. 12.:** PostNord 77 kr (transakcia 4303884) + príjem e-shop #1048 (248 kr s MVA, Vipps) v agende AS.
 - **11.–19. 11.:** agenda AS, faktúry AS (PDF v Lukovom vzhľade), živnosť oddelená (`--firma zivnost`), kniha jázd, dodacie listy, Faktura 20 (kommune) a 21 (Esso).
 - **30. 11.–3. 12.:** výpisy AS jan–nov spárované (`banka.py`), Vipps rozpis podľa transakcií, Faktura 22 zapísaná, statusrapport pre účtovníčku (NO, PDF), PostNord bločky, e-shop objednávky #1041–#1047 so Shopify poplatkami, MVA v Shopify zapnutá a overená.
