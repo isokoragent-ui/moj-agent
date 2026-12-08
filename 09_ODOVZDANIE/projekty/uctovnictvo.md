@@ -21,8 +21,8 @@ AS je v MVA od 6. 11. 2026 (25 %, termín každé 2 mesiace). Výpisy AS jan–n
 7. 📬 **Doklady na tlač** (pošta 12. 11.): nájom 184820055 + 184820056, Shopify 6. 11., Anthropic 17. 10. → po vytlačení agent preloží do štítku Faktúry/Vytlačené. Opravená faktúra 184820062 od Vegårshei — čakáme. Shopify predplatné prepnúť na kartu AS (Luk). Bloček Jula 9. 11. → živnosť.
 8. 🔨 **Živnosť** (`02_PRACA/zivnost/README.md`): ďalšia faktúra podľa Lukových údajov; raporty — nedeľa týždenný, 1. v mesiaci mesačný (`agenda.py … --firma zivnost`); rozpočet po 1. 1. 2027.
 9. 🚗 **Kniha jázd** (`02_PRACA/kjorebok/`): Luk doplní km k 9. 11. (Arendal) a 11. 11. (Bamble + Larvik) podľa GPS; nové jazdy diktuje priebežne; 1. deň v mesiaci PDF za predošlý mesiac pre účtovníčku.
-11. 🗓 **~8. 1. 2027 spýtať sa Luka**, či párovanie PostNord spraviť naplánovanou úlohou (ak dovtedy pôjde čisto).
 10. 📲 **Poplatok Vipps za #1048** — príjem 248 kr zapísaný bez poplatku; po výplate Vipps (Luk pošle výpis/salgsrapport) doplniť záznam `vipps-poplatok`.
+11. 🗓 **~8. 1. 2027 spýtať sa Luka**, či párovanie PostNord spraviť naplánovanou úlohou (ak dovtedy pôjde čisto).
 
 ## Pozor (čo by ďalšieho vypálilo)
 - **Dve firmy — nemiešať (KÓD #25):** živnosť = `--firma zivnost` (ORG.NR. 912689441, účet 2938 13 10130), bez prepínača = AS. Nejasné → „živnosť, alebo AS?“. Faktúra živnosti pre AS = príjem v živnosti **aj** výdavok v AS.
