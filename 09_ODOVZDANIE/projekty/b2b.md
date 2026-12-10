@@ -24,6 +24,8 @@ Dnes je 6. 12. — termíny na follow-up (4. 12.) prešli.
 - Weby firiem sú z cloudu často blokované → kontakty dodá Luk.
 
 ## Hotové (súhrn)
+- **Aker Solutions (M. Yoga, 20. 11.):** dopyt cez kontaktný formulár e-shopu — chceli úpravu kvality vody (nie čistenie vodného kameňa). Luk odpísal a preposlal známemu s filtračnými systémami na vodu; odpoveď od nich neprišla. Uzavreté (Luk 10. 12.).
+- **Ekra & Voie (sklenári):** nová adresa post@ekraglass.no (stará post@ekra-voie.no nefunguje) — Luk vie.
 - **Okt–nov 2026:** oslovení Smajli, Profilco (Fermin), Halvor (GreenGuard), Sunkost; šablóna pre sklenárske firmy; zoznam 15 sklenárskych firiem.
 
 ĎALŠÍ KROK: navrhnúť follow-up Ferminovi a Halvorovi (termín 4. 12. prešiel).
