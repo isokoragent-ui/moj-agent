@@ -1,7 +1,7 @@
 # POSTNORD KVITTERING → SHOPIFY OBJEDNÁVKA → AGENDA AS
 
 **Kedy sa použije:** v pošte je nový e-mail „Kvittering“ od noreply.no@postnord.no. Agent ho spáruje **sám, bez pýtania** (Luk 8. 12. 2026 → `08_ROZHODNUTIA/2026-12-08_postnord_parovanie_samo.md`). Spúšťa sa pri `/rano` a pri otvorení okna účtovníctva.
-**Naposledy prešla:** 2026-12-10 (#1050, transakcia 4319494)
+**Naposledy prešla:** 2026-12-10 (#1051, transakcia 4322015)
 
 ## Kroky
 1. Gmail: `from:noreply.no@postnord.no subject:Kvittering newer_than:7d` → každý `get_thread`. Z tela: dátum + čas (`Betalt tidspunkt`), `Transaksjons-ID`, `Ordrenummer`, adresát (meno, PSČ, mesto), suma bez MVA / MVA / s MVA, `Betalingsmåte`.
@@ -17,6 +17,7 @@
 8. Lukovi jednou-dvoma vetami: čo sa spárovalo (dátum, suma, #objednávky).
 
 ## Pasce — čo nás už vypálilo
+- ⚠️ Nový kvittering môže prísť **do existujúceho vlákna** (Gmail ich spája podľa predmetu) — hľadať podľa správ, nie vlákien; meno v kvitteringu môže byť dlhšie (Betzy Helene Røisgård = Helene Røisgård) → rozhoduje PSČ + priezvisko.
 - ⚠️ Kvittering **nemá** číslo e-shop objednávky — páruje sa len cez meno + PSČ adresáta. Keď nesedí na žiadnu objednávku (súkromná zásielka, B2B, vzorka) → **nezapisovať**, opýtať sa Luka: „AS, živnosť, alebo súkromné?“ (KÓD #25).
 - ⚠️ Viac objednávok na to isté meno → vyber podľa dátumu a stavu FULFILLED; keď to nie je jednoznačné, opýtaj sa.
 - ⚠️ Platba cez Vipps/MobilePay: v Shopify je aj neúspešný pokus kartou s poplatkom — rátať len transakciu `SUCCESS` (#1048).

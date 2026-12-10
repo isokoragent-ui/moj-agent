@@ -18,7 +18,7 @@ Postup: Luk vytlačí → povie „vytlačené“ → agent zapíše do `zaznamy
 | 7 | 1. 1. 2027 | Vegårshei Eiendom | Faktúra 184820062 — nájom január **15 375** | — | — | — | ✋ netlačiť | — |
 | 8 | 6. 12. 2026 | Shopify | Faktúra 635524345 — predplatné 389 + aplikácie 146,52 + poplatky 4,96 | 540,48 | zahr. služba | karta \*2133 (AS) | ☐ | ✅ |
 | 9 | 7. 12. 2026 | Entelios | Faktúra 131004887579 — elektrina nov (1 529 kWh), **splatná 21. 12.**, KID 20751897000100014 | 5 671,28 | 1 134,26 | — (ešte nezaplatená) | ☐ | ✅ |
-| 10 | 4. 11.–10. 12. | PostNord | 11 kvitteringov (9 vlákien v Gmaile) — zásielky e-shopu, transakcie 4189389 … 4319494 | 75/77 ks | 25 % | karta AS / Vipps | ☐ | ✅ |
+| 10 | 4. 11.–10. 12. | PostNord | 12 kvitteringov (9 vlákien v Gmaile) — zásielky e-shopu, transakcie 4189389 … 4322015 | 75/77 ks | 25 % | karta AS / Vipps | ☐ | ✅ |
 
 ## Poznámky
 - **#7 je chybná** (Luk odpísal 12. 11. „Faktura er feil“) — navyše riadok „Husleie 3 750“ a bez zľavy.
