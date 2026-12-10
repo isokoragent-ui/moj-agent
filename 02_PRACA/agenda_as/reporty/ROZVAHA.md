@@ -9,28 +9,28 @@
 | Aktíva *(Eiendeler)* | 10. 12. 2026 | 1. 1. 2026 |
 |---|---:|---:|
 | Pohľadávky voči odberateľom *(Kundefordringer)* | 5 600 | 0 |
-| Peniaze na ceste (Shopify, Vipps) *(Andre fordringer)* | 1 740,40 | 0 |
+| Peniaze na ceste (Shopify, Vipps) *(Andre fordringer)* | 2 080,42 | 0 |
 | Pôžička Lukovi (akcionár) *(Lån til aksjonær)* | 12 000 | 0 |
 | Depozit za lokál Hovlandsveien 1 *(Depositum)* | 11 000 | 0 |
 | Banka (účet AS) *(Bankinnskudd)* | 15 644,85 | 38 719 |
-| **Aktíva spolu** | **45 985,25** | **38 719** |
+| **Aktíva spolu** | **46 325,27** | **38 719** |
 
 ## Pasíva — vlastné imanie a dlhy
 
 | Pasíva *(Egenkapital og gjeld)* | 10. 12. 2026 | 1. 1. 2026 |
 |---|---:|---:|
-| **Vlastné imanie spolu** *(Sum egenkapital)* | **35 264,24** | **38 719** |
-| Záväzky voči dodávateľom *(Leverandørgjeld)* | 7 986,76 | 0 |
-| MVA na odvod *(Skyldige offentlige avgifter)* | 1 263,32 | 0 |
+| **Vlastné imanie spolu** *(Sum egenkapital)* | **35 472,86** | **38 719** |
+| Záväzky voči dodávateľom *(Leverandørgjeld)* | 8 063,76 | 0 |
+| MVA na odvod *(Skyldige offentlige avgifter)* | 1 317,72 | 0 |
 | Dlh voči Lukovi (utlegg) *(Annen kortsiktig gjeld)* | 940 | 0 |
 | Dlh voči živnosti *(Annen kortsiktig gjeld)* | 530,93 | 0 |
-| **Krátkodobé dlhy spolu** *(Sum kortsiktig gjeld)* | **10 721,01** | **0** |
-| **Pasíva spolu** | **45 985,25** | **38 719** |
+| **Krátkodobé dlhy spolu** *(Sum kortsiktig gjeld)* | **10 852,41** | **0** |
+| **Pasíva spolu** | **46 325,27** | **38 719** |
 
 ## Čo z toho čítať
 
-- **Vlastné imanie 35 264,24** — toľko by firme zostalo, keby všetko predala za účtovnú hodnotu a zaplatila všetky dlhy.
-- **Peniaze + čo príde čoskoro 22 985,25 vs. krátkodobé dlhy 10 721,01** — pokryté ✅
+- **Vlastné imanie 35 472,86** — toľko by firme zostalo, keby všetko predala za účtovnú hodnotu a zaplatila všetky dlhy.
+- **Peniaze + čo príde čoskoro 23 325,27 vs. krátkodobé dlhy 10 852,41** — pokryté ✅
 - ⚠️ **Pôžička Lukovi 12 000** — v Nórsku sa pôžička akcionárovi zdaňuje ako dividenda; vrátiť do 31. 12. alebo prebrať s účtovníčkou.
 - Depozit 11 000 je záloha, nie náklad — peniaze sa vrátia pri skončení nájmu.
 
@@ -54,10 +54,11 @@
 | faktura:PostNord-4303884 | 7. 12. 2026 · PostNord | 77 |
 | faktura:PostNord-4312785 | 8. 12. 2026 · PostNord | 77 |
 | faktura:PostNord-4319494 | 10. 12. 2026 · PostNord | 77 |
+| faktura:PostNord-4322015 | 10. 12. 2026 · PostNord | 77 |
 
 ## Kontrola
 
-Vlastné imanie 1. 1. 2026 38 719 + výsledok od 1. 1. 2026 −3 454,76 = **35 264,24** · zo súvahy **35 264,24** → ✅ sedí
+Vlastné imanie 1. 1. 2026 38 719 + výsledok od 1. 1. 2026 −3 246,14 = **35 472,86** · zo súvahy **35 472,86** → ✅ sedí
 
 ## Treba riešiť
 

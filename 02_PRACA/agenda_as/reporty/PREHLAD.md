@@ -6,22 +6,22 @@
 
 | | Spolu |
 |---|---:|
-| Príjmy bez MVA | 15 780,04 |
-| Výdavky bez MVA | 12 097,39 |
-| **Výsledok** | **3 682,65** |
-| MVA vybraná (výstup) | 3 945,01 |
-| MVA zaplatená (vstup, odpočet) | 2 681,69 |
-| MVA na odvod | 1 263,32 |
+| Príjmy bez MVA | 16 059,24 |
+| Výdavky bez MVA | 12 167,97 |
+| **Výsledok** | **3 891,27** |
+| MVA vybraná (výstup) | 4 014,81 |
+| MVA zaplatená (vstup, odpočet) | 2 697,09 |
+| MVA na odvod | 1 317,72 |
 | Najazdené km | 536 |
 
-Priemer na mesiac (30 dní): výsledok **3 156,56** · cieľ 40 000–50 000.
+Priemer na mesiac (30 dní): výsledok **3 335,37** · cieľ 40 000–50 000.
 
 ## Príjmy podľa kanála
 
 | Kanál | Počet | S MVA | Bez MVA | MVA |
 |---|---:|---:|---:|---:|
 | Faktúry — počítajú sa z 02_PRACA/faktury, sem NEzapisovať | 2 | 14 750 | 11 800 | 2 950 |
-| E-shop isokor-skandinavia.no (Shopify) | 10 | 2 955,20 | 2 364,16 | 591,04 |
+| E-shop isokor-skandinavia.no (Shopify) | 11 | 3 304,20 | 2 643,36 | 660,84 |
 | Predaj v obchode Myra, Vegårshei | 1 | 2 019,85 | 1 615,88 | 403,97 |
 
 ## Príjmy podľa oblasti (zárobok na hodinu)
@@ -29,7 +29,7 @@ Priemer na mesiac (30 dní): výsledok **3 156,56** · cieľ 40 000–50 000.
 | Oblasť | Počet | Bez MVA | Hodiny | Kr/h | vs. hranica 1 119 |
 |---|---:|---:|---:|---:|---|
 | Výroba na zákazku (lavice, drevo) | 1 | 11 480 | 14,0 | 820 | ⚠️ pod |
-| bez oblasti | 11 | 3 980,04 | — | — |  |
+| bez oblasti | 12 | 4 259,24 | — | — |  |
 | Produkty Isokor (predaj) | 1 | 320 | — | — |  |
 
 *Kr/h = príjem bez MVA ÷ hodiny (práca + cesta, všetci ľudia), pred materiálom a nákladmi. Bez hodín sa nedá zrátať — doplň `hodiny` k príjmu alebo faktúre.*
@@ -40,9 +40,9 @@ Priemer na mesiac (30 dní): výsledok **3 156,56** · cieľ 40 000–50 000.
 |---|---:|---:|---:|---:|---:|
 | Obchod a dielňa Myra — zariadenie, nájom, energie | 9 | 12 019,44 | 9 615,55 | 2 403,89 | 79 % |
 | Shopify, Metricool, aplikácie, domény | 3 | 1 254,61 | 1 254,61 | 0 | 10 % |
-| PostNord, Bring, preprava tovaru | 10 | 762 | 609,60 | 152,40 | 5 % |
+| PostNord, Bring, preprava tovaru | 11 | 839 | 671,20 | 167,80 | 6 % |
 | Náradie a vybavenie | 1 | 627 | 501,60 | 125,40 | 4 % |
-| Bankové a platobné poplatky (Shopify Payments, Vipps) | 8 | 116,03 | 116,03 | 0 | 1 % |
+| Bankové a platobné poplatky (Shopify Payments, Vipps) | 9 | 125,01 | 125,01 | 0 | 1 % |
 
 ## 10 najväčších výdavkov
 
@@ -72,7 +72,7 @@ Priemer na mesiac (30 dní): výsledok **3 156,56** · cieľ 40 000–50 000.
 
 ## Treba riešiť
 
-- **Výdavky bez papierového dokladu: 8** — bez bločku/faktúry ich účtovníčka neuzná: 2026-11-18 Vipps 35,35; 2026-11-26 Shopify Payments 8,98; 2026-11-27 Shopify Payments 8,98; 2026-11-30 Shopify Payments 6,96; 2026-11-30 Shopify Payments 6,96; 2026-11-30 Agder Sparebank 28; 2026-12-08 Shopify Payments 6,36; 2026-12-09 Shopify Payments 14,44
+- **Výdavky bez papierového dokladu: 9** — bez bločku/faktúry ich účtovníčka neuzná: 2026-11-18 Vipps 35,35; 2026-11-26 Shopify Payments 8,98; 2026-11-27 Shopify Payments 8,98; 2026-11-30 Shopify Payments 6,96; 2026-11-30 Shopify Payments 6,96; 2026-11-30 Agder Sparebank 28; 2026-12-08 Shopify Payments 6,36; 2026-12-09 Shopify Payments 14,44; 2026-12-10 Shopify Payments 8,98
 - **Zaplatené súkromne: 865** — firma to dlhuje Lukovi (utlegg), treba preplatiť z firemného účtu.
 - **Zaplatila druhá firma: 530,93** — zaplatené kartou živnosti (Visa *6155) — AS to dlhuje živnosti, treba vyrovnať z účtu AS. (2026-11-06 Shopify 530,93)
 - Nezaplatené faktúry: 2 za 5 600, **po splatnosti: 21, 22**
