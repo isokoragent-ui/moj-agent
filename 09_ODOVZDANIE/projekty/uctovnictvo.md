@@ -8,7 +8,7 @@
 - **Schémy:** `07_SCHEMY/POSTNORD_KVITTERING_SHOPIFY.md` — PostNord kvittering → Shopify → agenda AS. **Robí sa samo bez pýtania** (Luk 8. 12.) pri `/rano` a pri otvorení tohto okna.
 
 ## Stav
-**Naposledy:** 2026-12-10, okno „Párovanie #1050 + pošta“ — #1050 (Badepakken 349, Tromsdalen, poplatok 14,44) spárovaná s PostNord 77 kr (4319494). Do agendy AS pribudli Shopify faktúra 6. 12. (540,48, už kartou AS *2133) a **Entelios elektrina 5 671,28 — splatná 21. 12., nezaplatená**. Pošta roztriedená: 15 vlákien Faktúry/Na tlač, návrh na zmazanie čaká na „áno“. Prílohy z Gmailu sa už dajú stiahnuť.
+**Naposledy:** 2026-12-10 12:11, okno „Párovanie #1050 + pošta“ — #1050 spárovaná s PostNord 4319494; do agendy AS Shopify 6. 12. (540,48, karta AS) a Entelios 5 671,28 (splatná 21. 12.). Pošta upratená (50 do koša, 15 dokladov Na tlač). Okno riešilo aj Fera 1★ Muggfjerner → zapísané v e-shope.
 AS je v MVA od 6. 11. 2026 (25 %, termín každé 2 mesiace). Výpisy AS jan–nov spárované, december priebežne. Ďalšia faktúra AS = **č. 23**.
 
 ## Nedokončené — pokračovať tu
@@ -20,13 +20,14 @@ AS je v MVA od 6. 11. 2026 (25 %, termín každé 2 mesiace). Výpisy AS jan–n
 6. 💶 **Google Workspace 16,20 € (živnosť, nov)** — v agende so sumou 0 NOK; Luk pošle screenshot sumy.
 7. 📬 **Doklady na tlač** — štítok Faktúry/Na tlač = 15 vlákien (prehľad `02_PRACA/agenda_as/DOKLADY_Z_POSTY.md` #1–#10): nájom 184820055 + 056, Shopify 6. 11. a 6. 12., Anthropic 17. 10. a 17. 11., Entelios, 11× PostNord kvittering. Luk povie „vytlačené“ → agent preloží do Faktúry/Vytlačené. Opravená faktúra 184820062 od Vegårshei — čakáme. Shopify už platí kartou AS (6. 12.) ✅. Bloček Jula 9. 11. → živnosť. Returlapp od Liny (9. 12.) = štítok na zásielku, tlačí Luk mimo faktúr.
 7b. ⚡ **Entelios 5 671,28 splatná po 21. 12. 2026** (KID 20751897000100014, účet 1503 96 36422) — Luk zaplatí z účtu AS; po zaplatení nič meniť (zapísané ako firemny_ucet). Spotreba 1 529 kWh/mesiac pri 2,44 kr/kWh — skontrolovať zmluvu (cena vysoká).
-7c. 🗑 ✅ **Pošta upratená 10. 12.** (Luk „áno“): 50 vlákien v koši (Mittanbud, Metricool, TikTok, Trygg Digital, Shopify reklama/podmienky/zmena účtu, Vipps, Glitre, PayPal nastavenie 16. 11., Google, Fera snapshot, [TEST], PostNord levert/innlevering, staré Ordrebekreftelse). BelVG sa do koša presunúť nedalo (Gmail ho označil ako spam, zmizne sám). V doručenej 39 vlákien. Nechané (Luk 10. 12.: Aker vybavený, PayPal Opera Mobile bol on, Ekra vie — viac nehlásiť): Lina (messer, Returlapp), Shopify výplaty (na párovanie s bankou), Vipps produktrapport, GitHub povolenia.
 8. 🔨 **Živnosť** (`02_PRACA/zivnost/README.md`): ďalšia faktúra podľa Lukových údajov; raporty — nedeľa týždenný, 1. v mesiaci mesačný (`agenda.py … --firma zivnost`); rozpočet po 1. 1. 2027.
 9. 🚗 **Kniha jázd** (`02_PRACA/kjorebok/`): Luk doplní km k 9. 11. (Arendal) a 11. 11. (Bamble + Larvik) podľa GPS; nové jazdy diktuje priebežne; 1. deň v mesiaci PDF za predošlý mesiac pre účtovníčku.
 10. 📲 **Poplatok Vipps za #1048** — príjem 248 kr zapísaný bez poplatku; po výplate Vipps (Luk pošle výpis/salgsrapport) doplniť záznam `vipps-poplatok`.
 11. 🗓 **~8. 1. 2027 spýtať sa Luka**, či párovanie PostNord spraviť naplánovanou úlohou (ak dovtedy pôjde čisto).
 
 ## Pozor (čo by ďalšieho vypálilo)
+- Gmail: vlákno, ktoré Gmail medzitým označil ako spam, sa nedá presunúť do koša (`trash_thread` → „can't use spam threads“) — nechať, zmizne samo.
+- Prílohy z Gmailu sa dajú stiahnuť (`download_gmail_attachment`) → faktúry čítať z PDF (`pdftotext -layout`).
 - **Dve firmy — nemiešať (KÓD #25):** živnosť = `--firma zivnost` (ORG.NR. 912689441, účet 2938 13 10130), bez prepínača = AS. Nejasné → „živnosť, alebo AS?“. Faktúra živnosti pre AS = príjem v živnosti **aj** výdavok v AS.
 - **Karty:** AS *4580 = účet, *2133 = karta; *4599 súkromná; Visa *6155 živnosť. Dlhy medzi firmami: AS → Luk 940 (utlegg), AS → živnosť 530,93 (Shopify).
 - **Agenda AS:** suma s MVA (ako na bločku); faktúry a jazdy do `agenda_as/` nezapisovať (počítajú sa z `faktury/` a `kjorebok/`); e-shop so `zdroj: shopify:#číslo` (duplicity). Objednávky pred 2. 12. 12:47 majú v Shopify daň 0 → MVA sa počíta v agende.
@@ -36,11 +37,11 @@ AS je v MVA od 6. 11. 2026 (25 %, termín každé 2 mesiace). Výpisy AS jan–n
 - E-shop objednávka môže byť zaplatená cez **Vipps/MobilePay** (nie Shopify Payments) — over `transactions` (status SUCCESS); poplatok vtedy nie je v Shopify, ale vo výplate Vipps.
 
 ## Hotové (súhrn)
-- **10. 12.:** #1050 ↔ PostNord 4319494; Shopify 6. 12. a Entelios zapísané; pošta roztriedená.
+- **10. 12.:** #1050 ↔ PostNord 4319494; Shopify 6. 12. a Entelios zapísané; pošta upratená — 50 vlákien v koši, v doručenej 39 (doklady, výplaty, Lina); Aker/PayPal/Ekra Luk vybavil.
 - **8. 12.:** párovanie PostNord → Shopify bez pýtania (schéma + `/rano`). PostNord 77 kr (4312785) + e-shop #1049 (218,20 s MVA, zľava 20 % Ukens produkt) + poplatok Shopify 6,36.
 - **7. 12.:** PostNord 77 kr (transakcia 4303884) + príjem e-shop #1048 (248 kr s MVA, Vipps) v agende AS.
 - **11.–19. 11.:** agenda AS, faktúry AS (PDF v Lukovom vzhľade), živnosť oddelená (`--firma zivnost`), kniha jázd, dodacie listy, Faktura 20 (kommune) a 21 (Esso).
 - **30. 11.–3. 12.:** výpisy AS jan–nov spárované (`banka.py`), Vipps rozpis podľa transakcií, Faktura 22 zapísaná, statusrapport pre účtovníčku (NO, PDF), PostNord bločky, e-shop objednávky #1041–#1047 so Shopify poplatkami, MVA v Shopify zapnutá a overená.
 - **5. 12.:** rozvaha a výsledovka AS (`rozvaha.py`) — VI 39 895,18 k 5. 12.
 
-ĎALŠÍ KROK: Luk pošle závierku 2025 → otváracia súvaha; pri ďalšom doklade/výpise zapísať a prepočítať rozvahu.
+ĎALŠÍ KROK: Luk povie „vytlačené“ → 15 vlákien z Faktúry/Na tlač preložiť do Faktúry/Vytlačené; Entelios zaplatiť do 21. 12.; závierka 2025 → otváracia súvaha.
