@@ -1,7 +1,7 @@
 # POSTNORD KVITTERING → SHOPIFY OBJEDNÁVKA → AGENDA AS
 
 **Kedy sa použije:** v pošte je nový e-mail „Kvittering“ od noreply.no@postnord.no. Agent ho spáruje **sám, bez pýtania** (Luk 8. 12. 2026 → `08_ROZHODNUTIA/2026-12-08_postnord_parovanie_samo.md`). Spúšťa sa pri `/rano` a pri otvorení okna účtovníctva.
-**Naposledy prešla:** 2026-12-08 (#1049, transakcia 4312785)
+**Naposledy prešla:** 2026-12-10 (#1050, transakcia 4319494)
 
 ## Kroky
 1. Gmail: `from:noreply.no@postnord.no subject:Kvittering newer_than:7d` → každý `get_thread`. Z tela: dátum + čas (`Betalt tidspunkt`), `Transaksjons-ID`, `Ordrenummer`, adresát (meno, PSČ, mesto), suma bez MVA / MVA / s MVA, `Betalingsmåte`.
@@ -22,7 +22,7 @@
 - ⚠️ Platba cez Vipps/MobilePay: v Shopify je aj neúspešný pokus kartou s poplatkom — rátať len transakciu `SUCCESS` (#1048).
 - ⚠️ Objednávky pred 2. 12. 12:47 majú v Shopify daň 0 → suma s MVA, MVA počíta agenda.
 - ⚠️ Cena PostNord: od 1. 12. 77 kr (predtým 75) — beri sumu z kvitteringu, nie z hlavy.
-- ⚠️ Gmail konektor nestiahne PDF prílohu — všetky údaje sú aj v tele e-mailu; PDF zostáva v pošte ako doklad.
+- Prílohy sa od 10. 12. dajú stiahnuť (`download_gmail_attachment`) — predtým nešlo. Údaje PostNord sú aj v tele e-mailu; PDF zostáva v pošte ako doklad (štítok Faktúry/Na tlač).
 
 ## Čo agent spraví sám / kde čaká na moje „áno"
 - sám: čítanie pošty a Shopify, zápis do agendy AS, raporty, rozvaha, commit do main.

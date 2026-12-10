@@ -1,6 +1,6 @@
 # Doklady AS z e-mailu — prehľad na tlač a evidenciu
 
-*Vytvorené 19. 11. 2026 (okno Účtovníctvo). Prešiel som celú poštu (doručená + štítok
+*Doplnené 10. 12. 2026 (#8–#10). Vytvorené 19. 11. 2026 (okno Účtovníctvo). Prešiel som celú poštu (doručená + štítok
 Faktúry/Na tlač, od 1. 1. 2026). Schránka siaha len po **17. 10. 2026** — staršie doklady
 v e-maile nie sú (prídu z papiera alebo z iných schránok).*
 
@@ -16,6 +16,9 @@ Postup: Luk vytlačí → povie „vytlačené“ → agent zapíše do `zaznamy
 | 5 | 17. 11. 2026 | Anthropic Ireland | Claude Pro 17. 11.–17. 12. (#2694-1680-5031) | 183,20 | zahr. služba | karta \*2133 (AS) | ☐ | ✅ |
 | 6 | 1. 12. 2026 | Vegårshei Eiendom | Faktúra 184820056 — nájom december, **splatná 1. 12.** | 1 313,00 | 262,50 | — (ešte nezaplatená) | ☐ | ☐ |
 | 7 | 1. 1. 2027 | Vegårshei Eiendom | Faktúra 184820062 — nájom január **15 375** | — | — | — | ✋ netlačiť | — |
+| 8 | 6. 12. 2026 | Shopify | Faktúra 635524345 — predplatné 389 + aplikácie 146,52 + poplatky 4,96 | 540,48 | zahr. služba | karta \*2133 (AS) | ☐ | ✅ |
+| 9 | 7. 12. 2026 | Entelios | Faktúra 131004887579 — elektrina nov (1 529 kWh), **splatná 21. 12.**, KID 20751897000100014 | 5 671,28 | 1 134,26 | — (ešte nezaplatená) | ☐ | ✅ |
+| 10 | 4. 11.–10. 12. | PostNord | 11 kvitteringov (9 vlákien v Gmaile) — zásielky e-shopu, transakcie 4189389 … 4319494 | 75/77 ks | 25 % | karta AS / Vipps | ☐ | ✅ |
 
 ## Poznámky
 - **#7 je chybná** (Luk odpísal 12. 11. „Faktura er feil“) — navyše riadok „Husleie 3 750“ a bez zľavy.

@@ -143,6 +143,66 @@
       "platba": "firemna_karta",
       "doklad": true,
       "zdroj": "faktura:PostNord-4312785"
+    },
+    {
+      "datum": "2026-12-09",
+      "typ": "prijem",
+      "suma": 349.0,
+      "mva": 25,
+      "kanal": "eshop",
+      "kto": "E-shop #1050",
+      "popis": "Shopify objednávka #1050 (9. 12. 11:08) — Isokor Badepakken 349, frakt inkludert, doručenie Tromsdalen. MVA 69,80 (v Shopify už vypočítaná). Platba Shopify Payments.",
+      "platba": "shopify_payments",
+      "doklad": true,
+      "zdroj": "shopify:#1050"
+    },
+    {
+      "datum": "2026-12-09",
+      "typ": "vydavok",
+      "suma": 14.44,
+      "mva": 0,
+      "kategoria": "poplatky",
+      "kto": "Shopify Payments",
+      "popis": "Poplatok Shopify Payments za objednávku #1050 (2,99 % + 4 kr), strhne sa z výplaty. Finančná služba bez MVA.",
+      "platba": "shopify_payments",
+      "doklad": false,
+      "zdroj": "shopify-poplatok:#1050"
+    },
+    {
+      "datum": "2026-12-10",
+      "typ": "vydavok",
+      "suma": 77.0,
+      "mva": 25,
+      "kategoria": "doprava",
+      "kto": "PostNord",
+      "popis": "Zásielka 5 kg (Service Point, pakkeautomat) do Tromsdalen — e-shop #1050, objednávka 1003849991, transakcia 4319494 (09:34), sendingsnr. 70581500530482657 — 61,60 + MVA 15,40. Karta AS (Visa). Kvittering prišla e-mailom (PDF).",
+      "platba": "firemna_karta",
+      "doklad": true,
+      "zdroj": "faktura:PostNord-4319494"
+    },
+    {
+      "datum": "2026-12-06",
+      "typ": "vydavok",
+      "suma": 540.48,
+      "mva": 0,
+      "kategoria": "software",
+      "kto": "Shopify",
+      "popis": "Faktúra 635524345 — Shopify predplatné 389 + aplikácie 146,52 + transakčné poplatky 4,96. Zahraničná služba bez nórskej MVA (snudd avregning rieši účtovníčka). Zaplatené kartou AS Visa *2133 (prvýkrát kartou AS, nie živnosti).",
+      "platba": "firemna_karta",
+      "doklad": true,
+      "zdroj": "faktura:Shopify-635524345"
+    },
+    {
+      "datum": "2026-12-07",
+      "typ": "vydavok",
+      "suma": 5671.28,
+      "mva": 25,
+      "kategoria": "obchod_dielna",
+      "kto": "Entelios AS",
+      "popis": "Faktúra 131004887579 — elektrina KONTOR Hovlandsveien 1, 1. 11.–1. 12. 2026: 1 528,75 kWh, kraft 3 730,20 (244 øre/kWh) + nettleie 757,82 + poplatok 49 + MVA 1 134,26. Splatná 21. 12. 2026, KID 20751897000100014, účet 1503 96 36422 — ZATIAĽ NEZAPLATENÁ. Pozn.: obdobie 1.–5. 11. je pred registráciou MVA — rieši účtovníčka.",
+      "platba": "firemny_ucet",
+      "doklad": true,
+      "zdroj": "faktura:Entelios-131004887579"
     }
   ]
 }

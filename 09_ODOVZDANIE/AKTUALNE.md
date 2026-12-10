@@ -2,14 +2,14 @@
 
 *Krátky prehľad. Detail každého projektu je v `09_ODOVZDANIE/projekty/<projekt>.md`. Na začiatku okna Luk povie, čoho sa týka (alebo `/projekt <názov>`) → agent načíta len ten súbor. `/odovzdaj` zapíše detail do projektu a sem len jeden riadok.*
 
-**Naposledy:** 2026-12-08 (utorok) 19:18 Oslo, okno „PostNord #1049“ (účtovníctvo) — #1049 zaevidovaná; PostNord kvitteringy sa odteraz párujú so Shopify samo.
+**Naposledy:** 2026-12-10 (štvrtok), okno „Párovanie #1050 + pošta“ (účtovníctvo) — #1050 spárovaná, Entelios zapísaný, pošta roztriedená.
 
 ## Projekty
 | Projekt | Otvor | Stav / najbližší krok |
 |---|---|---|
 | 🛒 E-shop | `/projekt eshop` | produktové karty 28/37 (zostáva FVE, SW, Wash-In, FVP); po Novom roku téma PO SVIATKOCH 2027; SEO krok 1 |
 | 📣 Marketing | `/projekt marketing` | Ukens produkt Kjøleskapsrens beží (príspevky ne + Reel po overené ✅); št 10. 12. anketa; ďalší produkt ne 13. 12. (video do st 9. 12.) |
-| 🧾 Účtovníctvo (AS + živnosť) | `/projekt uctovnictvo` | 8. 12. #1049 zapísaná; PostNord → Shopify páruje agent samo (`/rano`); poplatok Vipps #1048 po výplate; rozvaha AS čaká na závierku 2025; faktúra živnosť → AS ~13 500 |
+| 🧾 Účtovníctvo (AS + živnosť) | `/projekt uctovnictvo` | 10. 12. #1050 spárovaná; **Entelios 5 671 splatná 21. 12.**; 15 dokladov Na tlač; zmazanie pošty čaká na „áno“; rozvaha čaká na závierku 2025 |
 | 🏡 Hytteservice | `/projekt hytteservice` | beží od 29. 10.; overiť ceny vzhľadom na MVA; Luk rozdistribuuje reklamu |
 | 🤝 Obchod B2B | `/projekt b2b` | follow-up Fermin (Profilco) a Halvor — termín 4. 12. prešiel; čakáme Sunkost, sklenári |
 | 🧩 HUGSA (firemný agent) | `/projekt hugsa` | Luk premýšľa — moduly nestavať; otvorené otázky a)–c) |
@@ -22,7 +22,7 @@
 
 ## Spoločné — pozor
 - Shopify Súbory (stagedUploadsCreate → curl POST → fileCreate) fungujú. `cdn.shopify.com`, živý web, lovdata.no, arbeidstilsynet.no, isokor.sk, brreg.no sú z cloudu blokované (proxy 403).
-- Gmail konektor nevie stiahnuť prílohy. Mazanie pošty len po „áno“; dopyty klientov nemazať.
+- Gmail: prílohy sa od 10. 12. dajú stiahnuť (`download_gmail_attachment`). Mazanie pošty len po „áno“; dopyty klientov nemazať.
 - Kalendár je v UTC; udalosti zadávať s pásmom Europe/Oslo.
 - `shop.com`, `cloudflare-dns.com` z cloudu blokované; DNS čítať cez hlavičky e-mailu (Gmail RAW).
 - Na konci okna VŽDY commit + push do `main` (z cloudu: vetva → PR → zlúčiť, Luk to schválil 28. 10.).
