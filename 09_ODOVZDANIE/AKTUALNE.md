@@ -9,7 +9,7 @@
 |---|---|---|
 | 🛒 E-shop | `/projekt eshop` | produktové karty 28/37 (zostáva FVE, SW, Wash-In, FVP); po Novom roku téma PO SVIATKOCH 2027; SEO krok 1 |
 | 📣 Marketing | `/projekt marketing` | Ukens produkt Kjøleskapsrens beží (príspevky ne + Reel po overené ✅); št 10. 12. anketa; ďalší produkt ne 13. 12. (video do st 9. 12.) |
-| 🧾 Účtovníctvo (AS + živnosť) | `/projekt uctovnictvo` | 10. 12. #1050 spárovaná; **Entelios 5 671 splatná 21. 12.**; 15 dokladov Na tlač; zmazanie pošty čaká na „áno“; rozvaha čaká na závierku 2025 |
+| 🧾 Účtovníctvo (AS + živnosť) | `/projekt uctovnictvo` | 10. 12. #1050 spárovaná; **Entelios 5 671 splatná 21. 12.**; 15 dokladov Na tlač; pošta upratená (50 do koša); rozvaha čaká na závierku 2025 |
 | 🏡 Hytteservice | `/projekt hytteservice` | beží od 29. 10.; overiť ceny vzhľadom na MVA; Luk rozdistribuuje reklamu |
 | 🤝 Obchod B2B | `/projekt b2b` | follow-up Fermin (Profilco) a Halvor — termín 4. 12. prešiel; čakáme Sunkost, sklenári |
 | 🧩 HUGSA (firemný agent) | `/projekt hugsa` | Luk premýšľa — moduly nestavať; otvorené otázky a)–c) |
