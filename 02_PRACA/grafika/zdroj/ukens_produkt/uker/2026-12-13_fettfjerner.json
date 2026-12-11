@@ -1,0 +1,55 @@
+{
+  "slug": "fettfjerner",
+  "uke": "13.–18. desember",
+  "slutt": "t.o.m. fredag 18. desember",
+  "produkt": "Isokor Cleaner (Fett- og flekkfjerner)",
+  "storrelse": "500 ml",
+  "flaske": "flaska_kjol_web.png",
+  "foto": "foto/fett_t7.6.jpg",
+  "tittel": "Fettfritt kjøkken før jul",
+  "undertittel": "Komfyr, ovn, vask og benk – spray, la virke, tørk av.",
+  "for": "149",
+  "na": "119,20",
+  "fordeler": [
+    "Naturlig",
+    "Miljøvennlig",
+    "V-Label"
+  ],
+  "steg": [
+    {
+      "foto": "foto/fett_t0.3.jpg",
+      "nr": "1",
+      "tittel": "Rist flasken og spray på",
+      "tekst": "Komfyr, ovn, vask, benk og fliser – der fettet sitter.",
+      "pos": 88
+    },
+    {
+      "foto": "foto/fett_t5.5.jpg",
+      "nr": "2",
+      "tittel": "Skum det litt opp",
+      "tekst": "Med en myk klut – eller en børste der det sitter fast.",
+      "pos": 85
+    },
+    {
+      "foto": "foto/fett_t7.2.jpg",
+      "nr": "3",
+      "tittel": "La virke 3–5 minutter",
+      "tekst": "Skummet løser opp fett og fastgrodd smuss.",
+      "pos": 50
+    },
+    {
+      "foto": "foto/fett_t10.4.jpg",
+      "nr": "4",
+      "tittel": "Tørk av med fuktig klut",
+      "tekst": "Eller skyll med vann – og kjøkkenet er klart til jul.",
+      "pos": 78
+    }
+  ],
+  "karusell_forside": "Slik får du et fettfritt kjøkken før jul",
+  "url": "isokor-skandinavia.no",
+  "flaske_foto": "foto/fett_t15.5.jpg",
+  "epost_tittel": "Fettfritt kjøkken før jul",
+  "epost_tekst": "Spray på, la virke noen minutter og tørk av. Komfyr, ovn, vask og benk – med én flaske.",
+  "epost_knapp": "Se tilbudet",
+  "epost_foto": "foto/fett_t15.5.jpg"
+}
