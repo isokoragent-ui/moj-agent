@@ -54,3 +54,9 @@ Agent vedie po jednom kroku podľa Lukových snímok obrazovky (KÓD #7).
 Celé video + hlas ostáva, titulky dole (`@top` = hore), cenový panel na zábere produktu, posledný záber podržaný, zvuk sa na konci stlmí.
 ⚠️ Videá posielať **cez Google Drive / priamo súbor, nie cez Messenger** (Messenger rozmaže). Lina robí dve verzie (s hlasom a s textom) → hlasovú zobrať **bez titulkov** (titulky odhadom sa posúvajú oproti hlasu — Luk 2. 12.; prepis reči tu nevieme spraviť).
 ⚠️ Fľaša s pôvodnou etiketou „Fridge Cleaner" sa zatiaľ ukazuje zámerne (dopredávame edíciu). Grafiky: `flaske_foto` v JSON = fotka fľaše v rámčeku namiesto výrezu (rembg tu nie je).
+
+## Pasce z 11. 12. 2026 (č. 2 Fett- og flekkfjerner)
+- ⚠️ Shopify API: `productByHandle` už nejde → `productByIdentifier(identifier:{handle:…})`; `productCreateMedia` už nejde → `productUpdate(product:{id}, media:[…])` (pridá médium, staré ostanú).
+- ⚠️ Lina môže poslať verziu s **vpálenými titulkami** → grafiky zo snímok orezať nad titulky (`crop=1080:1240:0:0`), Reel bez vlastných titulkov; preklepy v jej titulku prekryť pásom (`drawbox`, nepriehľadný) + opravený text. Čierny koniec videa odstrihnúť (`select=gt(scene,0.2)` nájde strihy).
+- ⚠️ Sklad v Shopify nemusí sedieť so skutočnosťou (Fett: 9 vs. 40–45 ks) → pred kampaňou overiť s Lukom, inak sa produkt po pár predajoch „vypredá“.
+- Pri ukážke karuselu posielať Lukovi **všetkých 6 slajdov**, nie výber (11. 12. myslel, že karusel chýba).

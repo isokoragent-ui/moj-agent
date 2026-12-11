@@ -137,3 +137,25 @@ isokor-skandinavia.no/products/isokor-fett-og-flekkfjerner
 
 ## Výsledky (po 21. 12.)
 *(doplní agent)*
+
+## ✅ NAPLÁNOVANÉ 11. 12. 2026 (Luk „áno“)
+**Zľava:** `gid://shopify/DiscountAutomaticNode/1281877704883` „Ukens produkt – Fett- og flekkfjerner −20 %“, automatická, len Isokor Fett- og flekkfjerner, 0.2, ne 13. 12. 00:00 – pi 18. 12. 23:59 Oslo, kombinuje sa len s dopravou; stav **SCHEDULED** (overené čítaním).
+
+**Video na stránke produktu:** `gid://shopify/Video/34361808650419` (READY) — Linino video s opraveným záverečným titulkom, bez cenového panela (`grafika/fettfjerner_produktvideo.mp4`). Pôvodné video produktu ostáva.
+
+**Shopify Súbory (`?v=1796989857`):** `cdn.shopify.com/s/files/1/0719/7389/6371/files/` + ukens_fettfjerner_portrait.jpg · _square · _story · _karusell_1–6 · _email.jpg · _reel_9x16.mp4 (GenericFile).
+
+**Metricool (autoPublish, všetko PENDING k 11. 12. 12:52):**
+| Kedy (Oslo) | Čo | Siete | Plánovač |
+|---|---|---|---|
+| ne 13. 12. 10:30 | Ukens produkt (portrait) | FB, IG, Threads | [odkaz](https://app.metricool.com/planner/calendar?blogId=7484747&openWithPostUuid=8773092124724379956) |
+| ne 13. 12. 10:35 | Google publikácia (square) | Google | [odkaz](https://app.metricool.com/planner/calendar?blogId=7484747&openWithPostUuid=5860094870004058665) |
+| ne 13. 12. 12:00 | Story | FB, IG | [odkaz](https://app.metricool.com/planner/calendar?blogId=7484747&openWithPostUuid=-4666623966578258888) |
+| po 14. 12. 19:00 | Reel | FB Reel, IG Reel, TikTok, YouTube Short | [odkaz](https://app.metricool.com/planner/calendar?blogId=7484747&openWithPostUuid=2920656444547286512) |
+| ut 15. 12. 10:30 | karusel 6 | FB, IG | [odkaz](https://app.metricool.com/planner/calendar?blogId=7484747&openWithPostUuid=1467973473520077586) |
+| ut 15. 12. 10:30 | karusel 4 (1, 2, 4, 6) | Threads | [odkaz](https://app.metricool.com/planner/calendar?blogId=7484747&openWithPostUuid=-1069456246201432168) |
+| st 16. 12. 10:30 | tip „Flekk på duken“ | FB, IG, Threads | [odkaz](https://app.metricool.com/planner/calendar?blogId=7484747&openWithPostUuid=-7547582549200387052) |
+| pi 18. 12. 10:30 | „Siste dag“ (square) | FB, IG, Threads | [odkaz](https://app.metricool.com/planner/calendar?blogId=7484747&openWithPostUuid=-2551834860264141865) |
+| pi 18. 12. 12:00 | Story | FB, IG | [odkaz](https://app.metricool.com/planner/calendar?blogId=7484747&openWithPostUuid=3403621528480600056) |
+
+**Ručne (Luk):** e-mail v Messaging na ne 13. 12. 9:30 (duplikát e-mailu Kjøleskapsrens, texty `02_PRACA/emaily/2026-12-13_nyhetsbrev_Ukens_produkt_Fettfjerner.md`, obrázok `ukens_fettfjerner_email.jpg`) · št 17. 12. večer anketa v IG Story.

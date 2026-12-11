@@ -22,4 +22,4 @@ Pravidlá výberu: na sklade aspoň ~10 ks · sedí na ročné obdobie · máme 
 |---|---|---|---|
 | — | Video „Meld deg på nyhetsbrevet" (scenár NO+SK, postup) → `VIDEO_NYHETSBREV_PRIHLASENIE.md`, pre kolegyňu celé NO: `video_nyhetsbrev/Videoplan_Meld_deg_pa_nyhetsbrevet_NO.pdf` | 📝 Luk + Lina natočia | — |
 | 6.–11. 12. 2026 | Kjøleskapsrens | 🟢 naplánované 2. 12. (e-mail zadáva Luk) | — |
-| 13.–18. 12. 2026 | Fett- og flekkfjerner → `2026-12-13_fett-og-flekkfjerner/` | 🟡 všetko pripravené 11. 12., čaká „áno“ | — |
+| 13.–18. 12. 2026 | Fett- og flekkfjerner → `2026-12-13_fett-og-flekkfjerner/` | 🟢 naplánované 11. 12. (e-mail zadáva Luk) | — |
