@@ -5,7 +5,7 @@
 
 ## Produkt (overené cez Shopify API 11. 12.)
 - **Isokor Fett- og flekkfjerner 500 ml** · https://isokor-skandinavia.no/products/isokor-fett-og-flekkfjerner · `gid://shopify/Product/8280251695283`
-- Cena 149 kr → **−20 % = 119,20 kr** · sklad **9 ks** ⚠️ (pravidlo ~10 ks; ak sa vypredá, produkt sa sám prestane dať kúpiť → Luk zváži doobjednať)
+- Cena 149 kr → **−20 % = 119,20 kr** · sklad v Shopify **9 ks**, fyzicky **40–45 ks** (Luk 11. 12.) ⚠️ Shopify sleduje sklad → po 9 predajoch by sa produkt prestal dať kúpiť; treba zosúladiť počet v Shopify
 - Cena 149 kr nezmenená posledných 30 dní (Kjøkkenpakken je iný produkt) → „før 149 kr“ OK.
 - Etiketa/SDS: **bez klasifikácie, bez piktogramov**. ⚠️ Na rozdiel od Kjøleskapsrens sa **oplachuje vodou** (rist 5 s → spray → klut/børste → 3–5 min → skyll med vann).
 - **Netvrdiť** (je v starom popise produktu, ale nesedí s našimi pravidlami): „helt ufarlig“, „helt trygt ved hudkontakt“, „trygg for barn/kjæledyr“, nič o baktériách/vírusoch. Smieme: naturlig, miljøvennlig, V-Label, fett og fastgrodd smuss, flekker på tekstiler, inne og ute.
