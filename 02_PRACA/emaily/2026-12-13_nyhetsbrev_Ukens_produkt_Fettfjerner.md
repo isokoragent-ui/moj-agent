@@ -19,7 +19,7 @@ Fett- og flekkfjerner for 119,20 kr fram til fredag. Ingen kode – rabatten tre
 2. **Obrázok** `ukens_fettfjerner_email.jpg` → odkaz na produkt
 3. **Text 1**
 4. **Tlačidlo** „Se Fett- og flekkfjerner“ → odkaz na produkt (pozadie `#1f4d36`, text `#ffffff`)
-5. **Text 2**
+5. **Text 2** — v ňom obrázok `ukens_fettfjerner_email_video.jpg` (play, „Se hvordan det brukes“) → odkaz https://isokor-skandinavia.no/products/isokor-fett-og-flekkfjerner (Linino video je 5. médium produktu, READY)
 
 **Odkaz na produkt:**
 ```
