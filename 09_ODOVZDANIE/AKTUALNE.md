@@ -8,7 +8,7 @@
 | Projekt | Otvor | Stav / najbližší krok |
 |---|---|---|
 | 🛒 E-shop | `/projekt eshop` | produktové karty 28/37 (zostáva FVE, SW, Wash-In, FVP); po Novom roku téma PO SVIATKOCH 2027; SEO krok 1 |
-| 📣 Marketing | `/projekt marketing` | Ukens produkt Kjøleskapsrens beží (príspevky ne + Reel po overené ✅); št 10. 12. anketa; ďalší produkt ne 13. 12. (video do st 9. 12.) |
+| 📣 Marketing | `/projekt marketing` | Ukens produkt č. 2 **Fett- og flekkfjerner 13.–18. 12. naplánovaný** (zľava, video na produkte, Metricool ne–pi); Luk zadá e-mail na ne 9:30, št 17. 12. anketa; po 14. 12. výsledky Kjøleskapsrens |
 | 🧾 Účtovníctvo (AS + živnosť) | `/projekt uctovnictvo` | 10. 12. #1050 a #1051 spárované; **Entelios 5 671 splatná 21. 12.**; 15 dokladov Na tlač; pošta upratená (50 do koša); rozvaha čaká na závierku 2025 |
 | 🏡 Hytteservice | `/projekt hytteservice` | beží od 29. 10.; overiť ceny vzhľadom na MVA; Luk rozdistribuuje reklamu |
 | 🤝 Obchod B2B | `/projekt b2b` | follow-up Fermin (Profilco) a Halvor — termín 4. 12. prešiel; čakáme Sunkost, sklenári |

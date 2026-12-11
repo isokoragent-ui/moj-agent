@@ -8,12 +8,12 @@
 - **Schémy:** `07_SCHEMY/UKENS_PRODUKT.md`, `07_SCHEMY/NEDELNY_EMAIL.md`, `07_SCHEMY/PRISPEVOK_SOCIALNE_SIETE.md`, `07_SCHEMY/UPRAVA_VIDEA.md`, `07_SCHEMY/OVERENIE_DOMENY_EMAIL.md`
 
 ## Stav
-**Naposledy:** 2026-12-11 (pi), okno „Ukens produkt Cleaner“ — č. 2 Fett- og flekkfjerner kompletne pripravený (texty, grafiky, Reel, e-mail), čaká „áno“.
+**Naposledy:** 2026-12-11 (pi), okno „Ukens produkt Cleaner“ — č. 2 Fett- og flekkfjerner naplánovaný (zľava, video na produkte, Metricool ne–pi).
 Beží **Ukens produkt č. 1 Kjøleskapsrens** (6.–11. 12.) → `02_PRACA/ukens_produkt/2026-12-06_kjoleskapsrens/KAMPAN.md`.
 
 ## Nedokončené — pokračovať tu
 1. 🧊 **Ukens produkt Kjøleskapsrens 6.–11. 12.:** ✅ ne 6. 12. overené (zľava ACTIVE, príspevky PUBLISHED). ✅ po 7. 12. Reel PUBLISHED na FB, IG, TikTok, YouTube (odkazy v KAMPAN.md). **št 10. 12. večer** anketa v IG Story — agent vedie po krokoch (postup v `07_SCHEMY/UKENS_PRODUKT.md`; pozadie = záber zo začiatku videa). Po 14. 12. výsledky (predaje so zľavou, e-mail, dosah) do KAMPAN.md. E-shop a blog ostávajú (99,99 % proteinforurensning OK, nič neopravovať).
-2. 🍳 **Ukens produkt č. 2 Fett- og flekkfjerner (SK „Cleaner“) 13.–18. 12.** (Luk 11. 12.) → `02_PRACA/ukens_produkt/2026-12-13_fett-og-flekkfjerner/KAMPAN.md`: ✅ texty NO (príspevky ne–pi, Reel, karusel, anketa) + e-mail `02_PRACA/emaily/2026-12-13_nyhetsbrev_Ukens_produkt_Fettfjerner.md`. ✅ grafiky, karusel, Reel (Linino video + cenový panel), obrázok e-mailu (11. 12.). **Čaká:** „áno“ → zľava + Metricool (v sobotu 12. 12.); Luk zadá e-mail na ne 9:30. Sklad v Shopify 11. 12. prepísaný 9 → 40 (fyzicky 40–45). Peisglassrens presunutý na neskôr.
+2. 🍳 **Ukens produkt č. 2 Fett- og flekkfjerner (SK „Cleaner“) 13.–18. 12.** (Luk 11. 12.) → `02_PRACA/ukens_produkt/2026-12-13_fett-og-flekkfjerner/KAMPAN.md`: ✅ texty NO (príspevky ne–pi, Reel, karusel, anketa) + e-mail `02_PRACA/emaily/2026-12-13_nyhetsbrev_Ukens_produkt_Fettfjerner.md`. ✅ grafiky, karusel, Reel (Linino video + cenový panel), obrázok e-mailu (11. 12.). ✅ **NAPLÁNOVANÉ 11. 12.** (zľava SCHEDULED, video na produkte, 9 príspevkov v Metricoole). **Luk:** e-mail v Messaging na ne 13. 12. 9:30 · št 17. 12. anketa. Agent: ne po 10:30 overiť zverejnenie, po 21. 12. výsledky. Sklad v Shopify 11. 12. prepísaný 9 → 40 (fyzicky 40–45). Peisglassrens presunutý na neskôr.
 3. 📹 **Video „Meld deg på nyhetsbrevet“** (zverejnené 4. 12. https://www.instagram.com/reel/Dghvi8cNZPN/): Luk pripne na profily, zváži sponzorovanie (Nórsko, návštevy webu); výsledky sleduje sám.
 4. ✉️ **Automatické e-maily** (`02_PRACA/EMAIL_AUTOMATIZACIE_PLAN.md`): plán čaká na „áno“ — fáza 1 opustená pokladňa, poďakovanie, hodnotenie po 15 dňoch (v Messaging sú už návrhy „Vi har lagret handlekurven din“ a „Fullfør bestillingen din“). Po „áno“ agent napíše NO texty, Luk zadá.
 5. 📊 **Nevyhodnotené:** Black Friday (BLACKFRIDAY15, 27. 11.) a doterajšie nyhetsbrevy (otvorenia, kliky, predaje) — Luk pošle čísla z Messaging, alebo agent vyhodnotí objednávky s kódom.
@@ -35,4 +35,4 @@ Beží **Ukens produkt č. 1 Kjøleskapsrens** (6.–11. 12.) → `02_PRACA/uken
 - **Okt–nov 2026:** Badepakken a Kjøkkenpakken (349 kr s dopravou) s grafikami, videami a príspevkami; LMS karusel; nedeľné nyhetsbrevy od 1. 11.; plagáty do obchodu (balíky 249 kr); Black Friday 15 % (27. 11.).
 - **1.–6. 12.:** systém **Ukens produkt** (šablóna grafík a Reelov, schéma), č. 1 Kjøleskapsrens naplánovaný a overený; video „Meld deg på nyhetsbrevet“ zverejnené; takkekort so zľavou TAKK10 hotová na tlač.
 
-ĎALŠÍ KROK: Luk „áno“ → zľava + Metricool do so 12. 12.; Luk e-mail na ne 13. 12. 9:30.
+ĎALŠÍ KROK: Luk zadá e-mail na ne 13. 12. 9:30; agent ne 13. 12. po 10:30 overí zverejnenie a zľavu ACTIVE; po 14. 12. výsledky Kjøleskapsrens.
