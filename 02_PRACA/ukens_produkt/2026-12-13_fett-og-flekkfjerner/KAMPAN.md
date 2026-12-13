@@ -159,3 +159,22 @@ isokor-skandinavia.no/products/isokor-fett-og-flekkfjerner
 | pi 18. 12. 12:00 | Story | FB, IG | [odkaz](https://app.metricool.com/planner/calendar?blogId=7484747&openWithPostUuid=3403621528480600056) |
 
 **Ručne (Luk):** e-mail v Messaging na ne 13. 12. 9:30 (duplikát e-mailu Kjøleskapsrens, texty `02_PRACA/emaily/2026-12-13_nyhetsbrev_Ukens_produkt_Fettfjerner.md`, obrázok `ukens_fettfjerner_email.jpg`) · št 17. 12. večer anketa v IG Story.
+
+## 💰 Platená reklama videa (Luk 13. 12., sponzoruje sám v Meta)
+Video: pôvodné Linino (`materialy/video_Lina.mp4`). Agent odporúča radšej `grafika/fettfjerner_produktvideo.mp4` (bez čierneho konca, opravený preklep „klut,vog“, bez ceny → texty nesú cenu). Reklama len do pi 18. 12. 23:59 (koniec zľavy).
+
+**Hlavný text (Primary text):**
+```
+Fettet etter julebaksten sitter på komfyren, i ovnen og på benken? 🍳
+
+Rist, spray på, la virke noen minutter og tørk av med en fuktig klut. Isokor Fett- og flekkfjerner er naturlig, miljøvennlig og sertifisert med V-Label.
+
+Ukens produkt: 119,20 kr (før 149 kr) – 20 % rabatt til og med fredag 18. desember. Ingen kode, rabatten trekkes automatisk i kassen.
+```
+**Kratšia verzia:**
+```
+Fettfritt kjøkken før jul 🍳 Spray, la virke, tørk av. Naturlig og V-Label-sertifisert. Nå 119,20 kr (før 149 kr) t.o.m. fredag – rabatten trekkes i kassen.
+```
+**Nadpis (Headline):** `Ukens produkt: 20 % rabatt`
+**Popis (Description):** `119,20 kr t.o.m. fredag 18. desember`
+**Tlačidlo:** Handle nå (Shop now) · **Odkaz:** https://isokor-skandinavia.no/products/isokor-fett-og-flekkfjerner
