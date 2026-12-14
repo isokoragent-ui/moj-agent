@@ -19,6 +19,7 @@
 - **Skredderstuen ≠ Isokor (KÓD #25):** iná firma (manželkina), nikdy nezverejňovať cez Isokor účty ani Metricool. Hudbu do videí nepočujem — úsek vyberám meraním (BPM, hlasitosť, štruktúra); prepis spevu nejde (modely Whisper/Vosk z cloudu blokované). Fotky z mobilu majú EXIF otočenie — `video_reel.py` ho rieši.
 
 ## Hotové (súhrn)
+- **One.com domény (14. 12.):** primárna doména balíka Entusiast je `skredderogbroderi.no` (nepoužíva sa); `skredderstuen.no` je pripojená. Primárnu sa prepnúť nedá — len kúpou nového balíka a presunom domén (aj `isokor-skandinavia.no` s e-shopom/DNS → riziko). Luk: **nechať tak, neriešiť.** `boligklargjoring.no` a `gravminnetjenester.no` Luk zrušil.
 - **19. 11.:** projekt založený, Reel „Service på symaskin“ (47 s, vlastná hudba) + nórsky popis, nástroj `video_reel.py`.
 - **4. 12.:** 3D stojan na nite (dlaždica 5×3, STL/OBJ/3MF, `stojan.py`), vizuál puzzle zámkov, návrh čiel strihacieho stola.
 
