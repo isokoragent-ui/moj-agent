@@ -46,5 +46,5 @@
 - **24. 11.:** stránka produktu v samostatných sekciách, hodnotenia Fera dole (produkty aj úvodná).
 - **29. 11.:** podmienky obchodu a angrerett opravené, AI chat (Shopify Inbox) živý.
 - **2. 12.:** formulár na úvodnej stránke „Få ukens tilbud på e-post“; MVA 25 % v Shopify zapnutá (pozri účtovníctvo).
-
+ĎALŠÍ KROK: produktové karty — FVE (texty zo SDS a popisu) → Luk „áno“ → zapísať; potom SW, Wash-In, FVP. (15. 12.: SW treimpregnering už je v kategórii fasáda/treverk.)
 ĎALŠÍ KROK: produktové karty — FVE (texty zo SDS a popisu) → Luk „áno“ → zapísať; potom SW, Wash-In, FVP.
