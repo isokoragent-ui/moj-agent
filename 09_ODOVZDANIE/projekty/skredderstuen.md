@@ -15,6 +15,7 @@
 0š. 🧵 **Šijacie stroje / Skredderstuen** (okno Šijacie stroje) → `02_PRACA/sijacie_stroje/README.md`: Reel hotový a schválený → **manželka ho zverejní ručne** (video + popis zo `04_texty/`). Otvorené: b) logo/farby a názvy FB/IG profilov; c) ďalšie videá, keď Luk pošle fotky/videá z opráv (napr. jeden stroj pred/po, štvorec 1:1 do feedu); d) ak Luk pošle text piesne „En dråpe olje“ → verzia so spevom, „en dråpe olje“ na záber „Smører“.
 
 ## Pozor (čo by ďalšieho vypálilo)
+- **Pošta monika@skredderstuen.no:** DNS domény je na **Wixe** (nie One.com). 30. 10. pridaný SPF `v=spf1 include:_custspf.one.com ~all` → Gmail doručuje. DKIM chýba (voliteľné, selektory One.com `rsa1`, `ed1`) → `07_SCHEMY/EMAIL_NEDORUCI_NA_GMAIL.md`.
 - ⚠️ **Skredderstuen je na Wixe:** manželkin agent má Wix konektor (obsah áno), ale **tému a rozloženie cez konektor nezmení** — robí sa v editore Wixu (krok po kroku alebo AI v editore). Nič ďalšie sa nastaviť nedá → `02_PRACA/sijacie_stroje/README.md`.
 - **Skredderstuen ≠ Isokor (KÓD #25):** iná firma (manželkina), nikdy nezverejňovať cez Isokor účty ani Metricool. Hudbu do videí nepočujem — úsek vyberám meraním (BPM, hlasitosť, štruktúra); prepis spevu nejde (modely Whisper/Vosk z cloudu blokované). Fotky z mobilu majú EXIF otočenie — `video_reel.py` ho rieši.
 

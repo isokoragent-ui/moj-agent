@@ -22,6 +22,7 @@ a pasce v nich sú tie, ktoré naozaj niekoho stáli čas alebo peniaze:
 
 Prečítaj si ich skôr, než budeš písať vlastné. Ukazujú, akú podrobnosť má
 schéma mať — najmä tie pasce.
+- `EMAIL_NEDORUCI_NA_GMAIL.md` — vlastná doména nedoručí na Gmail (SPF, kde je DNS)
 - `NOVA_SLUZBA_NA_WEB.md` — nová služba: stránka + produkty + kolekcia + menu cez Shopify API (29. 10. 2026)
 - `ZVEREJNENIE_TEMY.md` — nová/sezónna téma e-shopu von, návrat späť, pasce (17. 11. 2026)
 - `CITANIE_NAHLAS_ANDROID.md` — odpovede agenta čítané nahlas na Androide (Xiaomi), režim „šoférujem“ (2026-11-29)
