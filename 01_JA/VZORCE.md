@@ -7,7 +7,7 @@ povie. Ja môžem hocičo vyškrtnúť.*
 - (zatiaľ nič)
 
 ## Sledujem (1 pozorovanie)
-- (zatiaľ nič)
+- Denný rytmus: vstáva neskôr, do kancelárie ~9:00, pracuje dlho do noci (Luk 15. 12.) → ranné výstupy pripraviť na 9:00, nie skôr.
 
 ## Vyvrátené
 - (zatiaľ nič)
