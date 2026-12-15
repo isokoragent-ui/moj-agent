@@ -12,7 +12,7 @@
 AS je v MVA od 6. 11. 2026 (25 %, termín každé 2 mesiace). Výpisy AS jan–nov spárované, december priebežne. Ďalšia faktúra AS = **č. 23**.
 
 ## Nedokončené — pokračovať tu
-0n. 🏠 **Nájom február 2027 — faktúra 184820067 CHYBNÁ** (prišla 14. 12., 15 375 kr, splatná 1. 2. 2027): rovnaká chyba ako január #7 (riadok „Husleie Næring 3 750“ navyše, chýba zľava). **Netlačiť, neevidovať, neplatiť** → Luk reklamuje (koncept agent pripraví po „áno“). Opravená januárová stále neprišla.
+0n. 🏠 **Nájom február 2027 — faktúra 184820067 CHYBNÁ** (prišla 14. 12., 15 375 kr, splatná 1. 2. 2027): rovnaká chyba ako január #7 (riadok „Husleie Næring 3 750“ navyše, chýba zľava). **Netlačiť, neevidovať, neplatiť** → Luk reklamuje (koncept agent pripraví po „áno“). Opravená januárová stále neprišla. (Nájom december 184820056 — 1 313 kr zaplatené 1. 12., Luk 15. 12.)
 0p. 📦 **PostNord balík** čaká na ESSO Vegårshei — vyzdvihnúť **do 20. 12.** (kód v e-maile). 📅 v kalendári.
 0s. ✍️ **Signant / účtovník** — podpísané „Bank og autobankavtale“ stiahnuť a uložiť **do 13. 1. 2027** (odkaz v e-maile). 📅 v kalendári.
 0. 🧾 **EHF od 1. 1. 2027** (Luk 10. 12.): bokføringspliktig firma musí posielať e-faktúru (EHF/Peppol) firmám, ktoré sú v registri ELMA (kommune, Esso, väčšie firmy) — PDF e-mailom tam už nestačí. Výnimka: obrat < 50 000 kr/rok (platí len ak systém EHF nevie). Prijímať povinne až od 2030. Náš `faktura.py` robí len PDF → **treba fakturačný systém s EHF** (Fiken, Tripletex, Conta…). Najprv zistiť, aký systém používa účtovníčka → potom faktúry AS (od č. 23) vystavovať tam; `faktura.py` ostáva pre zákazníkov mimo ELMA. Overiť aj živnosť (obrat, B2B zákazníci). Zdroj: skatteetaten.no „Plikt til å sende e-faktura fra 1. januar 2027“.
