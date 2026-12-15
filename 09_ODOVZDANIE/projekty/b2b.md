@@ -23,7 +23,7 @@ Dnes je 6. 12. — termíny na follow-up (4. 12.) prešli.
 2. 🦟 **Halvor – GreenGuard po sezóne** (e-mail 23. 11.): termín 4. 12. prešiel → **navrhnúť follow-up**. Na stretnutí: predaj z 12 ks, zvyšok späť, ponuka 2027 (GreenGuard + Cleaner, Kjøleskapsrens, EcoNeutral, Sofarens, feriepakker). `02_PRACA/emaily/2026-11-23_Halvor_GreenGuard_etter_sesong.md`
 3. 🧪 **Sklenárska firma chce fľaše na test:** Luk pošle 2–3 produkty, odpoveď pýta adresu (`02_PRACA/emaily/2026-11-26_sklo_odpoved_testovanie.md`); doplniť, ktorá firma.
 4. 🪟 **Sklenárske firmy – prvé oslovenie:** návrh e-mailu čaká na Lukovu kontrolu (`…/2026-11-23_sklenarske_firmy_prve_oslovenie.md`); zoznam 15 firiem (`…_ZOZNAM.md`) — chýbajú e-maily a mená majiteľov.
-5. 🌿 **Sunkost** (odoslané 26. 11.): čakáme; mať po ruke INCI, dermatologické správy, V-Label certifikáty.
+5. 🌿 **Sunkost** (odoslané 26. 11.): **odpísali — zatiaľ nemajú záujem** (preposlané Line; zistené 15. 12.) → skúsiť znova o pol roka; mať po ruke INCI, dermatologické správy, V-Label certifikáty.
 6. ✉️ **Smajli** (e-mail 29. 10.): odpoveď neznáma — Luk povie, či odpísal; inak follow-up.
 
 ## Pozor (čo by ďalšieho vypálilo)
