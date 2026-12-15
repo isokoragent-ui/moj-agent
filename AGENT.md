@@ -170,4 +170,8 @@ Terminál a zajtrajšok nesmú byť dva oddelené svety.
 - Nový projekt: agent navrhne, po „áno“ založí súbor + riadok v rozcestníku.
 - Pôvodný celý súbor pred rozdelením: `09_ODOVZDANIE/archiv/AKTUALNE_2026-12-06_pred_projektami.md`.
 - Prehľad na tlač: `09_ODOVZDANIE/Prehlad_projektov.pdf` — po zmene projektov vygenerovať znova `python3 09_ODOVZDANIE/dokument/projekty_pdf.py`. V projektoch držať „Hotové (súhrn)“ krátke, neaktuálne body mazať (Luk 6. 12.).
+### Pomocní agenti (Luk 2026-12-15)
+- `.claude/agents/` — úzki pomocníci, ktorých hlavné okno volá na jednu úlohu; vracajú návrh, vykonáva hlavné okno po „áno“.
+- **`triedic-posty`** (len čítanie Gmailu): „uprac poštu“, „čo prišlo“, `/rano` → návrh: na tlač / dopyty / termíny / na vedomie / do koša. Mazanie a štítky robí hlavné okno až po „áno“.
+- Ďalší kandidáti (zatiaľ nestavať): párovač dokladov PostNord/Entelios ↔ Shopify, kontrolór etikiet/SDS (CLP).
 ## MOJE_DOPLNKY_KONIEC
