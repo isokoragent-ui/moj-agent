@@ -18,6 +18,9 @@ Zoradené podľa času, ktorý vráti agent za mesiac.
 | 9 | Faktúry ručne v Exceli (len pár) | podľa zákaziek | Excel | čiastočne | stredne | B | ~0,5 h |
 | 10 | **NOVÉ — zatiaľ nerobím:** poďakovanie po zákazke, sviatočné e-maily, pripomienka obnovy impregnácie | 0 → agent | e-mail | nie (šablóna) / áno (odoslanie) | nízke | A/B | nový príjem, nie čas |
 
+**Beží automaticky:**
+- **#1 Pošta — denne o 8:46 (Oslo)** naplánovaná úloha „Triedič pošty“ (`trig_01ANtKFHKZn89oFStHCG6YuU`, od 15. 12. 2026): pomocný agent `triedic-posty` prejde poštu za 24 h, len čítanie, súhrn ako upozornenie do mobilu. Mazanie/štítky po „áno“ v okne. ⚠️ Gmail konektor treba v úlohe pridať ručne (claude.ai → Code → Routines).
+
 **Skupiny:**
 - **A) Preberá agent hneď** — bez rizika, netreba úsudok: príprava údajov pre PostNord, šablóny poďakovaní, plán a popisy k videám
 - **B) Agent pripraví, ja odkliknem** — všetko, čo ide ku klientovi, peniaze, verejnosť (podľa Hraníc v `AGENT.md` je to väčšina)
