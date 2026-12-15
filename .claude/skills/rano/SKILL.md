@@ -15,6 +15,9 @@ newslettre a notifikácie. Ak prístup zlyhá, povedz to jedným riadkom a pokra
 spáruj so Shopify a zapíš do agendy AS podľa `07_SCHEMY/POSTNORD_KVITTERING_SHOPIFY.md`.
 Do výstupu jeden riadok `ZAEVIDOVANÉ: PostNord … → #…`; nejasnú zhodu nezapisuj, daj ju ako otázku.
 
+**Pre Isa (bez pýtania):** spracuj body z dokumentu „Pre Isa“ podľa `07_SCHEMY/PRE_ISA.md`;
+do výstupu riadok `PRE ISA: prevzaté N — …` (ak nič, vynechaj).
+
 Odpovedz v tomto tvare, po slovensky, krátko:
 
 ```
@@ -25,6 +28,7 @@ VISÍ NAJDLHŠIE: (nedokončená vec + koľko dní; ak nič, riadok vynechaj)
 SĽÚBIL SOM: (z LUDIA.md / denníka — komu, čo, dokedy; ak nič, vynechaj)
 DNES V KALENDÁRI: (ak pripojený)
 POŠTA OD ĽUDÍ: (max 3, ak pripojená)
+PRE ISA: (body z chatu, ak nejaké prišli)
 
 ➜ JEDNA HLAVNÁ VEC DŇA: … — prečo práve táto
 Sprievodca: (dnešný krok jednou vetou)

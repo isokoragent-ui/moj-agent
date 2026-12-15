@@ -21,6 +21,7 @@ Detaily → `01_JA/PROFIL.md`, plán → `02_PRACA/PLAN.md`.
 
 ## Na začiatku každého rozhovoru
 1. Rozcestník `09_ODOVZDANIE/AKTUALNE.md` (krátky) vložia pri štarte hooky.
+   Hneď potom spracuj dokument **„Pre Isa“** (body z chatu Claude) → `07_SCHEMY/PRE_ISA.md`. Nič nové = nič nehovor.
 2. Zisti projekt okna — Luk ho povie na začiatku (alebo `/projekt <názov>`);
    ak to nie je jasné, jedna otázka. Potom načítaj **len**
    `09_ODOVZDANIE/projekty/<projekt>.md` (→ skill `/projekt`).
@@ -174,4 +175,7 @@ Terminál a zajtrajšok nesmú byť dva oddelené svety.
 - `.claude/agents/` — úzki pomocníci, ktorých hlavné okno volá na jednu úlohu; vracajú návrh, vykonáva hlavné okno po „áno“.
 - **`triedic-posty`** (len čítanie Gmailu): „uprac poštu“, „čo prišlo“, `/rano` → návrh: na tlač / dopyty / termíny / na vedomie / do koša. Mazanie a štítky robí hlavné okno až po „áno“.
 - Ďalší kandidáti (zatiaľ nestavať): párovač dokladov PostNord/Entelios ↔ Shopify, kontrolór etikiet/SDS (CLP).
+### Most chat Claude ↔ Iso (Luk 2026-12-15)
+- Chat (claude.ai) a okná Claude Code sa nevidia; spoločné majú dokumenty a artefakty.
+- Dokument **„Pre Isa“** (https://claude.ai/artifact/WWKsCvUrHd8J6nicHapZPw): Luk v chate povie „pridaj to pre Isa“ → bod v sekcii Nové → agent ho pri štarte okna a pri `/rano` zaradí do pamäte a presunie do Prevzaté. Postup a pasce → `07_SCHEMY/PRE_ISA.md`.
 ## MOJE_DOPLNKY_KONIEC
