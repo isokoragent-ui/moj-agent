@@ -22,7 +22,7 @@ AS je v MVA od 6. 11. 2026 (25 %, termín každé 2 mesiace). Výpisy AS jan–n
 4. 🏦 **Pôžička Lukovi 12 000** (AS → Luk) — vráti do konca 2026; ⚠️ pôžička akcionárovi = v Nórsku zdanená ako dividenda → Luk preberie s účtovníčkou pred 31. 12.
 5. 🔁 **Faktúra živnosť → AS ~13 500** (november) — Luk vystaví → zapísať do oboch firiem.
 6. 💶 **Google Workspace 16,20 € (živnosť, nov)** — v agende so sumou 0 NOK; Luk pošle screenshot sumy.
-7. 📬 **Doklady na tlač** — štítok Faktúry/Na tlač = 15 vlákien / 12 PostNord kvitteringov (prehľad `02_PRACA/agenda_as/DOKLADY_Z_POSTY.md` #1–#10): nájom 184820055 + 056, Shopify 6. 11. a 6. 12., Anthropic 17. 10. a 17. 11., Entelios, 11× PostNord kvittering. Luk povie „vytlačené“ → agent preloží do Faktúry/Vytlačené. Opravená faktúra 184820062 od Vegårshei — čakáme. Shopify už platí kartou AS (6. 12.) ✅. Bloček Jula 9. 11. → živnosť. Returlapp od Liny (9. 12.) = štítok na zásielku, tlačí Luk mimo faktúr.
+7. 📬 **Doklady na tlač** — štítok Faktúry/Na tlač = 16 vlákien (15. 12. +PostNord 4347041) / 12 PostNord kvitteringov (prehľad `02_PRACA/agenda_as/DOKLADY_Z_POSTY.md` #1–#10): nájom 184820055 + 056, Shopify 6. 11. a 6. 12., Anthropic 17. 10. a 17. 11., Entelios, 11× PostNord kvittering. Luk povie „vytlačené“ → agent preloží do Faktúry/Vytlačené. Opravená faktúra 184820062 od Vegårshei — čakáme. Shopify už platí kartou AS (6. 12.) ✅. Bloček Jula 9. 11. → živnosť. Returlapp od Liny (9. 12.) = štítok na zásielku, tlačí Luk mimo faktúr.
 7b. ⚡ **Entelios 5 671,28 splatná po 21. 12. 2026** (KID 20751897000100014, účet 1503 96 36422) — Luk zaplatí z účtu AS; po zaplatení nič meniť (zapísané ako firemny_ucet). Spotreba 1 529 kWh/mesiac pri 2,44 kr/kWh — skontrolovať zmluvu (cena vysoká).
 8. 🔨 **Živnosť** (`02_PRACA/zivnost/README.md`): ďalšia faktúra podľa Lukových údajov; raporty — nedeľa týždenný, 1. v mesiaci mesačný (`agenda.py … --firma zivnost`); rozpočet po 1. 1. 2027.
 9. 🚗 **Kniha jázd** (`02_PRACA/kjorebok/`): Luk doplní km k 9. 11. (Arendal) a 11. 11. (Bamble + Larvik) podľa GPS; nové jazdy diktuje priebežne; 1. deň v mesiaci PDF za predošlý mesiac pre účtovníčku.
@@ -42,6 +42,7 @@ AS je v MVA od 6. 11. 2026 (25 %, termín každé 2 mesiace). Výpisy AS jan–n
 - E-shop objednávka môže byť zaplatená cez **Vipps/MobilePay** (nie Shopify Payments) — over `transactions` (status SUCCESS); poplatok vtedy nie je v Shopify, ale vo výplate Vipps.
 
 ## Hotové (súhrn)
+- **15. 12.:** #1052 (Christine Bjørnstad, Hønefoss; 2× Fett- og flekkfjerner, 337,40 s MVA, zľava 59,60, poplatok 8,75) ↔ PostNord 4347041 (15:56, 77 kr, sendingsnr. 70581500533746015) — v agende AS; kvittering štítok Faktúry/Na tlač (teraz 16 vlákien). F22 Vidas = 5 200 kr (4. 11., bez MVA) stále vystavená.
 - **10. 12.:** #1051 ↔ PostNord 4322015; #1050 ↔ PostNord 4319494; Shopify 6. 12. a Entelios zapísané; pošta upratená — 50 vlákien v koši, v doručenej 39 (doklady, výplaty, Lina); Aker/PayPal/Ekra Luk vybavil.
 - **8. 12.:** párovanie PostNord → Shopify bez pýtania (schéma + `/rano`). PostNord 77 kr (4312785) + e-shop #1049 (218,20 s MVA, zľava 20 % Ukens produkt) + poplatok Shopify 6,36.
 - **7. 12.:** PostNord 77 kr (transakcia 4303884) + príjem e-shop #1048 (248 kr s MVA, Vipps) v agende AS.
