@@ -39,6 +39,7 @@
 - Web, `cdn.shopify.com` a Fera dokumentácia sú z cloudu blokované → zobrazenie overuje Luk na mobile.
 
 ## Hotové (súhrn)
+- 2026-12-15: „Isokor SW treimpregnering“ pridaný do kolekcie *Rengjøring av fasade, tak, belegningsstein og treverk* (menu „Fasade, tak, belegningsstein og treverk“, ručná kolekcia, teraz 8 produktov). SW EKO tam už bol.
 - **10. 12.:** Fera 1★ Muggfjerner (#1045, overená, nedá sa zmazať) → Luk poslal e-mail + verejná odpoveď obchodu na Fera (`POST /v3/private/reviews/<id>/reply`); karta Muggfjerner: pretrepať min. 5 s, FAQ silikón + tmavé škvrny (záloha `02_PRACA/zalohy/produkt_Muggfjerner_PRED_2026-12-10.json`).
 - **Okt 2026:** audit webu, nórske názvy a SEO produktov, nová doprava podľa výšky objednávky, Universalrens (ex Cleaner Home) s presmerovaním, 12 nórskych etikiet, bezpečnostné listy NO na webe, práva značky a licencie od výrobcu vybavené.
 - **17.–19. 11.:** nový dizajn webu a vianočná úvodná stránka, jedna šablóna produktu pre všetkých 37, produktové karty 28/37, nový produkt Junior, Baderomssett 1 199 kr.
