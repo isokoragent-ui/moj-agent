@@ -8,7 +8,7 @@
 - **Schémy:** `07_SCHEMY/POSTNORD_KVITTERING_SHOPIFY.md` — PostNord kvittering → Shopify → agenda AS. **Robí sa samo bez pýtania** (Luk 8. 12.) pri `/rano` a pri otvorení tohto okna.
 
 ## Stav
-**Naposledy:** 2026-12-10 17:17, okno „Párovanie #1050 + pošta“ — #1051 (Badepakken 349, Stokke, poplatok 8,98) spárovaná s PostNord 4322015 (16:46, 77 kr); predtým #1050 spárovaná s PostNord 4319494; do agendy AS Shopify 6. 12. (540,48, karta AS) a Entelios 5 671,28 (splatná 21. 12.). Pošta upratená (50 do koša, 15 dokladov Na tlač). Okno riešilo aj Fera 1★ Muggfjerner → zapísané v e-shope.
+**Naposledy:** 2026-12-15 (utorok), okno „Vidas + #1052“ — #1052 (Hønefoss, 337,40) spárovaná s PostNord 4347041 (77 kr), kvittering Na tlač; Luk sa pýtal na F22 Vidas (5 200 kr, po splatnosti 14. 11., platbu overiť vo výpise). Predtým 10. 12.: #1051 (Badepakken 349, Stokke, poplatok 8,98) spárovaná s PostNord 4322015 (16:46, 77 kr); predtým #1050 spárovaná s PostNord 4319494; do agendy AS Shopify 6. 12. (540,48, karta AS) a Entelios 5 671,28 (splatná 21. 12.). Pošta upratená (50 do koša, 15 dokladov Na tlač). Okno riešilo aj Fera 1★ Muggfjerner → zapísané v e-shope.
 AS je v MVA od 6. 11. 2026 (25 %, termín každé 2 mesiace). Výpisy AS jan–nov spárované, december priebežne. Ďalšia faktúra AS = **č. 23**.
 
 ## Nedokončené — pokračovať tu
@@ -50,4 +50,4 @@ AS je v MVA od 6. 11. 2026 (25 %, termín každé 2 mesiace). Výpisy AS jan–n
 - **30. 11.–3. 12.:** výpisy AS jan–nov spárované (`banka.py`), Vipps rozpis podľa transakcií, Faktura 22 zapísaná, statusrapport pre účtovníčku (NO, PDF), PostNord bločky, e-shop objednávky #1041–#1047 so Shopify poplatkami, MVA v Shopify zapnutá a overená.
 - **5. 12.:** rozvaha a výsledovka AS (`rozvaha.py`) — VI 39 895,18 k 5. 12.
 
-ĎALŠÍ KROK: Luk povie „vytlačené“ → 15 vlákien z Faktúry/Na tlač preložiť do Faktúry/Vytlačené; Entelios zaplatiť do 21. 12.; závierka 2025 → otváracia súvaha.
+ĎALŠÍ KROK: Luk povie „vytlačené“ → 16 vlákien z Faktúry/Na tlač preložiť do Faktúry/Vytlačené; Entelios zaplatiť do 21. 12.; F22 Vidas 5 200 — overiť platbu vo výpise; závierka 2025 → otváracia súvaha.
