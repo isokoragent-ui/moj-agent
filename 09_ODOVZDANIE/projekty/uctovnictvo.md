@@ -8,7 +8,7 @@
 - **Schémy:** `07_SCHEMY/POSTNORD_KVITTERING_SHOPIFY.md` — PostNord kvittering → Shopify → agenda AS. **Robí sa samo bez pýtania** (Luk 8. 12.) pri `/rano` a pri otvorení tohto okna.
 
 ## Stav
-**Naposledy:** 2026-12-15 (utorok), okno „Vidas + #1052“ — #1052 (Hønefoss, 337,40) spárovaná s PostNord 4347041 (77 kr), kvittering Na tlač; Luk sa pýtal na F22 Vidas (5 200 kr, po splatnosti 14. 11., platbu overiť vo výpise). Predtým 10. 12.: #1051 (Badepakken 349, Stokke, poplatok 8,98) spárovaná s PostNord 4322015 (16:46, 77 kr); predtým #1050 spárovaná s PostNord 4319494; do agendy AS Shopify 6. 12. (540,48, karta AS) a Entelios 5 671,28 (splatná 21. 12.). Pošta upratená (50 do koša, 15 dokladov Na tlač). Okno riešilo aj Fera 1★ Muggfjerner → zapísané v e-shope.
+**Naposledy:** 2026-12-15 (utorok), okno „Vidas + #1052“ — #1052 (Hønefoss, 337,40) spárovaná s PostNord 4347041 (77 kr), kvittering Na tlač; F22 Vidas 5 200 **zaplatená** (hotovosť → Luk vložil na účet AS; vklad spárovať v mesačnom výpise, ktorý Luk pošle). Predtým 10. 12.: #1051 (Badepakken 349, Stokke, poplatok 8,98) spárovaná s PostNord 4322015 (16:46, 77 kr); predtým #1050 spárovaná s PostNord 4319494; do agendy AS Shopify 6. 12. (540,48, karta AS) a Entelios 5 671,28 (splatná 21. 12.). Pošta upratená (50 do koša, 15 dokladov Na tlač). Okno riešilo aj Fera 1★ Muggfjerner → zapísané v e-shope.
 AS je v MVA od 6. 11. 2026 (25 %, termín každé 2 mesiace). Výpisy AS jan–nov spárované, december priebežne. Ďalšia faktúra AS = **č. 23**.
 
 ## Nedokončené — pokračovať tu
@@ -17,7 +17,7 @@ AS je v MVA od 6. 11. 2026 (25 %, termín každé 2 mesiace). Výpisy AS jan–n
 0s. ✍️ **Signant / účtovník** — podpísané „Bank og autobankavtale“ stiahnuť a uložiť **do 13. 1. 2027** (odkaz v e-maile). 📅 v kalendári.
 0. 🧾 **EHF od 1. 1. 2027** (Luk 10. 12.): bokføringspliktig firma musí posielať e-faktúru (EHF/Peppol) firmám, ktoré sú v registri ELMA (kommune, Esso, väčšie firmy) — PDF e-mailom tam už nestačí. Výnimka: obrat < 50 000 kr/rok (platí len ak systém EHF nevie). Prijímať povinne až od 2030. Náš `faktura.py` robí len PDF → **treba fakturačný systém s EHF** (Fiken, Tripletex, Conta…). Najprv zistiť, aký systém používa účtovníčka → potom faktúry AS (od č. 23) vystavovať tam; `faktura.py` ostáva pre zákazníkov mimo ELMA. Overiť aj živnosť (obrat, B2B zákazníci). Zdroj: skatteetaten.no „Plikt til å sende e-faktura fra 1. januar 2027“.
 1. 📊 **Rozvaha AS** (`python3 _nastroje/rozvaha.py [dátum]` → `02_PRACA/agenda_as/reporty/ROZVAHA.md`): Luk pošle **ročnú závierku 2025** (aspoň akciový kapitál) → doplniť otváraciu súvahu v `02_PRACA/agenda_as/rozvaha.json`. Inventúra zásob k 31. 12. Pri každom doklade/výpise prepočítať.
-2. 💰 **Platby a faktúry:** F21 Esso 400 kr — zaplatí neskôr (Luk hovoril 2. 12.) · F22 Vidas 5 200 — Luk má v prehľade · **pripomienky nepripravovať** (Luk 2. 12.). F20 kommune: meno objednávateľa + EHF otvorené.
+2. 💰 **Platby a faktúry:** F21 Esso 400 kr — zaplatí neskôr (Luk hovoril 2. 12.) · F22 Vidas 5 200 ✅ zaplatená (15. 12., hotovosť vložená na účet) · **pripomienky nepripravovať** (Luk 2. 12.). F20 kommune: meno objednávateľa + EHF otvorené.
 3. ⛽ **Esso — Følgeseddel 1** (15× Antifog, 750 kr s MVA): Luk vytlačí 2×, Esso podpíše „Varene mottatt“ → `python3 _nastroje/folgeseddel.py 1 --faktura` → PDF po „áno“. Pätičku (NO veta) Luk ešte neschválil.
 4. 🏦 **Pôžička Lukovi 12 000** (AS → Luk) — vráti do konca 2026; ⚠️ pôžička akcionárovi = v Nórsku zdanená ako dividenda → Luk preberie s účtovníčkou pred 31. 12.
 5. 🔁 **Faktúra živnosť → AS ~13 500** (november) — Luk vystaví → zapísať do oboch firiem.
@@ -50,4 +50,4 @@ AS je v MVA od 6. 11. 2026 (25 %, termín každé 2 mesiace). Výpisy AS jan–n
 - **30. 11.–3. 12.:** výpisy AS jan–nov spárované (`banka.py`), Vipps rozpis podľa transakcií, Faktura 22 zapísaná, statusrapport pre účtovníčku (NO, PDF), PostNord bločky, e-shop objednávky #1041–#1047 so Shopify poplatkami, MVA v Shopify zapnutá a overená.
 - **5. 12.:** rozvaha a výsledovka AS (`rozvaha.py`) — VI 39 895,18 k 5. 12.
 
-ĎALŠÍ KROK: Luk povie „vytlačené“ → 16 vlákien z Faktúry/Na tlač preložiť do Faktúry/Vytlačené; Entelios zaplatiť do 21. 12.; F22 Vidas 5 200 — overiť platbu vo výpise; závierka 2025 → otváracia súvaha.
+ĎALŠÍ KROK: Luk povie „vytlačené“ → 16 vlákien z Faktúry/Na tlač preložiť do Faktúry/Vytlačené; Entelios zaplatiť do 21. 12.; Luk pošle mesačný výpis → spárovať (aj vklad Vidas 5 200); závierka 2025 → otváracia súvaha.
