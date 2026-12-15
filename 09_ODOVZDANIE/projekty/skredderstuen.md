@@ -8,9 +8,10 @@
 - **Schémy:** `07_SCHEMY/UPRAVA_VIDEA.md`
 
 ## Stav
-**Naposledy:** 2026-12-06 — upratané: hotové veci zhrnuté, neaktuálne zmazané (pôvodný text v `09_ODOVZDANIE/archiv/AKTUALNE_2026-12-06_pred_projektami.md`).
+**Naposledy:** 2026-12-15, okno „Domény, Gmail, staré PR“ — one.com primárna doména ostáva (nechať tak); Gmail strihnapostavu → strihy.agent nastavené, ale zatiaľ nepreposiela; Monikin agent sa má pripojiť na Gmail.
 
 ## Nedokončené — pokračovať tu
+0g. 📧 **Gmail strihnapostavu@gmail.com → strihy.agent@gmail.com** (15. 12.): adresa pridaná a overená, ale pošta sa nepreposiela. **Luk:** v `mail.google.com/mail/u/5/#settings/fwdandpop` skontrolovať, či je zaškrtnuté „Preposlať kópiu…“ (po overení sa prepne späť na „Zakázať“) → Uložiť; test z tretej adresy (nie zo strihy.agent), nie spam, len nová pošta. Potom **Monikin agent** pripojiť na Gmail (konektor v jej účte claude.ai — jeden Gmail; otvorené: ktorý je hlavný, asi strihy.agent). Strihy šiat sa robili v Monikinom agentovi, nie tu.
 0ž. 🧵 **Skredderstuen – stojan na nite a čelá stola** (okno Zvuk/video): **Luk:** a) zmerať otvor dutinky cievky → vybrať kolík 6/7/8 mm, skúšobná tlač jedného kolíka; b) puzzle zámok OK, alebo pridať cvakací zúbok? → potom agent exportuje `*_puzzle` súbory na tlač (zatiaľ len vizuál); c) zmerať výšku čela (spodok lubu → spodok spodného hranola) a šírku hore/dole; d) „jeden rad držiakov“ = stĺpec dlaždíc (tak nakreslené) alebo stĺpec jednotlivých kolíkov? **Agent potom:** prekresliť čelá podľa rozmerov, zoznam materiálu.
 0š. 🧵 **Šijacie stroje / Skredderstuen** (okno Šijacie stroje) → `02_PRACA/sijacie_stroje/README.md`: Reel hotový a schválený → **manželka ho zverejní ručne** (video + popis zo `04_texty/`). Otvorené: b) logo/farby a názvy FB/IG profilov; c) ďalšie videá, keď Luk pošle fotky/videá z opráv (napr. jeden stroj pred/po, štvorec 1:1 do feedu); d) ak Luk pošle text piesne „En dråpe olje“ → verzia so spevom, „en dråpe olje“ na záber „Smører“.
 
@@ -20,8 +21,9 @@
 - **Skredderstuen ≠ Isokor (KÓD #25):** iná firma (manželkina), nikdy nezverejňovať cez Isokor účty ani Metricool. Hudbu do videí nepočujem — úsek vyberám meraním (BPM, hlasitosť, štruktúra); prepis spevu nejde (modely Whisper/Vosk z cloudu blokované). Fotky z mobilu majú EXIF otočenie — `video_reel.py` ho rieši.
 
 ## Hotové (súhrn)
+- **15. 12.:** preposielanie Gmailu strihnapostavu → strihy.agent pridané a overené (funkčnosť čaká na kontrolu, bod 0g).
 - **One.com domény (14. 12.):** primárna doména balíka Entusiast je `skredderogbroderi.no` (nepoužíva sa); `skredderstuen.no` je pripojená. Primárnu sa prepnúť nedá — len kúpou nového balíka a presunom domén (aj `isokor-skandinavia.no` s e-shopom/DNS → riziko). Luk: **nechať tak, neriešiť.** `boligklargjoring.no` a `gravminnetjenester.no` Luk zrušil.
 - **19. 11.:** projekt založený, Reel „Service på symaskin“ (47 s, vlastná hudba) + nórsky popis, nástroj `video_reel.py`.
 - **4. 12.:** 3D stojan na nite (dlaždica 5×3, STL/OBJ/3MF, `stojan.py`), vizuál puzzle zámkov, návrh čiel strihacieho stola.
 
-ĎALŠÍ KROK: **Skredderstuen: Luk zmeria dutinku cievky a výšku čela stola → agent dokončí model so zámkami a čelá** · **Šijacie stroje: manželka zverejní Reel; ďalšie video, keď Luk pošle nové fotky/videá.**
+ĎALŠÍ KROK: **Luk zapne preposielanie v Gmaile strihnapostavu (krúžok „Preposlať kópiu“ + Uložiť) a otestuje; potom Monikin agent na Gmail** · Skredderstuen: Luk zmeria dutinku cievky a výšku čela stola.

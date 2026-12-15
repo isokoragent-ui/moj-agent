@@ -2,7 +2,7 @@
 
 *Krátky prehľad. Detail každého projektu je v `09_ODOVZDANIE/projekty/<projekt>.md`. Na začiatku okna Luk povie, čoho sa týka (alebo `/projekt <názov>`) → agent načíta len ten súbor. `/odovzdaj` zapíše detail do projektu a sem len jeden riadok.*
 
-**Naposledy:** 2026-12-11 (piatok), okno „Ukens produkt Cleaner“ (marketing).
+**Naposledy:** 2026-12-15 (utorok), okno „Domény, Gmail, staré PR“ (Skredderstuen + spoločné).
 
 ## Projekty
 | Projekt | Otvor | Stav / najbližší krok |
@@ -13,7 +13,7 @@
 | 🏡 Hytteservice | `/projekt hytteservice` | beží od 29. 10.; overiť ceny vzhľadom na MVA; Luk rozdistribuuje reklamu |
 | 🤝 Obchod B2B | `/projekt b2b` | follow-up Fermin (Profilco) a Halvor — termín 4. 12. prešiel; čakáme Sunkost, sklenári |
 | 🧩 HUGSA (firemný agent) | `/projekt hugsa` | Luk premýšľa — moduly nestavať; otvorené otázky a)–c) |
-| 🧵 Skredderstuen | `/projekt skredderstuen` | Luk zmeria dutinku cievky a čelo stola |
+| 🧵 Skredderstuen | `/projekt skredderstuen` | Gmail strihnapostavu → strihy.agent nepreposiela (Luk skontroluje krúžok + test), potom Monikin agent na Gmail; Luk zmeria dutinku cievky a čelo stola |
 | 📚 Štúdium majetku | `/projekt majetok` | zapisovať oblasť + hodiny pri príjmoch; B2B zoznam sameie ⏸ |
 
 ## Spoločné — nedokončené
@@ -21,6 +21,7 @@
 19. Higgsfield: kľúč z chatu zrušiť. Sprievodca: „pridať test do over.py“ — ponúknuť znova.
 
 ## Spoločné — pozor
+- **Staré PR upratané (15. 12.):** 13 nezlúčených PR (#4–#54) prenesených do `main` v #270 a zatvorených; návrhové videá z #47 (~400 MB) ostali vo vetve `ccr-59849eec-ocwgzz`. Staré okná vľavo sa dajú mazať — pamäť je v repozitári.
 - Shopify Súbory (stagedUploadsCreate → curl POST → fileCreate) fungujú. `cdn.shopify.com`, živý web, lovdata.no, arbeidstilsynet.no, isokor.sk, brreg.no sú z cloudu blokované (proxy 403).
 - Gmail: prílohy sa od 10. 12. dajú stiahnuť (`download_gmail_attachment`). Mazanie pošty len po „áno“; dopyty klientov nemazať.
 - Kalendár je v UTC; udalosti zadávať s pásmom Europe/Oslo.
