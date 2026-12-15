@@ -14,7 +14,7 @@ Postup: Luk vytlačí → povie „vytlačené“ → agent zapíše do `zaznamy
 | 3 | 4. 11. 2026 | Vegårshei Eiendom | Faktúra 184820055 — nájom november | 1 313,00 | 262,50 | firemný účet | ✅ | ✅ |
 | 4 | 6. 11. 2026 | Shopify | Faktúra 617644565 — predplatné 389 + aplikácie 141,93 | 530,93 | zahr. služba | Visa \*6155 živnosť → AS dlhuje živnosti | ☐ | ✅ |
 | 5 | 17. 11. 2026 | Anthropic Ireland | Claude Pro 17. 11.–17. 12. (#2694-1680-5031) | 183,20 | zahr. služba | karta \*2133 (AS) | ☐ | ✅ |
-| 6 | 1. 12. 2026 | Vegårshei Eiendom | Faktúra 184820056 — nájom december, **splatná 1. 12.** | 1 313,00 | 262,50 | — (ešte nezaplatená) | ☐ | ☐ |
+| 6 | 1. 12. 2026 | Vegårshei Eiendom | Faktúra 184820056 — nájom december, **splatná 1. 12.** | 1 313,00 | 262,50 | zaplatené 1. 12. (Luk potvrdil 15. 12.) | ☐ | ☐ |
 | 7 | 1. 1. 2027 | Vegårshei Eiendom | Faktúra 184820062 — nájom január **15 375** | — | — | — | ✋ netlačiť | — |
 | 8 | 6. 12. 2026 | Shopify | Faktúra 635524345 — predplatné 389 + aplikácie 146,52 + poplatky 4,96 | 540,48 | zahr. služba | karta \*2133 (AS) | ☐ | ✅ |
 | 9 | 7. 12. 2026 | Entelios | Faktúra 131004887579 — elektrina nov (1 529 kWh), **splatná 21. 12.**, KID 20751897000100014 | 5 671,28 | 1 134,26 | — (ešte nezaplatená) | ☐ | ✅ |
