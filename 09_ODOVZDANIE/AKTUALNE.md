@@ -11,7 +11,7 @@
 | 📣 Marketing | `/projekt marketing` | Ukens produkt č. 2 **Fett- og flekkfjerner 13.–18. 12. naplánovaný** (zľava, video na produkte, Metricool ne–pi); Luk zadá e-mail na ne 9:30, št 17. 12. anketa; video v galérii na 2. miesto čaká „áno“; ⏸ organický dosah |
 | 🧾 Účtovníctvo (AS + živnosť) | `/projekt uctovnictvo` | 10. 12. #1050 a #1051 spárované; **Entelios 5 671 splatná 21. 12.**; 15 dokladov Na tlač; pošta upratená (50 do koša); rozvaha čaká na závierku 2025 |
 | 🏡 Hytteservice | `/projekt hytteservice` | beží od 29. 10.; overiť ceny vzhľadom na MVA; Luk rozdistribuuje reklamu |
-| 🤝 Obchod B2B | `/projekt b2b` | follow-up Fermin (Profilco) a Halvor — termín 4. 12. prešiel; čakáme Sunkost, sklenári |
+| 🤝 Obchod B2B | `/projekt b2b` | **16. 12. projekt dňa: pomocní agenti — hľadač klientov + oslovenie, marketing sociálne siete, odosielanie z doménovej schránky (bod 0)** · follow-up Fermin (Profilco) a Halvor — termín 4. 12. prešiel; čakáme Sunkost, sklenári |
 | 🧩 HUGSA (firemný agent) | `/projekt hugsa` | Luk premýšľa — moduly nestavať; otvorené otázky a)–c) |
 | 🧵 Skredderstuen | `/projekt skredderstuen` | Luk zmeria dutinku cievky a čelo stola (Gmail + Monikin agent ✅ 15. 12.) |
 | 📚 Štúdium majetku | `/projekt majetok` | zapisovať oblasť + hodiny pri príjmoch; B2B zoznam sameie ⏸ |
