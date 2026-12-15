@@ -22,3 +22,8 @@
 ## Čo agent spraví sám / kde čaká na moje „áno"
 - sám: diagnostika z vrátenej správy, overenie hodnoty SPF v dokumentácii, kontrola hlavičiek testu.
 - čaká: zmenu DNS robí Luk (prístup do Wixu/One.com má on).
+
+## Pasca: preposielanie „nefunguje“, ale správy sú v Spame (15. 12. 2026)
+- Príznak: preposielanie je v nastaveniach zapnuté, ružový pruh „Správu posielate ďalej na …“, a v cieľovej schránke nič nie je.
+- Najprv over: `in:anywhere from:<odosielateľ>` v zdrojovej aj cieľovej schránke. Testuj z **tretej** adresy: správu od seba samého ani správu odoslanú z cieľovej schránky Gmail nepreposiela, resp. ju nezobrazí v Doručenej pošte.
+- Oprava: v cieľovej schránke „Nahlásiť, že nejde o spam“ + filter `Komu: a@x OR b@y …` → „Nikdy neposielať do spamu“. Filtre len na webe v počítači (aplikácia ich nevie vytvoriť).

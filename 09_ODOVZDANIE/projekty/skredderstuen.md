@@ -15,11 +15,13 @@
 0š. 🧵 **Šijacie stroje / Skredderstuen** (okno Šijacie stroje) → `02_PRACA/sijacie_stroje/README.md`: Reel hotový a schválený → **manželka ho zverejní ručne** (video + popis zo `04_texty/`). Otvorené: b) logo/farby a názvy FB/IG profilov; c) ďalšie videá, keď Luk pošle fotky/videá z opráv (napr. jeden stroj pred/po, štvorec 1:1 do feedu); d) ak Luk pošle text piesne „En dråpe olje“ → verzia so spevom, „en dråpe olje“ na záber „Smører“.
 
 ## Pozor (čo by ďalšieho vypálilo)
+- **Preposlaná pošta padá v strihy.agent do Spamu (15. 12.):** preposielanie fungovalo, ale správy končili v Spame. Oprava: v strihy.agent filter `to:(strihnapostavu@gmail.com OR wykrojnamiare@gmail.com OR mittsymonster@gmail.com OR tilpassetsnitt@skredderstuen.no)` → „Nikdy neposielať do spamu“. Pri novej preposielanej adrese ju dopísať do filtra (Nastavenia → Filtre → upraviť). Filtre sa dajú robiť len na webe v počítači, nie v aplikácii. Test vždy z inej, tretej adresy.
 - **Pošta monika@skredderstuen.no:** DNS domény je na **Wixe** (nie One.com). 30. 10. pridaný SPF `v=spf1 include:_custspf.one.com ~all` → Gmail doručuje. DKIM chýba (voliteľné, selektory One.com `rsa1`, `ed1`) → `07_SCHEMY/EMAIL_NEDORUCI_NA_GMAIL.md`.
 - ⚠️ **Skredderstuen je na Wixe:** manželkin agent má Wix konektor (obsah áno), ale **tému a rozloženie cez konektor nezmení** — robí sa v editore Wixu (krok po kroku alebo AI v editore). Nič ďalšie sa nastaviť nedá → `02_PRACA/sijacie_stroje/README.md`.
 - **Skredderstuen ≠ Isokor (KÓD #25):** iná firma (manželkina), nikdy nezverejňovať cez Isokor účty ani Metricool. Hudbu do videí nepočujem — úsek vyberám meraním (BPM, hlasitosť, štruktúra); prepis spevu nejde (modely Whisper/Vosk z cloudu blokované). Fotky z mobilu majú EXIF otočenie — `video_reel.py` ho rieši.
 
 ## Hotové (súhrn)
+- **15. 12. (obed):** zistené, že preposlaná pošta padala do Spamu → filter „nikdy do spamu“ pre 4 adresy v strihy.agent hotový.
 - **15. 12.:** Gmail strihnapostavu → strihy.agent preposiela; Monikin agent pripojený na Gmail — všetko funguje (Luk).
 - **One.com domény (14. 12.):** primárna doména balíka Entusiast je `skredderogbroderi.no` (nepoužíva sa); `skredderstuen.no` je pripojená. Primárnu sa prepnúť nedá — len kúpou nového balíka a presunom domén (aj `isokor-skandinavia.no` s e-shopom/DNS → riziko). Luk: **nechať tak, neriešiť.** `boligklargjoring.no` a `gravminnetjenester.no` Luk zrušil.
 - **19. 11.:** projekt založený, Reel „Service på symaskin“ (47 s, vlastná hudba) + nórsky popis, nástroj `video_reel.py`.

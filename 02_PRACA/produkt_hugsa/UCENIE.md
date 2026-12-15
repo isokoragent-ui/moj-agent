@@ -26,3 +26,4 @@
 - 2026-12-06 · Pamäť po projektoch: rozcestník + `projekty/<projekt>.md` + skill `/projekt` — šetrí kontext pri štarte (65 kB → 3 kB), vhodné aj pre HUGSA (firma s viacerými oblasťami). `08_ROZHODNUTIA/2026-12-06_pamat_po_projektoch.md`
 - 2026-12-08 · schéma · Párovanie dokladu prepravcu (e-mailový kvittering) s e-shop objednávkou cez meno + PSČ adresáta → automatický zápis dopravy, príjmu a poplatku; nejasná zhoda = otázka. (`07_SCHEMY/POSTNORD_KVITTERING_SHOPIFY.md`)
 - 2026-12-10: Gmail konektor už vie stiahnuť prílohy (`download_gmail_attachment`, PDF → pdftotext) — faktúry dodávateľov sa dajú čítať priamo z PDF, nie len z tela e-mailu.
+- 2026-12-15 Gmail preposielanie: overiť Spam v cieľovej schránke; filter „nikdy do spamu“ podľa Komu (všeobecné, pre firemné preposielanie) → 07_SCHEMY/EMAIL_NEDORUCI_NA_GMAIL.md
