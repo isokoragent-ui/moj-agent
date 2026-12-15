@@ -239,6 +239,42 @@
       "platba": "firemna_karta",
       "doklad": true,
       "zdroj": "faktura:PostNord-4322015"
+    },
+    {
+      "datum": "2026-12-15",
+      "typ": "prijem",
+      "suma": 337.4,
+      "mva": 25,
+      "kanal": "eshop",
+      "kto": "E-shop #1052",
+      "popis": "Shopify objednávka #1052 (15. 12. 11:45) — 2× Isokor Fett- og flekkfjerner 298, zľava 59,60 (Ukens produkt), doprava Standardlevering 99, doručenie Hønefoss (Christine Bjørnstad). MVA 67,48 (v Shopify už vypočítaná). Platba Shopify Payments.",
+      "platba": "shopify_payments",
+      "doklad": true,
+      "zdroj": "shopify:#1052"
+    },
+    {
+      "datum": "2026-12-15",
+      "typ": "vydavok",
+      "suma": 8.75,
+      "mva": 0,
+      "kategoria": "poplatky",
+      "kto": "Shopify Payments",
+      "popis": "Poplatok Shopify Payments za objednávku #1052, strhne sa z výplaty. Finančná služba bez MVA.",
+      "platba": "shopify_payments",
+      "doklad": false,
+      "zdroj": "shopify-poplatok:#1052"
+    },
+    {
+      "datum": "2026-12-15",
+      "typ": "vydavok",
+      "suma": 77.0,
+      "mva": 25,
+      "kategoria": "doprava",
+      "kto": "PostNord",
+      "popis": "Zásielka 5 kg (Service Point, pakkeautomat) do Hønefoss — e-shop #1052, objednávka 1003877538, transakcia 4347041 (15:56), sendingsnr. 70581500533746015 — 61,60 + MVA 15,40. Karta AS (Visa). Kvittering prišla e-mailom (PDF).",
+      "platba": "firemna_karta",
+      "doklad": true,
+      "zdroj": "faktura:PostNord-4347041"
     }
   ]
 }
