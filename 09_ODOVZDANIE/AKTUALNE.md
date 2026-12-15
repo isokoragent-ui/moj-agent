@@ -2,7 +2,7 @@
 
 *Krátky prehľad. Detail každého projektu je v `09_ODOVZDANIE/projekty/<projekt>.md`. Na začiatku okna Luk povie, čoho sa týka (alebo `/projekt <názov>`) → agent načíta len ten súbor. `/odovzdaj` zapíše detail do projektu a sem len jeden riadok.*
 
-**Naposledy:** 2026-12-15 (utorok), okno „Domény, Gmail, staré PR“ (Skredderstuen + spoločné).
+**Naposledy:** 2026-12-15 (utorok), okno „Domény, Gmail, staré PR, triedič pošty“ (Skredderstuen + účtovníctvo + spoločné).
 
 ## Projekty
 | Projekt | Otvor | Stav / najbližší krok |
@@ -21,6 +21,7 @@
 19. Higgsfield: kľúč z chatu zrušiť. Sprievodca: „pridať test do over.py“ — ponúknuť znova.
 
 ## Spoločné — pozor
+- **Autopilot krok 1 (15. 12.):** naplánovaná úloha „Triedič pošty“ denne 8:46 Oslo — číta poštu, termíny zapíše do Google Kalendára, súhrn do mobilu; nič nemaže. Pomocný agent v oknách: `triedic-posty` („uprac poštu“). Pri zmene pravidiel upraviť aj úlohu.
 - **Staré PR upratané (15. 12.):** 13 nezlúčených PR (#4–#54) prenesených do `main` v #270 a zatvorených; návrhové videá z #47 (~400 MB) ostali vo vetve `ccr-59849eec-ocwgzz`. Staré okná vľavo sa dajú mazať — pamäť je v repozitári.
 - Shopify Súbory (stagedUploadsCreate → curl POST → fileCreate) fungujú. `cdn.shopify.com`, živý web, lovdata.no, arbeidstilsynet.no, isokor.sk, brreg.no sú z cloudu blokované (proxy 403).
 - Gmail: prílohy sa od 10. 12. dajú stiahnuť (`download_gmail_attachment`). Mazanie pošty len po „áno“; dopyty klientov nemazať.
