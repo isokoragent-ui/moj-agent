@@ -13,7 +13,7 @@
 | 🏡 Hytteservice | `/projekt hytteservice` | beží od 29. 10.; overiť ceny vzhľadom na MVA; Luk rozdistribuuje reklamu |
 | 🤝 Obchod B2B | `/projekt b2b` | **16. 12. projekt dňa: pomocní agenti — hľadač klientov + oslovenie, marketing sociálne siete, odosielanie z doménovej schránky (bod 0)** · follow-up Fermin (Profilco) a Halvor — termín 4. 12. prešiel; čakáme Sunkost, sklenári |
 | 🧩 HUGSA (firemný agent) | `/projekt hugsa` | Luk premýšľa — moduly nestavať; otvorené otázky a)–c) |
-| 🧵 Skredderstuen | `/projekt skredderstuen` | Luk zmeria dutinku cievky a čelo stola (Gmail + Monikin agent ✅ 15. 12.) |
+| 🧵 Skredderstuen | `/projekt skredderstuen` | Luk zmeria dutinku cievky a čelo stola (Gmail preposielanie + filter proti spamu ✅ 15. 12.) |
 | 📚 Štúdium majetku | `/projekt majetok` | zapisovať oblasť + hodiny pri príjmoch; B2B zoznam sameie ⏸ |
 
 ## Spoločné — nedokončené
