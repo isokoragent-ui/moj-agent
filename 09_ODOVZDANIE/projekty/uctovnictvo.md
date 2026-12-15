@@ -13,8 +13,8 @@ AS je v MVA od 6. 11. 2026 (25 %, termín každé 2 mesiace). Výpisy AS jan–n
 
 ## Nedokončené — pokračovať tu
 0n. 🏠 **Nájom február 2027 — faktúra 184820067 CHYBNÁ** (prišla 14. 12., 15 375 kr, splatná 1. 2. 2027): rovnaká chyba ako január #7 (riadok „Husleie Næring 3 750“ navyše, chýba zľava). **Netlačiť, neevidovať, neplatiť** → Luk reklamuje (koncept agent pripraví po „áno“). Opravená januárová stále neprišla.
-0p. 📦 **PostNord balík** čaká na ESSO Vegårshei — vyzdvihnúť **do 20. 12.** (kód v e-maile).
-0s. ✍️ **Signant / účtovník** — podpísané „Bank og autobankavtale“ stiahnuť a uložiť **do 13. 1. 2027** (odkaz v e-maile).
+0p. 📦 **PostNord balík** čaká na ESSO Vegårshei — vyzdvihnúť **do 20. 12.** (kód v e-maile). 📅 v kalendári.
+0s. ✍️ **Signant / účtovník** — podpísané „Bank og autobankavtale“ stiahnuť a uložiť **do 13. 1. 2027** (odkaz v e-maile). 📅 v kalendári.
 0. 🧾 **EHF od 1. 1. 2027** (Luk 10. 12.): bokføringspliktig firma musí posielať e-faktúru (EHF/Peppol) firmám, ktoré sú v registri ELMA (kommune, Esso, väčšie firmy) — PDF e-mailom tam už nestačí. Výnimka: obrat < 50 000 kr/rok (platí len ak systém EHF nevie). Prijímať povinne až od 2030. Náš `faktura.py` robí len PDF → **treba fakturačný systém s EHF** (Fiken, Tripletex, Conta…). Najprv zistiť, aký systém používa účtovníčka → potom faktúry AS (od č. 23) vystavovať tam; `faktura.py` ostáva pre zákazníkov mimo ELMA. Overiť aj živnosť (obrat, B2B zákazníci). Zdroj: skatteetaten.no „Plikt til å sende e-faktura fra 1. januar 2027“.
 1. 📊 **Rozvaha AS** (`python3 _nastroje/rozvaha.py [dátum]` → `02_PRACA/agenda_as/reporty/ROZVAHA.md`): Luk pošle **ročnú závierku 2025** (aspoň akciový kapitál) → doplniť otváraciu súvahu v `02_PRACA/agenda_as/rozvaha.json`. Inventúra zásob k 31. 12. Pri každom doklade/výpise prepočítať.
 2. 💰 **Platby a faktúry:** F21 Esso 400 kr — zaplatí neskôr (Luk hovoril 2. 12.) · F22 Vidas 5 200 — Luk má v prehľade · **pripomienky nepripravovať** (Luk 2. 12.). F20 kommune: meno objednávateľa + EHF otvorené.
@@ -30,6 +30,7 @@ AS je v MVA od 6. 11. 2026 (25 %, termín každé 2 mesiace). Výpisy AS jan–n
 11. 🗓 **~8. 1. 2027 spýtať sa Luka**, či párovanie PostNord spraviť naplánovanou úlohou (ak dovtedy pôjde čisto).
 
 ## Pozor (čo by ďalšieho vypálilo)
+- **Triedič pošty beží denne 8:46** (naplánovaná úloha, od 15. 12.): súhrn pošty do mobilu + termíny sám zapisuje do Google Kalendára. Nemaže ani neštítkuje — to robí okno po „áno“. Pravidlá sú v texte úlohy (nevidí repozitár) → `04_RUTINY/AUDIT_AUTOMATIZACII.md`.
 - Gmail: vlákno, ktoré Gmail medzitým označil ako spam, sa nedá presunúť do koša (`trash_thread` → „can't use spam threads“) — nechať, zmizne samo.
 - Prílohy z Gmailu sa dajú stiahnuť (`download_gmail_attachment`) → faktúry čítať z PDF (`pdftotext -layout`).
 - **Dve firmy — nemiešať (KÓD #25):** živnosť = `--firma zivnost` (ORG.NR. 912689441, účet 2938 13 10130), bez prepínača = AS. Nejasné → „živnosť, alebo AS?“. Faktúra živnosti pre AS = príjem v živnosti **aj** výdavok v AS.
