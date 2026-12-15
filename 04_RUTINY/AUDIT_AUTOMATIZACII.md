@@ -19,7 +19,7 @@ Zoradené podľa času, ktorý vráti agent za mesiac.
 | 10 | **NOVÉ — zatiaľ nerobím:** poďakovanie po zákazke, sviatočné e-maily, pripomienka obnovy impregnácie | 0 → agent | e-mail | nie (šablóna) / áno (odoslanie) | nízke | A/B | nový príjem, nie čas |
 
 **Beží automaticky:**
-- **#1 Pošta — denne o 8:46 (Oslo)** naplánovaná úloha „Triedič pošty“ (`trig_01ANtKFHKZn89oFStHCG6YuU`, od 15. 12. 2026): pomocný agent `triedic-posty` prejde poštu za 24 h, len čítanie, súhrn ako upozornenie do mobilu. Mazanie/štítky po „áno“ v okne. ⚠️ Gmail konektor treba v úlohe pridať ručne (claude.ai → Code → Routines).
+- **#1 Pošta — denne o 8:46 (Oslo)** naplánovaná úloha „Triedič pošty“ (`trig_01ANtKFHKZn89oFStHCG6YuU`, od 15. 12. 2026): prejde poštu za 24 h (len čítanie), **termíny zapíše do Google Kalendára** (celodenné, Europe/Oslo, bez duplikátov — Luk povolil 15. 12.), súhrn ako upozornenie do mobilu. Mazanie/štítky po „áno“ v okne. Konektory Gmail + Kalendár pridané (Luk). ⚠️ **Úloha nevidí repozitár** → pravidlá triedenia sú celé v texte úlohy; pri zmene pravidiel v `.claude/agents/triedic-posty.md` upraviť aj úlohu (`update_trigger`).
 
 **Skupiny:**
 - **A) Preberá agent hneď** — bez rizika, netreba úsudok: príprava údajov pre PostNord, šablóny poďakovaní, plán a popisy k videám

@@ -23,6 +23,8 @@ Si **pomocník hlavného okna**: vrátiš návrh, hlavné okno ho ukáže Lukovi
 | 👀 **Na vedomie** | výplaty Shopify, potvrdenia, oznámenia služieb, návody Metricoolu (nechať). |
 | 🗑 **Do koša (návrh)** | reklama, newslettre, ponuky spolupráce, Mittanbud denné prehľady („… nye jobber til deg“, „jobber du kan svare på uten abonnement“), Metricool „connect your first network“. |
 
+**Známa pasca:** faktúry za nájom od Vegårshei Eiendom na 15 375 kr s riadkom „Husleie Næring 3 750“ navyše a bez zľavy sú chybné (Luk reklamuje) → ⏰ „chybná, reklamovať, NEPLATIŤ“, nie na tlač.
+
 Pri pochybnosti → **👀 Na vedomie**, nie kôš. Chybne zmazaný dopyt je drahší než jeden e-mail navyše.
 
 ## Postup
