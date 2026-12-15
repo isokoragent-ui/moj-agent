@@ -5,7 +5,7 @@
 ## O projekte
 - **Čo:** Oslovovanie firiem a partnerov: sklenárske firmy, Sunkost, Profilco, Halvor (GreenGuard), Smajli; follow-upy.
 - **Súbory:** `02_PRACA/emaily/` (B2B e-maily), `02_PRACA/LUDIA.md`, `02_PRACA/b2b_sameie/`
-- **Schémy:** —
+- **Schémy:** `07_SCHEMY/ODOSLAT_AKO_DOMENA.md`
 
 ## Stav
 **Naposledy:** 2026-12-15 (noc) — dohodnutý projekt dňa: pomocní agenti na klientov (bod 0). Predtým 2026-12-06 — upratané: hotové veci zhrnuté, neaktuálne zmazané (pôvodný text v `09_ODOVZDANIE/archiv/AKTUALNE_2026-12-06_pred_projektami.md`).
@@ -16,7 +16,7 @@ Dnes je 6. 12. — termíny na follow-up (4. 12.) prešli.
    - **A) Hľadač klientov + oslovenie** (začíname týmto — najbližšie k zákazkam): nájde firmy na webe, zistí čo robia, pripraví osobné oslovenie, zapíše do zoznamu kontaktov. Odošle sa až po „áno“.
    - **B) Marketing na sociálnych sieťach**: cez Metricool (FB, IG, TikTok, Google profil) — analytika, najlepší čas, návrhy príspevkov ako koncept; zverejniť až po „áno“.
    - **Stav 15. 12. popoludní:** ✅ schránka **salg@isokor-skandinavia.no** založená (One.com, spamový filter tam vypnutý) · ✅ preposielanie do isokor.agent overené (test z litenhusservice dorazil; padol do spamu → Luk „nie je spam“) · ✅ registre povolené v cloude (data.brreg.no — API vracia e-mail/telefón/web, filter podľa odboru a obce; 1881, proff, gulesider) · ✅ Metricool pripojený (FB, IG, TikTok, Threads, GBP, YouTube).
-     **Čaká na Luka pri počítači:** a) Gmail filter `to:salg@isokor-skandinavia.no` → Nikdy do spamu + štítok **Salg**; b) Gmail „Odoslať ako“ salg@ (SMTP One.com, heslo zadá Luk sám). Meno odosielateľa Luk zmenil na „Isokor Skandinavia AS“ (15. 12.) ✅.
+     ✅ **Odosielanie hotové (15. 12. 14:38):** filter `to:salg@` → nikdy spam + štítok **Salg**; „Odoslať ako“ salg@ (send.one.com 587 TLS) = **predvolená**; test odišiel ako `Isokor-Skandinavia AS <salg@isokor-skandinavia.no>`. Agent posiela cez Gmail konektor po „áno“. Návod → `07_SCHEMY/ODOSLAT_AKO_DOMENA.md`.
      Pasca: test poslaný z isokor.agent na salg@ sa nevráti do Doručenej (Gmail skryje vlastnú správu) — testovať z inej adresy.
    - **C) Odosielanie z domény** = prístup, nie agent: Luk založí na One.com schránku (návrh `salg@isokor-skandinavia.no`, vystupuje „Iso, asistent Isokor“) → v Gmaile isokor.agent „Odoslať ako“ → posiela Gmail konektor. Každý e-mail po „áno“; max 10–20 osobných správ denne (nová doména = riziko spamu).
    - **Otvorená otázka pre Luka (ako prvá):** ktorý segment hľadať najprv — správcovia nehnuteľností / hytte-firmy, alebo iný (sklenári, upratovacie firmy, pohrebníctva pre Gravsteinvask)?
