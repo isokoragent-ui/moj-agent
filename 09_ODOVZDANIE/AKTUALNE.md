@@ -2,7 +2,7 @@
 
 *Krátky prehľad. Detail každého projektu je v `09_ODOVZDANIE/projekty/<projekt>.md`. Na začiatku okna Luk povie, čoho sa týka (alebo `/projekt <názov>`) → agent načíta len ten súbor. `/odovzdaj` zapíše detail do projektu a sem len jeden riadok.*
 
-**Naposledy:** 2026-12-15 (utorok), okno „Domény, Gmail, staré PR, triedič pošty, Pre Isa“ → popoludní pošta upratená, spor o nájom odložený, zajtra projekt dňa pomocní agenti (B2B).
+**Naposledy:** 2026-12-15 (utorok) 14:45, okno „B2B pomocní agenti“ → schránka salg@ hotová, návod pre Monikinho agenta.
 
 ## Projekty
 | Projekt | Otvor | Stav / najbližší krok |
@@ -11,7 +11,7 @@
 | 📣 Marketing | `/projekt marketing` | Ukens produkt č. 2 **Fett- og flekkfjerner 13.–18. 12. naplánovaný** (zľava, video na produkte, Metricool ne–pi); Luk zadá e-mail na ne 9:30, št 17. 12. anketa; video v galérii na 2. miesto čaká „áno“; ⏸ organický dosah |
 | 🧾 Účtovníctvo (AS + živnosť) | `/projekt uctovnictvo` | spor o nájom Vegårshei ⏸ po Novom roku (3. reklamácia; jan. faktúra splatná 1. 1.) · 10. 12. #1050 a #1051 spárované; **Entelios 5 671 splatná 21. 12.**; 15 dokladov Na tlač; pošta upratená (15. 12.: ďalších 6 do koša; nájom dec. zaplatený, PayPal OK); rozvaha čaká na závierku 2025 |
 | 🏡 Hytteservice | `/projekt hytteservice` | beží od 29. 10.; overiť ceny vzhľadom na MVA; Luk rozdistribuuje reklamu |
-| 🤝 Obchod B2B | `/projekt b2b` | **16. 12. projekt dňa: pomocní agenti — hľadač klientov + oslovenie, marketing sociálne siete, odosielanie z doménovej schránky (bod 0)** · follow-up Fermin (Profilco) a Halvor — termín 4. 12. prešiel; čakáme Sunkost, sklenári |
+| 🤝 Obchod B2B | `/projekt b2b` | 15. 12.: **salg@isokor-skandinavia.no hotová** (prijíma aj odosiela cez Gmail, štítok Salg) · registre firiem povolené · ďalej: Luk vyberie segment → hľadač klientov; follow-up Fermin a Halvor |
 | 🧩 HUGSA (firemný agent) | `/projekt hugsa` | Luk premýšľa — moduly nestavať; otvorené otázky a)–c) |
 | 🧵 Skredderstuen | `/projekt skredderstuen` | Luk zmeria dutinku cievky a čelo stola (Gmail preposielanie + filter proti spamu ✅ 15. 12.) |
 | 📚 Štúdium majetku | `/projekt majetok` | zapisovať oblasť + hodiny pri príjmoch; B2B zoznam sameie ⏸ |
@@ -24,7 +24,7 @@
 - **Most chat → Iso (15. 12.):** v chate claude.ai „pre Isa: …“ → bod v dokumente „Pre Isa“ → okno ho pri štarte a `/rano` zaradí do pamäte (`07_SCHEMY/PRE_ISA.md`). Test OK.
 - **Autopilot krok 1 (15. 12.):** naplánovaná úloha „Triedič pošty“ denne 8:46 Oslo — číta poštu, termíny zapíše do Google Kalendára, súhrn do mobilu; nič nemaže. Pomocný agent v oknách: `triedic-posty` („uprac poštu“). Pri zmene pravidiel upraviť aj úlohu.
 - **Staré PR upratané (15. 12.):** 13 nezlúčených PR (#4–#54) prenesených do `main` v #270 a zatvorených; návrhové videá z #47 (~400 MB) ostali vo vetve `ccr-59849eec-ocwgzz`. Staré okná vľavo sa dajú mazať — pamäť je v repozitári.
-- Shopify Súbory (stagedUploadsCreate → curl POST → fileCreate) fungujú. `cdn.shopify.com`, živý web, lovdata.no, arbeidstilsynet.no, isokor.sk, brreg.no sú z cloudu blokované (proxy 403).
+- Shopify Súbory (stagedUploadsCreate → curl POST → fileCreate) fungujú. `cdn.shopify.com`, živý web, lovdata.no, arbeidstilsynet.no, isokor.sk, brreg.no (web) sú z cloudu blokované (proxy 403); **povolené 15. 12.: data.brreg.no (API), 1881.no, proff.no, gulesider.no**.
 - Gmail: prílohy sa od 10. 12. dajú stiahnuť (`download_gmail_attachment`). Mazanie pošty len po „áno“; dopyty klientov nemazať.
 - Kalendár je v UTC; udalosti zadávať s pásmom Europe/Oslo.
 - `shop.com`, `cloudflare-dns.com` z cloudu blokované; DNS čítať cez hlavičky e-mailu (Gmail RAW).

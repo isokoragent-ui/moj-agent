@@ -8,8 +8,7 @@
 - **Schémy:** `07_SCHEMY/ODOSLAT_AKO_DOMENA.md`
 
 ## Stav
-**Naposledy:** 2026-12-15 (noc) — dohodnutý projekt dňa: pomocní agenti na klientov (bod 0). Predtým 2026-12-06 — upratané: hotové veci zhrnuté, neaktuálne zmazané (pôvodný text v `09_ODOVZDANIE/archiv/AKTUALNE_2026-12-06_pred_projektami.md`).
-Dnes je 6. 12. — termíny na follow-up (4. 12.) prešli.
+**Naposledy:** 2026-12-15 14:45, okno „B2B pomocní agenti“ — bod C hotový: schránka **salg@isokor-skandinavia.no** prijíma (preposielanie → isokor.agent, štítok Salg) aj odosiela (Gmail „Odoslať ako“, predvolená, overené u príjemcu: Doručené, bez „cez gmail.com“). Registre firiem (brreg API, 1881, proff, gulesider) povolené v cloude. Segment pre hľadača klientov Luk vyberie neskôr. Pripravený návod pre Monikinho agenta (4 schránky → strihy.agent).
 
 ## Nedokončené — pokračovať tu
 0. 🤖 **PROJEKT DŇA 16. 12. — pomocní agenti na získavanie klientov** (Luk 15. 12. v noci: „postavíme, otestujeme, potom roztiahneme aj do Monikinho agenta na ponuku strihov pre krajčírstva“).
@@ -19,6 +18,7 @@ Dnes je 6. 12. — termíny na follow-up (4. 12.) prešli.
      ✅ **Odosielanie hotové (15. 12. 14:38):** filter `to:salg@` → nikdy spam + štítok **Salg**; „Odoslať ako“ salg@ (send.one.com 587 TLS) = **predvolená**; test odišiel ako `Isokor-Skandinavia AS <salg@isokor-skandinavia.no>`. Agent posiela cez Gmail konektor po „áno“. Návod → `07_SCHEMY/ODOSLAT_AKO_DOMENA.md`.
      Pasca: test poslaný z isokor.agent na salg@ sa nevráti do Doručenej (Gmail skryje vlastnú správu) — testovať z inej adresy.
    - **C) Odosielanie z domény** = prístup, nie agent: Luk založí na One.com schránku (návrh `salg@isokor-skandinavia.no`, vystupuje „Iso, asistent Isokor“) → v Gmaile isokor.agent „Odoslať ako“ → posiela Gmail konektor. Každý e-mail po „áno“; max 10–20 osobných správ denne (nová doména = riziko spamu).
+   - **Ďalej:** A) hľadač klientov — postaviť, keď Luk vyberie segment; B) marketing (Metricool) — týždenný prehľad + koncepty.
    - **Otvorená otázka pre Luka (ako prvá):** ktorý segment hľadať najprv — správcovia nehnuteľností / hytte-firmy, alebo iný (sklenári, upratovacie firmy, pohrebníctva pre Gravsteinvask)?
    - **Potom:** rovnaký vzor do Monikinho agenta (Skredderstuen — ponuka strihov krajčírstvam). Monikin agent je samostatný; prenášať len všeobecný vzor, nie Isokor údaje.
    - Pasca: weby firiem bývajú z cloudu blokované (proxy) → overiť hneď na začiatku, čo agent reálne prečíta; čo nie, dodá Luk.
@@ -30,6 +30,8 @@ Dnes je 6. 12. — termíny na follow-up (4. 12.) prešli.
 6. ✉️ **Smajli** (e-mail 29. 10.): odpoveď neznáma — Luk povie, či odpísal; inak follow-up.
 
 ## Pozor (čo by ďalšieho vypálilo)
+- **Oslovenia idú zo salg@** (predvolená v isokor.agent) — všetko, čo agent odošle z Gmailu, ide ako salg@. Každý e-mail po „áno“; prvé 2 týždne max 10–20 denne. Odpovede: `label:salg`. Návod a pasce → `07_SCHEMY/ODOSLAT_AKO_DOMENA.md`.
+- Cloud nemá prístup na IMAP/SMTP (len HTTPS) → schránky len cez Gmail, nikdy heslo do cloudu.
 - E-maily posiela Luk ručne, agent pripraví text (nikdy v Lukovom mene bez kontroly).
 - Weby firiem sú z cloudu často blokované → kontakty dodá Luk.
 
@@ -38,4 +40,4 @@ Dnes je 6. 12. — termíny na follow-up (4. 12.) prešli.
 - **Ekra & Voie (sklenári):** nová adresa post@ekraglass.no (stará post@ekra-voie.no nefunguje) — Luk vie.
 - **Okt–nov 2026:** oslovení Smajli, Profilco (Fermin), Halvor (GreenGuard), Sunkost; šablóna pre sklenárske firmy; zoznam 15 sklenárskych firiem.
 
-ĎALŠÍ KROK: navrhnúť follow-up Ferminovi a Halvorovi (termín 4. 12. prešiel).
+ĎALŠÍ KROK: Luk vyberie prvý segment → postaviť hľadača klientov (agent A) a pripraviť prvých 5 oslovení zo salg@ na schválenie; potom follow-up Fermin a Halvor.
