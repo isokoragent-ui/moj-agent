@@ -9,3 +9,7 @@
 ## 2026-11-25 — Janome Memory Craft 4800 (čistenie)
 - Fotky `01_originaly/fotky/2026-11-25_janome_mc4800_1…6` — celkový pohľad, chápač s prachom, otvorený kryt s chuchvalcami (3×), prach na kartóne.
 - Návrh reelu 9:16 bez hudby a textu: `02_vyber/2026-11-25_cistenie_janome_navrh1_9x16.mp4` (12 s), scenár `02_vyber/2026-11-25_reel_cistenie_scenar.json`.
+
+## 2026-12-16 — Husqvarna Viking Maud (1905–2005, mechanický)
+- Fotky `01_originaly/fotky/2026-12-16_husqvarna_maud_1…3` — bez krytov (zadný pohľad), s predným krytom, detail ihly a pätky.
+- Rieši sa: vycentrovanie ihly (rovný steh, šírka 0). Dlhá tyč hore v ramene = hlavný hriadeľ (nepovoľovať).
