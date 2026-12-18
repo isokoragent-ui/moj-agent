@@ -275,6 +275,30 @@
       "platba": "firemna_karta",
       "doklad": true,
       "zdroj": "faktura:PostNord-4347041"
+    },
+    {
+      "datum": "2026-12-16",
+      "typ": "prijem",
+      "suma": 248.0,
+      "mva": 25,
+      "kanal": "eshop",
+      "kto": "E-shop #1053",
+      "popis": "Shopify objednávka #1053 (16. 12. 21:27) — Isokor LMS rustfjerner 149 + doprava Standardlevering 99, doručenie Birkeland (Marcus Jansen). MVA 49,60 (v Shopify už vypočítaná). Platba Vipps/MobilePay — poplatok bude vo výplate Vipps.",
+      "platba": "vipps",
+      "doklad": true,
+      "zdroj": "shopify:#1053"
+    },
+    {
+      "datum": "2026-12-17",
+      "typ": "vydavok",
+      "suma": 77.0,
+      "mva": 25,
+      "kategoria": "doprava",
+      "kto": "PostNord",
+      "popis": "Zásielka 5 kg (Service Point, pakkeautomat KIWI Birkeland) — e-shop #1053, objednávka 1003884366, transakcia 4353869 (11:30), sendingsnr. 70581500534820837 — 61,60 + MVA 15,40. Karta AS (Visa). Kvittering prišla e-mailom (PDF).",
+      "platba": "firemna_karta",
+      "doklad": true,
+      "zdroj": "faktura:PostNord-4353869"
     }
   ]
 }

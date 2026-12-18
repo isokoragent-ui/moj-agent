@@ -1,36 +1,36 @@
-# Rozvaha k 15. 12. 2026
+# Rozvaha k 18. 12. 2026
 
-*Isokor - Skandinavia AS · súvaha (balanse) · vygenerované 15. 12. 2026 · sumy v NOK*
+*Isokor - Skandinavia AS · súvaha (balanse) · vygenerované 18. 12. 2026 · sumy v NOK*
 
 *Čo firma má (aktíva) a z čoho je to zaplatené (vlastné imanie + dlhy). Obe strany sa musia rovnať. Presnú ročnú súvahu robí účtovníčka — toto je priebežný stav z našich dát.*
 
 ## Aktíva — čo firma má
 
-| Aktíva *(Eiendeler)* | 15. 12. 2026 | 1. 1. 2026 |
+| Aktíva *(Eiendeler)* | 18. 12. 2026 | 1. 1. 2026 |
 |---|---:|---:|
 | Pohľadávky voči odberateľom *(Kundefordringer)* | 5 600 | 0 |
-| Peniaze na ceste (Shopify, Vipps) *(Andre fordringer)* | 2 409,07 | 0 |
+| Peniaze na ceste (Shopify, Vipps) *(Andre fordringer)* | 2 657,07 | 0 |
 | Pôžička Lukovi (akcionár) *(Lån til aksjonær)* | 12 000 | 0 |
 | Depozit za lokál Hovlandsveien 1 *(Depositum)* | 11 000 | 0 |
 | Banka (účet AS) *(Bankinnskudd)* | 15 644,85 | 38 719 |
-| **Aktíva spolu** | **46 653,92** | **38 719** |
+| **Aktíva spolu** | **46 901,92** | **38 719** |
 
 ## Pasíva — vlastné imanie a dlhy
 
-| Pasíva *(Egenkapital og gjeld)* | 15. 12. 2026 | 1. 1. 2026 |
+| Pasíva *(Egenkapital og gjeld)* | 18. 12. 2026 | 1. 1. 2026 |
 |---|---:|---:|
-| **Vlastné imanie spolu** *(Sum egenkapital)* | **35 672,43** | **38 719** |
-| Záväzky voči dodávateľom *(Leverandørgjeld)* | 8 140,76 | 0 |
-| MVA na odvod *(Skyldige offentlige avgifter)* | 1 369,80 | 0 |
+| **Vlastné imanie spolu** *(Sum egenkapital)* | **35 809,23** | **38 719** |
+| Záväzky voči dodávateľom *(Leverandørgjeld)* | 8 217,76 | 0 |
+| MVA na odvod *(Skyldige offentlige avgifter)* | 1 404 | 0 |
 | Dlh voči Lukovi (utlegg) *(Annen kortsiktig gjeld)* | 940 | 0 |
 | Dlh voči živnosti *(Annen kortsiktig gjeld)* | 530,93 | 0 |
-| **Krátkodobé dlhy spolu** *(Sum kortsiktig gjeld)* | **10 981,49** | **0** |
-| **Pasíva spolu** | **46 653,92** | **38 719** |
+| **Krátkodobé dlhy spolu** *(Sum kortsiktig gjeld)* | **11 092,69** | **0** |
+| **Pasíva spolu** | **46 901,92** | **38 719** |
 
 ## Čo z toho čítať
 
-- **Vlastné imanie 35 672,43** — toľko by firme zostalo, keby všetko predala za účtovnú hodnotu a zaplatila všetky dlhy.
-- **Peniaze + čo príde čoskoro 23 653,92 vs. krátkodobé dlhy 10 981,49** — pokryté ✅
+- **Vlastné imanie 35 809,23** — toľko by firme zostalo, keby všetko predala za účtovnú hodnotu a zaplatila všetky dlhy.
+- **Peniaze + čo príde čoskoro 23 901,92 vs. krátkodobé dlhy 11 092,69** — pokryté ✅
 - ⚠️ **Pôžička Lukovi 12 000** — v Nórsku sa pôžička akcionárovi zdaňuje ako dividenda; vrátiť do 31. 12. alebo prebrať s účtovníčkou.
 - Depozit 11 000 je záloha, nie náklad — peniaze sa vrátia pri skončení nájmu.
 
@@ -56,10 +56,11 @@
 | faktura:PostNord-4319494 | 10. 12. 2026 · PostNord | 77 |
 | faktura:PostNord-4322015 | 10. 12. 2026 · PostNord | 77 |
 | faktura:PostNord-4347041 | 15. 12. 2026 · PostNord | 77 |
+| faktura:PostNord-4353869 | 17. 12. 2026 · PostNord | 77 |
 
 ## Kontrola
 
-Vlastné imanie 1. 1. 2026 38 719 + výsledok od 1. 1. 2026 −3 046,57 = **35 672,43** · zo súvahy **35 672,43** → ✅ sedí
+Vlastné imanie 1. 1. 2026 38 719 + výsledok od 1. 1. 2026 −2 909,77 = **35 809,23** · zo súvahy **35 809,23** → ✅ sedí
 
 ## Treba riešiť
 
