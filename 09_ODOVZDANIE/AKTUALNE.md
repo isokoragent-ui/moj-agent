@@ -9,7 +9,7 @@
 |---|---|---|
 | 🛒 E-shop | `/projekt eshop` | 15. 12.: SW treimpregnering pridaný do kategórie Fasade/tak/belegningsstein/treverk · produktové karty 28/37 (zostáva FVE, SW, Wash-In, FVP); po Novom roku téma PO SVIATKOCH 2027; SEO krok 1 |
 | 📣 Marketing | `/projekt marketing` | Ukens produkt č. 2 **Fett- og flekkfjerner 13.–18. 12. naplánovaný** (zľava, video na produkte, Metricool ne–pi); Luk zadá e-mail na ne 9:30, št 17. 12. anketa; video v galérii na 2. miesto čaká „áno“; ⏸ organický dosah |
-| 🧾 Účtovníctvo (AS + živnosť) | `/projekt uctovnictvo` | spor o nájom Vegårshei ⏸ po Novom roku (3. reklamácia; jan. faktúra splatná 1. 1.) · 15. 12. #1052 ↔ PostNord 4347041 spárované; **Entelios 5 671 splatná 21. 12.**; 16 dokladov Na tlač; pošta upratená (15. 12.: ďalších 6 do koša; nájom dec. zaplatený, PayPal OK); rozvaha čaká na závierku 2025 |
+| 🧾 Účtovníctvo (AS + živnosť) | `/projekt uctovnictvo` | spor o nájom Vegårshei ⏸ po Novom roku (3. reklamácia; jan. faktúra splatná 1. 1.) · 18. 12. #1053 ↔ PostNord 4353869 spárované; **Entelios 5 671 splatná 21. 12.**; 17 dokladov Na tlač; pošta upratená (15. 12.: ďalších 6 do koša; nájom dec. zaplatený, PayPal OK); rozvaha čaká na závierku 2025 |
 | 🏡 Hytteservice | `/projekt hytteservice` | beží od 29. 10.; overiť ceny vzhľadom na MVA; Luk rozdistribuuje reklamu |
 | 🤝 Obchod B2B | `/projekt b2b` | 15. 12.: **salg@isokor-skandinavia.no hotová** (prijíma aj odosiela cez Gmail, štítok Salg) · registre firiem povolené · ďalej: Luk vyberie segment → hľadač klientov; follow-up Fermin a Halvor |
 | 🧩 HUGSA (firemný agent) | `/projekt hugsa` | Luk premýšľa — moduly nestavať; otvorené otázky a)–c) |

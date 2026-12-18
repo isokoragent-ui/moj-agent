@@ -1,7 +1,7 @@
 # POSTNORD KVITTERING → SHOPIFY OBJEDNÁVKA → AGENDA AS
 
 **Kedy sa použije:** v pošte je nový e-mail „Kvittering“ od noreply.no@postnord.no. Agent ho spáruje **sám, bez pýtania** (Luk 8. 12. 2026 → `08_ROZHODNUTIA/2026-12-08_postnord_parovanie_samo.md`). Spúšťa sa pri `/rano` a pri otvorení okna účtovníctva.
-**Naposledy prešla:** 2026-12-15 (#1052, transakcia 4347041)
+**Naposledy prešla:** 2026-12-18 (#1053, transakcia 4353869)
 
 ## Kroky
 1. Gmail: `from:noreply.no@postnord.no subject:Kvittering newer_than:7d` → každý `get_thread`. Z tela: dátum + čas (`Betalt tidspunkt`), `Transaksjons-ID`, `Ordrenummer`, adresát (meno, PSČ, mesto), suma bez MVA / MVA / s MVA, `Betalingsmåte`.
