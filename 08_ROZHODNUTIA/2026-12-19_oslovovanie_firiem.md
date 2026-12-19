@@ -17,6 +17,8 @@
 
 - **Podpis oslovení: Lukas Hric** (Luk 19. 12.) — je to jeho oslovenie, každú dávku schvaľuje pred odoslaním (nie agent v jeho mene bez kontroly).
 
+- **Zdroj adries (Luk 19. 12.):** okrem Brreg aj e-maily zverejnené na weboch firiem a v katalógoch, vrátane osobných pracovných (meno@firma.no). Ukladá sa zdroj (URL) a meno/rola. Súkromné schránky a hádané adresy nie.
+
 ## Prečo
 Hromadná rozosielka z novej domény = spam a zlá povesť domény. Malé osobné dávky + jedna pripomienka dávajú najviac odpovedí na e-mail. Archív chráni pred opakovaným otravovaním tých istých firiem.
 

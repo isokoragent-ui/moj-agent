@@ -12,7 +12,8 @@ NIČ NEODOSIELA. Dávka je len návrh pre Luka; odosiela hlavné okno cez
 Gmail (salg@) až po „áno“.
 
     python3 _nastroje/oslovovanie.py prehlad
-    python3 _nastroje/oslovovanie.py zber sklenarstva [--max 40] [--aj-enk]
+    python3 _nastroje/oslovovanie.py zber sklenarstva [--max 40] [--aj-bez-emailu] [--aj-enk]
+    python3 _nastroje/oslovovanie.py doplnit <orgnr> <email> [zdroj-URL] [--meno "Meno, rola"]
     python3 _nastroje/oslovovanie.py davka [--pocet 15] [--datum 2026-12-21]
     python3 _nastroje/oslovovanie.py odoslane <orgnr> [<orgnr> …] [--datum D]
     python3 _nastroje/oslovovanie.py odpoved <orgnr> zaujem|nezaujem|odhlaseny|bounce [poznámka]
@@ -38,7 +39,7 @@ NAST = PRIEC / "nastavenie.json"
 DAVKY = PRIEC / "davky"
 
 POLIA = ["orgnr", "navn", "forma", "kommune", "priorita", "epost", "telefon", "web",
-         "naeringskode", "aktivitet", "stav", "pridane", "e1", "e2", "odpoved", "poznamka"]
+         "naeringskode", "aktivitet", "stav", "pridane", "e1", "e2", "odpoved", "poznamka", "zdroj"]
 POLIA_ARCH = ["orgnr", "navn", "epost_domena", "odvetvie", "stav", "e1", "e2", "uzavrete"]
 UZAVRETE = {"bez_odpovede", "nezaujem", "odhlaseny", "bounce"}
 SUKROMNE = ("@gmail.", "@hotmail.", "@outlook.", "@live.", "@yahoo.", "@icloud.", "@online.no", "@me.com")
@@ -209,6 +210,7 @@ def zber(argv):
                 "naeringskode": e.get("naeringskode1", {}).get("kode", ""),
                 "aktivitet": " ".join(e.get("aktivitet", []))[:200],
                 "stav": "novy" if mail else "doplnit", "pridane": date.today().isoformat(),
+                "zdroj": "brreg" if mail else "",
             })
             org.add(e["organisasjonsnummer"])
             if d_mail:
@@ -264,7 +266,7 @@ def davka(argv):
         predmet = vypln(s.get(f"{typ}-predmet", ""), r)
         telo = vypln(s.get(typ, ""), r)
         out += [f"---", f"## {i}. [{o}] {r['navn']} · {r['kommune']} · {typ}",
-                f"Komu: {r['epost']}" + (" ⚠ osobná adresa" if osobna_adresa(r['epost']) else "") + f" · orgnr {r['orgnr']}" + (f" · web {r['web']}" if r['web'] else ""),
+                f"Komu: {r['epost']}" + (" (osobná pracovná adresa)" if osobna_adresa(r['epost']) else "") + f" · orgnr {r['orgnr']}" + (f" · web {r['web']}" if r['web'] else "") + (f" · zdroj {r.get('zdroj')}" if r.get('zdroj') else ""),
                 f"Predmet: {predmet}", "", telo, ""]
     f.write_text("\n".join(out), encoding="utf-8")
     e2 = sum(1 for v in vyber if v[2] == "E2")
@@ -286,9 +288,16 @@ def odoslane(argv):
 
 
 def doplnit(argv):
-    orgnr, mail = argv[0], argv[1].strip()
+    orgnr, mail = argv[0], argv[1].strip().lower()
+    if sukromny(mail):
+        sys.exit(f"{mail}: súkromná schránka (gmail, hotmail…) — nepridávam, § 15")
+    meno = argv[argv.index("--meno") + 1] if "--meno" in argv else ""
+    zdroj = next((a for a in argv[2:] if a.startswith("http")), "")
     o, riadky, r = najdi(orgnr)
     r["epost"] = mail
+    r["zdroj"] = zdroj or r.get("zdroj", "")
+    if meno:
+        r["poznamka"] = (r.get("poznamka", "") + f" kontakt: {meno}").strip()
     if r["stav"] == "doplnit":
         r["stav"] = "novy"
     zapis(o, riadky)

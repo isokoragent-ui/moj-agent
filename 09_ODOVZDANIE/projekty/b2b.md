@@ -18,7 +18,7 @@
    - **Čaká na Luka:** a) šablóny E1+E2: **sklenarstva ✅ 19. 12.** (podpis Lukas Hric, „naturlig“ len pri čistiacich); zostáva treningove_centra, upratovacie_firmy, airbnb_prenajom · b) termín štartu (agent odporúča po 4. 1. 2027 — sviatky).
    - **Doména overená 19. 12.:** DKIM ✅, DMARC ✅ (p=REJECT), **SPF ✅ zapnuté 19. 12. 19:31** (štandard One.com `include:_custspf.one.com ~all`, cez Aida) → **overené 19:53: spf=pass, dkim=pass, dmarc=pass** — doména pripravená. Detail → README „Doména“.
    - **Agent pred štartom:** hľadač doplní e-maily (`doplnit`), lebo Brreg ich má len ~15–20 %.
-   - Neoverené: výklad Forbrukertilsynet k osobným pracovným adresám (meno@firma.no) — web z cloudu blokovaný; zatiaľ prednostne post@/info@, osobné označené ⚠.
+   - **Zdroj adries (Luk 19. 12.):** aj osobné pracovné e-maily zverejnené na weboch firiem (so zdrojom URL + meno/rola). Weby firiem sú z cloudu blokované → hľadač ide cez WebSearch. Šablóna tréningových centier ⏸ neskôr (ktoré produkty „naturlig“, firemný cenník).
    - Starý zoznam 15 sklenárov (`02_PRACA/emaily/2026-11-23_sklenarske_firmy_ZOZNAM.md`) — firmy mimo kódu 43.340 doplniť do `odvetvia/sklenarstva` ručne (hľadač).
 0. 🤖 **PROJEKT DŇA 16. 12. — pomocní agenti na získavanie klientov** (Luk 15. 12. v noci: „postavíme, otestujeme, potom roztiahneme aj do Monikinho agenta na ponuku strihov pre krajčírstva“).
    - **A) Hľadač klientov + oslovenie** (začíname týmto — najbližšie k zákazkam): nájde firmy na webe, zistí čo robia, pripraví osobné oslovenie, zapíše do zoznamu kontaktov. Odošle sa až po „áno“.

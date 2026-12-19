@@ -39,7 +39,9 @@ Max **2 e-maily na firmu**. Žiadne tretie „naháňanie“.
 
 ## Pravidlá (právo + slušnosť)
 - **Len firmy (AS, ASA, ANS, DA, NUF, SA).** ENK (živnostník = fyzická osoba) a súkromné adresy (gmail, hotmail, online.no…) nástroj vynecháva: nórsky markedsføringsloven § 15 vyžaduje pre e-mailový marketing **fyzickým osobám** vopred súhlas.
-- Prednostne **všeobecné adresy** (post@, firmapost@, info@). Osobná pracovná adresa (meno@firma.no) je v dávke označená ⚠ — pri nej musí byť ponuka priamo k práci toho človeka. *⚠ Presný výklad Forbrukertilsynet k osobným pracovným adresám som z cloudu neoveril (web blokovaný) — overiť skôr, než zvýšime objem.*
+- **Zdroj e-mailov (Luk 19. 12.):** register Brreg + **adresy, ktoré firma sama zverejnila na webe / v katalógu** — aj osobné pracovné (meno@firma.no) majiteľa, vedúceho alebo človeka, ktorého sa ponuka týka. Ku každej doplnenej adrese sa ukladá **zdroj** (URL) a meno/rola v poznámke. Nehádať adresy (meno@domena bez zverejnenia), nepridávať súkromné schránky (gmail, hotmail, online.no…).
+- Pri osobnej pracovnej adrese písať oslovenie k práci toho človeka. *Výklad Forbrukertilsynet k osobným pracovným adresám agent neoveril (web z cloudu blokovaný) — rozhodol Luk.*
+- **Weby firiem sú z cloudu blokované** (proxy 403) → hľadač dopĺňa z výsledkov vyhľadávania (WebSearch), kde je e-mail jasne pri firme.
 - Každý e-mail: kto píše (firma, meno, telefón) + veta o odhlásení („svar «nei takk»“). Odhlásenie = archív hneď, navždy.
 - GDPR: oprávnený záujem (B2B ponuka relevantná k ich práci). V archíve ostáva len firma, doména a dátumy — celú adresu po uzavretí nedržíme.
 - **Nič neodchádza bez Lukovho „áno“** na konkrétnu dávku. Ceny v e-mailoch len schválené Lukom.
