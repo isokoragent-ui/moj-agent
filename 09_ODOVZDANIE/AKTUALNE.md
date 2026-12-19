@@ -11,7 +11,7 @@
 | 📣 Marketing | `/projekt marketing` | 18. 12.: **Metricool Starter cez web** (rozhodnuté, Luk kupuje; +značka Skredderstuen) · Ukens produkt č. 3 **Sofarens ne 20. 12.** — čaká Linino video (dnes) → pripraviť a naplánovať; č. 4 Antidugg 27. 12.; video v galérii na 2. miesto čaká „áno“; ⏸ organický dosah |
 | 🧾 Účtovníctvo (AS + živnosť) | `/projekt uctovnictvo` | spor o nájom Vegårshei ⏸ po Novom roku (3. reklamácia; jan. faktúra splatná 1. 1.) · 18. 12. #1053 ↔ PostNord 4353869 spárované; **Entelios 5 671 splatná 21. 12.**; 17 dokladov Na tlač; pošta upratená (15. 12.: ďalších 6 do koša; nájom dec. zaplatený, PayPal OK); rozvaha čaká na závierku 2025 |
 | 🏡 Hytteservice | `/projekt hytteservice` | beží od 29. 10.; overiť ceny vzhľadom na MVA; Luk rozdistribuuje reklamu |
-| 🤝 Obchod B2B | `/projekt b2b` | 19. 12.: **oslovovanie e-mailom postavené** (`02_PRACA/oslovovanie/`, odvetvia zvlášť, nástroj + hľadač klientov; 33 firiem s e-mailom, 164 na doplnenie) · čaká: Luk schváli šablóny + štart (návrh po 4. 1.); agent overí SPF/DKIM/DMARC · follow-up Fermin a Halvor |
+| 🤝 Obchod B2B | `/projekt b2b` | 19. 12.: **oslovovanie e-mailom postavené** (`02_PRACA/oslovovanie/`, odvetvia zvlášť, nástroj + hľadač klientov; 33 firiem s e-mailom, 164 na doplnenie) · čaká: Luk schváli šablóny + štart (návrh po 4. 1.); doména: DKIM+DMARC OK, **SPF chýba** (Luk pridá v One.com) · follow-up Fermin a Halvor |
 | 🧩 HUGSA (firemný agent) | `/projekt hugsa` | Luk premýšľa — moduly nestavať; otvorené otázky a)–c) |
 | 🧵 Skredderstuen | `/projekt skredderstuen` | Luk zmeria dutinku cievky a čelo stola (Gmail preposielanie + filter proti spamu ✅ 15. 12.) |
 | 📚 Štúdium majetku | `/projekt majetok` | zapisovať oblasť + hodiny pri príjmoch; B2B zoznam sameie ⏸ |

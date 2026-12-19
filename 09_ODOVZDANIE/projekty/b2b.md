@@ -16,7 +16,8 @@
 00. 📧 **OSLOVOVANIE E-MAILOM (Luk 19. 12.)** → `02_PRACA/oslovovanie/README.md` · `08_ROZHODNUTIA/2026-12-19_oslovovanie_firiem.md`
    - Odvetvia: sklenarstva · treningove_centra · upratovacie_firmy · airbnb_prenajom (zapnuté), spravcovia_nehnutelnosti (vypnuté). Stav: `python3 _nastroje/oslovovanie.py prehlad`.
    - **Čaká na Luka:** a) schváliť/opraviť šablóny E1+E2 (`odvetvia/*/SABLONA.md`) · b) termín štartu (agent odporúča po 4. 1. 2027 — sviatky).
-   - **Agent pred štartom:** overiť SPF/DKIM/DMARC pre salg@ (send.one.com) — bez toho spam; hľadač doplní e-maily (`doplnit`), lebo Brreg ich má len ~15–20 %.
+   - **Doména overená 19. 12.:** DKIM ✅, DMARC ✅ (p=REJECT), **SPF ❌ chýba** → Luk pridá v One.com TXT `v=spf1 include:_custspf.one.com ~all` (include overiť v One.com), potom agent overí `spf=pass`. Detail → README „Doména“.
+   - **Agent pred štartom:** hľadač doplní e-maily (`doplnit`), lebo Brreg ich má len ~15–20 %.
    - Neoverené: výklad Forbrukertilsynet k osobným pracovným adresám (meno@firma.no) — web z cloudu blokovaný; zatiaľ prednostne post@/info@, osobné označené ⚠.
    - Starý zoznam 15 sklenárov (`02_PRACA/emaily/2026-11-23_sklenarske_firmy_ZOZNAM.md`) — firmy mimo kódu 43.340 doplniť do `odvetvia/sklenarstva` ručne (hľadač).
 0. 🤖 **PROJEKT DŇA 16. 12. — pomocní agenti na získavanie klientov** (Luk 15. 12. v noci: „postavíme, otestujeme, potom roztiahneme aj do Monikinho agenta na ponuku strihov pre krajčírstva“).
@@ -49,4 +50,4 @@
 - **Ekra & Voie (sklenári):** nová adresa post@ekraglass.no (stará post@ekra-voie.no nefunguje) — Luk vie.
 - **Okt–nov 2026:** oslovení Smajli, Profilco (Fermin), Halvor (GreenGuard), Sunkost; šablóna pre sklenárske firmy; zoznam 15 sklenárskych firiem.
 
-ĎALŠÍ KROK: Luk schváli šablóny + termín štartu → agent overí SPF/DKIM/DMARC, hľadač doplní e-maily, prvá dávka 10 na schválenie; potom follow-up Fermin a Halvor.
+ĎALŠÍ KROK: Luk schváli šablóny + termín štartu + pridá SPF v One.com → agent overí spf=pass, hľadač doplní e-maily, prvá dávka 10 na schválenie; potom follow-up Fermin a Halvor.

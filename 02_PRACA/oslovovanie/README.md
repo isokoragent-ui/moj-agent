@@ -44,7 +44,20 @@ Max **2 e-maily na firmu**. Žiadne tretie „naháňanie“.
 - GDPR: oprávnený záujem (B2B ponuka relevantná k ich práci). V archíve ostáva len firma, doména a dátumy — celú adresu po uzavretí nedržíme.
 - **Nič neodchádza bez Lukovho „áno“** na konkrétnu dávku. Ceny v e-mailoch len schválené Lukom.
 
+## Doména isokor-skandinavia.no — overené 19. 12. 2026
+Z hlavičiek skutočných e-mailov odoslaných cez One.com (27. 10. a 23. 11., `Authentication-Results` od Gmailu aj One.com):
+
+| Kontrola | Výsledok | Čo to znamená |
+|---|---|---|
+| **DKIM** | ✅ pass (`rsa1`; `ed1` Gmail nečíta, nevadí) | One.com e-maily podpisuje za našu doménu |
+| **DMARC** | ✅ pass, politika **p=REJECT** | prísna — e-mail bez platného DKIM by príjemca odmietol; dnes prechádza vďaka DKIM |
+| **SPF** | ❌ **none** — doména nemá SPF záznam | Google pri < 5000 e-mailoch/deň chce SPF *alebo* DKIM → doručí sa; ale Microsoft 365 (veľa nórskych firiem) a spamové filtre chýbajúce SPF berú ako mínus |
+
+**Záver:** odosielať sa dá, ale pred štartom **doplniť SPF** (5 minút v One.com → DNS → TXT na koreni domény).
+Návrh záznamu: `v=spf1 include:_custspf.one.com ~all` — *include podľa pamäti agenta, overiť v One.com pomocníkovi / v ponuke DNS (One.com má aj hotovú šablónu SPF)*. `~all` (mäkké) zámerne, aby sa nepokazilo nič, čo posiela inou cestou (Shopify e-maily idú s vlastným podpisom).
+Po zmene: agent overí na ďalšom e-maile, že `spf=pass`.
+
 ## Čo treba ešte spraviť pred prvou dávkou
 1. Luk schváli/opraví šablóny (`odvetvia/*/SABLONA.md`) — teraz sú NÁVRH.
-2. Overiť doménu isokor-skandinavia.no (v marketingu visí „TXT/SPF koreňa domény na One.com“ — SPF zrejme chýba!): SPF, DKIM, DMARC pre odosielanie cez send.one.com (bez nich ide pošta do spamu). Test: e-mail zo salg@ na cudziu adresu → „Zobraziť originál“ → SPF/DKIM/DMARC = PASS.
+2. ~~Overiť doménu~~ ✅ 19. 12.: DKIM a DMARC OK, **SPF chýba** → Luk pridá TXT záznam v One.com (vyššie), agent overí `spf=pass`.
 3. Prvá dávka: ut 22. 12. alebo radšej po sviatkoch (Nóri sú 23. 12.–1. 1. preč → **odporúčam štart po 4. 1. 2027**).
