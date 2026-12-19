@@ -53,7 +53,7 @@ Z hlavičiek skutočných e-mailov odoslaných cez One.com (27. 10. a 23. 11., `
 | **DMARC** | ✅ pass, politika **p=REJECT** | prísna — e-mail bez platného DKIM by príjemca odmietol; dnes prechádza vďaka DKIM |
 | **SPF** | ❌ **none** — doména nemá SPF záznam | Google pri < 5000 e-mailoch/deň chce SPF *alebo* DKIM → doručí sa; ale Microsoft 365 (veľa nórskych firiem) a spamové filtre chýbajúce SPF berú ako mínus |
 
-**✅ 19. 12. 19:31 SPF zapnuté** (Luk cez Aida v One.com → štandardný záznam `v=spf1 include:_custspf.one.com ~all`; DMARC a google-site-verification nezmenené). Overiť `spf=pass` na novom e-maile cez One.com.
+**✅ 19. 12. 19:31 SPF zapnuté** (Luk cez Aida v One.com → štandardný záznam `v=spf1 include:_custspf.one.com ~all`; DMARC a google-site-verification nezmenené). **Overené 19. 12. 19:53:** test lukas@ → Gmail: `spf=pass`, `dkim=pass` (rsa2), `dmarc=pass`. Doména je pripravená.
 Shopify sa to netýka: posiela s envelope `maileriub.isokor-skandinavia.no` (vlastné SPF pass) + DKIM `iub` (overené na e-maile 19. 12.).
 
 **Pôvodný záver:** odosielať sa dá, ale pred štartom **doplniť SPF** (5 minút v One.com → DNS → TXT na koreni domény).
