@@ -1,0 +1,10 @@
+{
+  "odosielatel": "salg@isokor-skandinavia.no (Gmail isokor.agent → Odoslať ako, predvolená)",
+  "start_odosielania": "2026-12-21",
+  "zahrievanie_denne": [10, 15, 15, 20, 25, 30],
+  "_zahrievanie": "index = týždeň od štartu; po 6. týždni ostáva posledné číslo. Zvýšiť len ak bounce < 3 % a žiadna sťažnosť.",
+  "dni_odosielania": "po–pi, ráno 8–10 Oslo (najlepšie ut–št)",
+  "pripomienka_po_prac_dnoch": 4,
+  "bez_odpovede_po_prac_dnoch": 7,
+  "max_emailov_na_firmu": 2
+}

@@ -171,9 +171,13 @@ Terminál a zajtrajšok nesmú byť dva oddelené svety.
 - Nový projekt: agent navrhne, po „áno“ založí súbor + riadok v rozcestníku.
 - Pôvodný celý súbor pred rozdelením: `09_ODOVZDANIE/archiv/AKTUALNE_2026-12-06_pred_projektami.md`.
 - Prehľad na tlač: `09_ODOVZDANIE/Prehlad_projektov.pdf` — po zmene projektov vygenerovať znova `python3 09_ODOVZDANIE/dokument/projekty_pdf.py`. V projektoch držať „Hotové (súhrn)“ krátke, neaktuálne body mazať (Luk 6. 12.).
+### Metricool — len značka Isokor (Luk 2026-12-19, cez Pre Isa)
+- Jeden platený účet (5 značiek). Agent pracuje **len so značkou Isokor Skandinavia (id 7484747)**. Skredderstuen (id 9062304) = Monika a jej agent → otvárať či meniť len na Lukovu výslovnú požiadavku.
+- Pri zverejnení novej témy e-shopu overiť, že Metricool kód je v hlavičke (`theme.liquid`).
 ### Pomocní agenti (Luk 2026-12-15)
 - `.claude/agents/` — úzki pomocníci, ktorých hlavné okno volá na jednu úlohu; vracajú návrh, vykonáva hlavné okno po „áno“.
 - **`triedic-posty`** (len čítanie Gmailu): „uprac poštu“, „čo prišlo“, `/rano` → návrh: na tlač / dopyty / termíny / na vedomie / do koša. Mazanie a štítky robí hlavné okno až po „áno“.
+- **`hladac-klientov`** (2026-12-19): zber firiem podľa odvetvia (Brreg), doplnenie e-mailov, denná dávka → `02_PRACA/oslovovanie/`. Neodosiela; odosiela hlavné okno po „áno“ na dávku.
 - Ďalší kandidáti (zatiaľ nestavať): párovač dokladov PostNord/Entelios ↔ Shopify, kontrolór etikiet/SDS (CLP).
 ### Most chat Claude ↔ Iso (Luk 2026-12-15)
 - Chat (claude.ai) a okná Claude Code sa nevidia; spoločné majú dokumenty a artefakty.

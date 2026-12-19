@@ -28,3 +28,4 @@
 - 2026-12-10: Gmail konektor už vie stiahnuť prílohy (`download_gmail_attachment`, PDF → pdftotext) — faktúry dodávateľov sa dajú čítať priamo z PDF, nie len z tela e-mailu.
 - 2026-12-15 Gmail preposielanie: overiť Spam v cieľovej schránke; filter „nikdy do spamu“ podľa Komu (všeobecné, pre firemné preposielanie) → 07_SCHEMY/EMAIL_NEDORUCI_NA_GMAIL.md
 - 2026-12-15 · schéma · Firemná schránka u poskytovateľa → Gmail agenta: preposielanie + filter/štítok + „Odoslať ako“ (SMTP poskytovateľa, predvolená adresa, lebo konektor nevie zvoliť odosielateľa). Cloud nemá IMAP/SMTP. → `07_SCHEMY/ODOSLAT_AKO_DOMENA.md`
+- 2026-12-19 · nástroj · B2B oslovovanie po odvetviach: verejný register firiem (NACE kód) → zoznam per odvetvie → denná dávka so zahrievaním schránky → 1 pripomienka → archív „bez odpovede“ (nikdy dvakrát). Len právnické osoby (§ 15 / GDPR). → `_nastroje/oslovovanie.py`, `02_PRACA/oslovovanie/README.md`
