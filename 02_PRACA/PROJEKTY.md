@@ -64,7 +64,7 @@
 *Sú tu diery na trhu — treba na nich pracovať a rozširovať predaj a služby.*
 
 ## B2B — oslovovanie firiem e-mailom po odvetviach (od 2026-12-19)
-- **Stav:** 🟡 systém hotový (`02_PRACA/oslovovanie/`, `_nastroje/oslovovanie.py`, agent `hladac-klientov`) — čaká na schválenie šablón a štart odosielania (návrh po 4. 1. 2027).
+- **Stav:** 🟡 systém hotový (`02_PRACA/oslovovanie/`, `_nastroje/oslovovanie.py`, agent `hladac-klientov`) — doména ✅ (SPF zapnuté 19. 12.), šablóna sklenárstva ✅; čaká doplnenie e-mailov, ďalšie šablóny a štart (návrh po 4. 1. 2027).
 
 ## B2B — sameie a borettslag v Agderi (Isokor AS, od 2026-11-20)
 - **Čo:** ročné zmluvy na údržbu (fasády, hrdza, sklo, dlažba) pre sameie/borettslag a obce

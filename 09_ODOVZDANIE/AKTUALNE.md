@@ -2,7 +2,7 @@
 
 *Krátky prehľad. Detail každého projektu je v `09_ODOVZDANIE/projekty/<projekt>.md`. Na začiatku okna Luk povie, čoho sa týka (alebo `/projekt <názov>`) → agent načíta len ten súbor. `/odovzdaj` zapíše detail do projektu a sem len jeden riadok.*
 
-**Naposledy:** 2026-12-19 (sobota), okno „E-mail Sofarens – impregnácia“ → v nedeľnom e-maile doplnené Lotos Standard popri Wash-In.
+**Naposledy:** 2026-12-19 (sobota) večer, okno „B2B oslovovanie firiem“ → systém + doména hotové, pokračuje sa cez týždeň.
 
 ## Projekty
 | Projekt | Otvor | Stav / najbližší krok |
@@ -11,7 +11,7 @@
 | 📣 Marketing | `/projekt marketing` | 19. 12.: **Ukens produkt č. 3 Sofarens 20.–25. 12. naplánovaný** (e-mail ne 9:30 s Lotos Standard + Wash-In) · vyhodnotenie 26. 12.; č. 4 Antidugg 27. 12.; video v galérii na 2. miesto čaká „áno“; ⏸ organický dosah |
 | 🧾 Účtovníctvo (AS + živnosť) | `/projekt uctovnictvo` | spor o nájom Vegårshei ⏸ po Novom roku (3. reklamácia; jan. faktúra splatná 1. 1.) · 18. 12. #1053 ↔ PostNord 4353869 spárované; **Entelios 5 671 splatná 21. 12.**; 17 dokladov Na tlač; pošta upratená (15. 12.: ďalších 6 do koša; nájom dec. zaplatený, PayPal OK); rozvaha čaká na závierku 2025 |
 | 🏡 Hytteservice | `/projekt hytteservice` | beží od 29. 10.; overiť ceny vzhľadom na MVA; Luk rozdistribuuje reklamu |
-| 🤝 Obchod B2B | `/projekt b2b` | 19. 12.: **oslovovanie e-mailom postavené** (`02_PRACA/oslovovanie/`, odvetvia zvlášť, nástroj + hľadač klientov; 33 firiem s e-mailom, 164 na doplnenie) · čaká: Luk schváli šablóny + štart (návrh po 4. 1.); doména ✅ SPF+DKIM+DMARC pass (19. 12.) · follow-up Fermin a Halvor |
+| 🤝 Obchod B2B | `/projekt b2b` | 19. 12.: **oslovovanie e-mailom pripravené** (`02_PRACA/oslovovanie/`; doména ✅ SPF+DKIM+DMARC pass; šablóna sklenárstva ✅) · ďalej cez týždeň: hľadač doplní e-maily (164 firiem), schváliť šablóny upratovacie + Airbnb, štart po 4. 1. · follow-up Fermin a Halvor |
 | 🧩 HUGSA (firemný agent) | `/projekt hugsa` | Luk premýšľa — moduly nestavať; otvorené otázky a)–c) |
 | 🧵 Skredderstuen | `/projekt skredderstuen` | Luk zmeria dutinku cievky a čelo stola (Gmail preposielanie + filter proti spamu ✅ 15. 12.) |
 | 📚 Štúdium majetku | `/projekt majetok` | zapisovať oblasť + hodiny pri príjmoch; B2B zoznam sameie ⏸ |
