@@ -15,6 +15,8 @@
 - Krátky text bez príloh, 1 otázka, odhlásenie v každom e-maile. Odosiela sa zo salg@ cez Gmail **až po Lukovom „áno“ na dennú dávku**.
 - Žiadny platený nástroj, kým nejdeme nad ~50/deň.
 
+- **Podpis oslovení: Lukas Hric** (Luk 19. 12.) — je to jeho oslovenie, každú dávku schvaľuje pred odoslaním (nie agent v jeho mene bez kontroly).
+
 ## Prečo
 Hromadná rozosielka z novej domény = spam a zlá povesť domény. Malé osobné dávky + jedna pripomienka dávajú najviac odpovedí na e-mail. Archív chráni pred opakovaným otravovaním tých istých firiem.
 

@@ -1,6 +1,7 @@
-# Šablóna — sklenárstva · NÁVRH (čaká na Lukovo schválenie)
+# Šablóna — sklenárstva · ✅ SCHVÁLENÉ Lukom 19. 12. 2026
 Krátka verzia (do ~120 slov, bez príloh, 1 odkaz). Dlhá pôvodná verzia: `02_PRACA/emaily/2026-11-23_sklenarske_firmy_prve_oslovenie.md`.
-„Naturlig“ len pri Cleaner a Glosy (Polisher H225, LMS H314).
+„Naturlig“ len pri Cleaner a Glosy (Polisher H225, LMS H314) — preto čiarka pred „og en nanoimpregnering“.
+Podpis: Lukas Hric (Luk 19. 12.: jeho oslovenie, schvaľuje každú dávku). Provízia bez čísla — číslo až v rozhovore.
 
 ## E1-predmet
 Rengjøring og impregnering av glassrekkverk – samarbeid?
@@ -10,7 +11,7 @@ Hei,
 
 Jeg tar kontakt fordi {firma} jobber med glass og rekkverk i {kommune}-området.
 
-Vi i Isokor Skandinavia leverer naturlige rengjøringsmidler for glass og profiler (uten silikoner og sterk lukt) og nanoimpregnering som får glasset til å holde seg rent lenger. Vi utfører også rengjøring og impregnering som tjeneste.
+Vi i Isokor Skandinavia leverer naturlige rengjøringsmidler for glass og profiler (uten silikoner og sterk lukt), og en nanoimpregnering som får glasset til å holde seg rent lenger. Vi utfører også rengjøring og impregnering som tjeneste.
 
 To måter vi kan hjelpe dere på:
 1. Dere bruker produktene ved overlevering og service.
