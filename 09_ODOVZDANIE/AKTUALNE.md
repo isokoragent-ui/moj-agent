@@ -8,7 +8,7 @@
 | Projekt | Otvor | Stav / najbližší krok |
 |---|---|---|
 | 🛒 E-shop | `/projekt eshop` | 15. 12.: SW treimpregnering pridaný do kategórie Fasade/tak/belegningsstein/treverk · produktové karty 28/37 (zostáva FVE, SW, Wash-In, FVP); po Novom roku téma PO SVIATKOCH 2027; SEO krok 1 |
-| 📣 Marketing | `/projekt marketing` | 19. 12.: **Ukens produkt č. 3 Sofarens 20.–25. 12. naplánovaný** (e-mail ne 9:30 s Lotos Standard + Wash-In) · vyhodnotenie 26. 12.; č. 4 Antidugg 27. 12.; video v galérii na 2. miesto čaká „áno“; ⏸ organický dosah |
+| 📣 Marketing | `/projekt marketing` | 19. 12.: **Linin plán ukens produkt UKE 53 → 31 zaevidovaný** (`02_PRACA/ukens_produkt/PLAN_2027_LINA.md`) · č. 3 Sofarens 20.–25. 12. naplánovaný · **ne 27. 12. Lotos Standard** (Lina natáča do 23. 12.), 3. 1. Peisglassrens · Muggfjerner doplniť do 10. 1. |
 | 🧾 Účtovníctvo (AS + živnosť) | `/projekt uctovnictvo` | spor o nájom Vegårshei ⏸ po Novom roku (3. reklamácia; jan. faktúra splatná 1. 1.) · 18. 12. #1053 ↔ PostNord 4353869 spárované; **Entelios 5 671 splatná 21. 12.**; 17 dokladov Na tlač; pošta upratená (15. 12.: ďalších 6 do koša; nájom dec. zaplatený, PayPal OK); rozvaha čaká na závierku 2025 |
 | 🏡 Hytteservice | `/projekt hytteservice` | beží od 29. 10.; overiť ceny vzhľadom na MVA; Luk rozdistribuuje reklamu |
 | 🤝 Obchod B2B | `/projekt b2b` | 19. 12.: **oslovovanie e-mailom pripravené** (`02_PRACA/oslovovanie/`; doména ✅ SPF+DKIM+DMARC pass; šablóna sklenárstva ✅) · ďalej cez týždeň: hľadač doplní e-maily (164 firiem), schváliť šablóny upratovacie + Airbnb, štart po 4. 1. · follow-up Fermin a Halvor |
