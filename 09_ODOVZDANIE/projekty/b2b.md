@@ -4,13 +4,21 @@
 
 ## O projekte
 - **Čo:** Oslovovanie firiem a partnerov: sklenárske firmy, Sunkost, Profilco, Halvor (GreenGuard), Smajli; follow-upy.
-- **Súbory:** `02_PRACA/emaily/` (B2B e-maily), `02_PRACA/LUDIA.md`, `02_PRACA/b2b_sameie/`
+- **Súbory:** `02_PRACA/oslovovanie/` (**oslovovanie e-mailom po odvetviach** — README, zoznamy, dávky), `02_PRACA/emaily/` (B2B e-maily), `02_PRACA/LUDIA.md`, `02_PRACA/b2b_sameie/`
 - **Schémy:** `07_SCHEMY/ODOSLAT_AKO_DOMENA.md`
 
 ## Stav
-**Naposledy:** 2026-12-15 14:45, okno „B2B pomocní agenti“ — bod C hotový: schránka **salg@isokor-skandinavia.no** prijíma (preposielanie → isokor.agent, štítok Salg) aj odosiela (Gmail „Odoslať ako“, predvolená, overené u príjemcu: Doručené, bez „cez gmail.com“). Registre firiem (brreg API, 1881, proff, gulesider) povolené v cloude. Segment pre hľadača klientov Luk vyberie neskôr. Pripravený návod pre Monikinho agenta (4 schránky → strihy.agent).
+**Naposledy:** 2026-12-19 (so), okno „oslovovanie firiem“ — postavený systém oslovovania: zložka `02_PRACA/oslovovanie/` (každé odvetvie zvlášť), nástroj `_nastroje/oslovovanie.py`, pomocník `hladac-klientov`. Prvý zber z Brreg (Agder): 33 firiem s e-mailom, 164 čaká na doplnenie e-mailu. Šablóny = NÁVRH. Nič neodoslané.
+
+**Predtým:** 2026-12-15 14:45, okno „B2B pomocní agenti“ — bod C hotový: schránka **salg@isokor-skandinavia.no** prijíma (preposielanie → isokor.agent, štítok Salg) aj odosiela (Gmail „Odoslať ako“, predvolená, overené u príjemcu: Doručené, bez „cez gmail.com“). Registre firiem (brreg API, 1881, proff, gulesider) povolené v cloude. Segment pre hľadača klientov Luk vyberie neskôr. Pripravený návod pre Monikinho agenta (4 schránky → strihy.agent).
 
 ## Nedokončené — pokračovať tu
+00. 📧 **OSLOVOVANIE E-MAILOM (Luk 19. 12.)** → `02_PRACA/oslovovanie/README.md` · `08_ROZHODNUTIA/2026-12-19_oslovovanie_firiem.md`
+   - Odvetvia: sklenarstva · treningove_centra · upratovacie_firmy · airbnb_prenajom (zapnuté), spravcovia_nehnutelnosti (vypnuté). Stav: `python3 _nastroje/oslovovanie.py prehlad`.
+   - **Čaká na Luka:** a) schváliť/opraviť šablóny E1+E2 (`odvetvia/*/SABLONA.md`) · b) termín štartu (agent odporúča po 4. 1. 2027 — sviatky).
+   - **Agent pred štartom:** overiť SPF/DKIM/DMARC pre salg@ (send.one.com) — bez toho spam; hľadač doplní e-maily (`doplnit`), lebo Brreg ich má len ~15–20 %.
+   - Neoverené: výklad Forbrukertilsynet k osobným pracovným adresám (meno@firma.no) — web z cloudu blokovaný; zatiaľ prednostne post@/info@, osobné označené ⚠.
+   - Starý zoznam 15 sklenárov (`02_PRACA/emaily/2026-11-23_sklenarske_firmy_ZOZNAM.md`) — firmy mimo kódu 43.340 doplniť do `odvetvia/sklenarstva` ručne (hľadač).
 0. 🤖 **PROJEKT DŇA 16. 12. — pomocní agenti na získavanie klientov** (Luk 15. 12. v noci: „postavíme, otestujeme, potom roztiahneme aj do Monikinho agenta na ponuku strihov pre krajčírstva“).
    - **A) Hľadač klientov + oslovenie** (začíname týmto — najbližšie k zákazkam): nájde firmy na webe, zistí čo robia, pripraví osobné oslovenie, zapíše do zoznamu kontaktov. Odošle sa až po „áno“.
    - **B) Marketing na sociálnych sieťach**: cez Metricool (FB, IG, TikTok, Google profil) — analytika, najlepší čas, návrhy príspevkov ako koncept; zverejniť až po „áno“.
@@ -30,6 +38,7 @@
 6. ✉️ **Smajli** (e-mail 29. 10.): odpoveď neznáma — Luk povie, či odpísal; inak follow-up.
 
 ## Pozor (čo by ďalšieho vypálilo)
+- **Oslovovanie:** max 2 e-maily na firmu; kto sa neozve, ide do `ODOSLANE.csv` a už nikdy znova. Len firmy (nie ENK, nie gmail). Zahrievanie 10→30/deň po týždňoch.
 - **Oslovenia idú zo salg@** (predvolená v isokor.agent) — všetko, čo agent odošle z Gmailu, ide ako salg@. Každý e-mail po „áno“; prvé 2 týždne max 10–20 denne. Odpovede: `label:salg`. Návod a pasce → `07_SCHEMY/ODOSLAT_AKO_DOMENA.md`.
 - Cloud nemá prístup na IMAP/SMTP (len HTTPS) → schránky len cez Gmail, nikdy heslo do cloudu.
 - E-maily posiela Luk ručne, agent pripraví text (nikdy v Lukovom mene bez kontroly).
@@ -40,4 +49,4 @@
 - **Ekra & Voie (sklenári):** nová adresa post@ekraglass.no (stará post@ekra-voie.no nefunguje) — Luk vie.
 - **Okt–nov 2026:** oslovení Smajli, Profilco (Fermin), Halvor (GreenGuard), Sunkost; šablóna pre sklenárske firmy; zoznam 15 sklenárskych firiem.
 
-ĎALŠÍ KROK: Luk vyberie prvý segment → postaviť hľadača klientov (agent A) a pripraviť prvých 5 oslovení zo salg@ na schválenie; potom follow-up Fermin a Halvor.
+ĎALŠÍ KROK: Luk schváli šablóny + termín štartu → agent overí SPF/DKIM/DMARC, hľadač doplní e-maily, prvá dávka 10 na schválenie; potom follow-up Fermin a Halvor.
