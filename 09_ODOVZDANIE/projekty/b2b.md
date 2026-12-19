@@ -16,7 +16,7 @@
 00. 📧 **OSLOVOVANIE E-MAILOM (Luk 19. 12.)** → `02_PRACA/oslovovanie/README.md` · `08_ROZHODNUTIA/2026-12-19_oslovovanie_firiem.md`
    - Odvetvia: sklenarstva · treningove_centra · upratovacie_firmy · airbnb_prenajom (zapnuté), spravcovia_nehnutelnosti (vypnuté). Stav: `python3 _nastroje/oslovovanie.py prehlad`.
    - **Čaká na Luka:** a) schváliť/opraviť šablóny E1+E2 (`odvetvia/*/SABLONA.md`) · b) termín štartu (agent odporúča po 4. 1. 2027 — sviatky).
-   - **Doména overená 19. 12.:** DKIM ✅, DMARC ✅ (p=REJECT), **SPF ✅ zapnuté 19. 12. 19:31** (štandard One.com `include:_custspf.one.com ~all`, cez Aida) → zostáva overiť `spf=pass` na novom e-maile z One.com. Detail → README „Doména“.
+   - **Doména overená 19. 12.:** DKIM ✅, DMARC ✅ (p=REJECT), **SPF ✅ zapnuté 19. 12. 19:31** (štandard One.com `include:_custspf.one.com ~all`, cez Aida) → **overené 19:53: spf=pass, dkim=pass, dmarc=pass** — doména pripravená. Detail → README „Doména“.
    - **Agent pred štartom:** hľadač doplní e-maily (`doplnit`), lebo Brreg ich má len ~15–20 %.
    - Neoverené: výklad Forbrukertilsynet k osobným pracovným adresám (meno@firma.no) — web z cloudu blokovaný; zatiaľ prednostne post@/info@, osobné označené ⚠.
    - Starý zoznam 15 sklenárov (`02_PRACA/emaily/2026-11-23_sklenarske_firmy_ZOZNAM.md`) — firmy mimo kódu 43.340 doplniť do `odvetvia/sklenarstva` ručne (hľadač).
@@ -50,4 +50,4 @@
 - **Ekra & Voie (sklenári):** nová adresa post@ekraglass.no (stará post@ekra-voie.no nefunguje) — Luk vie.
 - **Okt–nov 2026:** oslovení Smajli, Profilco (Fermin), Halvor (GreenGuard), Sunkost; šablóna pre sklenárske firmy; zoznam 15 sklenárskych firiem.
 
-ĎALŠÍ KROK: Luk schváli šablóny + termín štartu → agent overí spf=pass na novom e-maile, hľadač doplní e-maily, prvá dávka 10 na schválenie; potom follow-up Fermin a Halvor.
+ĎALŠÍ KROK: Luk schváli šablóny + termín štartu → hľadač doplní e-maily, prvá dávka 10 na schválenie; potom follow-up Fermin a Halvor.
