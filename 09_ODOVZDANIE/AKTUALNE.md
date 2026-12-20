@@ -2,13 +2,13 @@
 
 *Krátky prehľad. Detail každého projektu je v `09_ODOVZDANIE/projekty/<projekt>.md`. Na začiatku okna Luk povie, čoho sa týka (alebo `/projekt <názov>`) → agent načíta len ten súbor. `/odovzdaj` zapíše detail do projektu a sem len jeden riadok.*
 
-**Naposledy:** 2026-12-20 (nedeľa) 11:20, okno „Plán ukens produkt + Metricool chyba“ (marketing).
+**Naposledy:** 2026-12-20 (nedeľa) 16:10, okno „Plán ukens produkt + Metricool + sponzorovanie“ (marketing).
 
 ## Projekty
 | Projekt | Otvor | Stav / najbližší krok |
 |---|---|---|
 | 🛒 E-shop | `/projekt eshop` | 15. 12.: SW treimpregnering pridaný do kategórie Fasade/tak/belegningsstein/treverk · produktové karty 28/37 (zostáva FVE, SW, Wash-In, FVP); po Novom roku téma PO SVIATKOCH 2027; SEO krok 1 |
-| 📣 Marketing | `/projekt marketing` | 20. 12.: Sofarens štart zverejnený (Threads opravené — limit 500 znakov) · **Linin plán UKE 53 → 31** (`02_PRACA/ukens_produkt/PLAN_2027_LINA.md`) · **ne 27. 12. Lotos Standard** (Lina natáča do 23. 12.) · Muggfjerner doplniť do 10. 1. · Baby Cleaner = Junior? |
+| 📣 Marketing | `/projekt marketing` | 20. 12.: Sofarens zverejnený všade (Threads opravené) · **sponzorovanie obrázka 50 kr/deň do pi 25. 12.** (v kontrole) · **po 21. 12. 19:00 sponzorovať aj video** · Linin plán UKE 53 → 31 (`02_PRACA/ukens_produkt/PLAN_2027_LINA.md`) · ne 27. 12. Lotos Standard (Lina natáča do 23. 12.) |
 | 🧾 Účtovníctvo (AS + živnosť) | `/projekt uctovnictvo` | spor o nájom Vegårshei ⏸ po Novom roku (3. reklamácia; jan. faktúra splatná 1. 1.) · 18. 12. #1053 ↔ PostNord 4353869 spárované; **Entelios 5 671 splatná 21. 12.**; 17 dokladov Na tlač; pošta upratená (15. 12.: ďalších 6 do koša; nájom dec. zaplatený, PayPal OK); rozvaha čaká na závierku 2025 |
 | 🏡 Hytteservice | `/projekt hytteservice` | beží od 29. 10.; overiť ceny vzhľadom na MVA; Luk rozdistribuuje reklamu |
 | 🤝 Obchod B2B | `/projekt b2b` | 19. 12.: **oslovovanie e-mailom pripravené** (`02_PRACA/oslovovanie/`; doména ✅ SPF+DKIM+DMARC pass; šablóna sklenárstva ✅) · ďalej cez týždeň: hľadač doplní e-maily (164 firiem), schváliť šablóny upratovacie + Airbnb, štart po 4. 1. · follow-up Fermin a Halvor |
