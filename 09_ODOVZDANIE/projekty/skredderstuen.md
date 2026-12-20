@@ -8,7 +8,7 @@
 - **Schémy:** `07_SCHEMY/UPRAVA_VIDEA.md`
 
 ## Stav
-**Naposledy:** 2026-12-15, okno „Gmail preposielanie strihy.agent“ — preposlaná pošta padala do Spamu; filter „nikdy do spamu“ pre 4 adresy, overené testom. ĎALŠÍ KROK: stojan na nite a čelá stola (bod 0ž).
+**Naposledy:** 2026-12-20 21:15, okno „Mazivá na servis šijačiek“ — vybrané mazivá: tuk Super Lube 21030 (TOOLS), olej Sipmed 15 (amatec.no); zapísané v Pozor. Luk ich kúpi sám. ĎALŠÍ KROK: stojan na nite a čelá stola (bod 0ž).
 
 ## Nedokončené — pokračovať tu
 0q. 🧠 **Monikin agent — pamäť a práca s informáciami** (15. 12.): Luk vloží blok z `02_PRACA/sijacie_stroje/PRE_MONIKIN_AGENTA_pamat_a_praca.md` → agent urobí inventúru a návrh novej štruktúry (rozcestník + projekty, hľadanie, príkazy), presun až po „áno“.
@@ -24,6 +24,7 @@
 - **Skredderstuen ≠ Isokor (KÓD #25):** iná firma (manželkina), nikdy nezverejňovať cez Isokor účty ani značku Isokor v Metricoole (vlastná značka Skredderstuen v Metricoole áno, od 18. 12.). Hudbu do videí nepočujem — úsek vyberám meraním (BPM, hlasitosť, štruktúra); prepis spevu nejde (modely Whisper/Vosk z cloudu blokované). Fotky z mobilu majú EXIF otočenie — `video_reel.py` ho rieši.
 
 ## Hotové (súhrn)
+- **20. 12.:** vybrané mazivá na servis (Super Lube 21030 z TOOLS, Sipmed 15 z amatec.no) → Pozor.
 - **15. 12. (obed):** zistené, že preposlaná pošta padala do Spamu → filter „nikdy do spamu“ pre 4 adresy v strihy.agent hotový, test z litenhusservice prišiel do Doručenej ✅.
 - **15. 12.:** Gmail strihnapostavu → strihy.agent preposiela; Monikin agent pripojený na Gmail — všetko funguje (Luk).
 - **One.com domény (14. 12.):** primárna doména balíka Entusiast je `skredderogbroderi.no` (nepoužíva sa); `skredderstuen.no` je pripojená. Primárnu sa prepnúť nedá — len kúpou nového balíka a presunom domén (aj `isokor-skandinavia.no` s e-shopom/DNS → riziko). Luk: **nechať tak, neriešiť.** `boligklargjoring.no` a `gravminnetjenester.no` Luk zrušil.
