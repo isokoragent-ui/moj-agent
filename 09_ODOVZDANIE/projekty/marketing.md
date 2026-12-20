@@ -8,7 +8,7 @@
 - **Schémy:** `07_SCHEMY/UKENS_PRODUKT.md`, `07_SCHEMY/NEDELNY_EMAIL.md`, `07_SCHEMY/PRISPEVOK_SOCIALNE_SIETE.md`, `07_SCHEMY/UPRAVA_VIDEA.md`, `07_SCHEMY/OVERENIE_DOMENY_EMAIL.md`
 
 ## Stav
-**Naposledy:** 2026-12-19 večer, okno „Plán ukens produkt“ — zaevidovaný Linin plán ukens produkt UKE 53 → UKE 31 (`02_PRACA/ukens_produkt/PLAN_2027_LINA.md`). Predtým: e-mail Sofarens (ne 20. 12. 9:30) s Lotos Standard + Wash-In.
+**Naposledy:** 2026-12-20 11:20, okno „Plán ukens produkt + Metricool chyba“ — Linin plán UKE 53 → 31 zaevidovaný (`02_PRACA/ukens_produkt/PLAN_2027_LINA.md`); štart Sofarens 20. 12. zverejnený všade (Threads po oprave dĺžky textu o 11:10), Threads 23. a 24. 12. preventívne skrátené.
 Beží **Ukens produkt č. 3 Sofarens** (20.–25. 12.) → https://claude.ai/artifact/1mMQBLFSVbjPXEEsNHmU42
 
 ## Nedokončené — pokračovať tu
@@ -42,4 +42,4 @@ Beží **Ukens produkt č. 3 Sofarens** (20.–25. 12.) → https://claude.ai/ar
 - **Okt–nov 2026:** Badepakken a Kjøkkenpakken (349 kr s dopravou) s grafikami, videami a príspevkami; LMS karusel; nedeľné nyhetsbrevy od 1. 11.; plagáty do obchodu (balíky 249 kr); Black Friday 15 % (27. 11.).
 - **1.–6. 12.:** systém **Ukens produkt** (šablóna grafík a Reelov, schéma), č. 1 Kjøleskapsrens naplánovaný a overený; video „Meld deg på nyhetsbrevet“ zverejnené; takkekort so zľavou TAKK10 hotová na tlač.
 
-ĎALŠÍ KROK: ne 20. 12. po 10:30 overiť zverejnenie Sofarens · do 23. 12. Linine video Lotos Standard → 24.–26. 12. pripraviť kampaň UKE 53 (zľava 199,20 kr SCHEDULED na ne 27. 12., príspevky, e-mail).
+ĎALŠÍ KROK: do 23. 12. Linine video Lotos Standard → 24.–26. 12. pripraviť kampaň UKE 53 (zľava 199,20 kr SCHEDULED na ne 27. 12., príspevky — Threads pod 500 znakov, e-mail); 26. 12. vyhodnotiť Sofarens; Luk: odpovedať, či Baby Cleaner = Junior.
