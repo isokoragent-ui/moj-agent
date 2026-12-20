@@ -2,7 +2,7 @@
 
 *Krátky prehľad. Detail každého projektu je v `09_ODOVZDANIE/projekty/<projekt>.md`. Na začiatku okna Luk povie, čoho sa týka (alebo `/projekt <názov>`) → agent načíta len ten súbor. `/odovzdaj` zapíše detail do projektu a sem len jeden riadok.*
 
-**Naposledy:** 2026-12-20 (nedeľa) 16:10, okno „Plán ukens produkt + Metricool + sponzorovanie“ (marketing).
+**Naposledy:** 2026-12-20 (nedeľa) 21:15, okno „Mazivá na servis šijačiek“ (skredderstuen).
 
 ## Projekty
 | Projekt | Otvor | Stav / najbližší krok |
@@ -13,7 +13,7 @@
 | 🏡 Hytteservice | `/projekt hytteservice` | beží od 29. 10.; overiť ceny vzhľadom na MVA; Luk rozdistribuuje reklamu |
 | 🤝 Obchod B2B | `/projekt b2b` | 19. 12.: **oslovovanie e-mailom pripravené** (`02_PRACA/oslovovanie/`; doména ✅ SPF+DKIM+DMARC pass; šablóna sklenárstva ✅) · ďalej cez týždeň: hľadač doplní e-maily (164 firiem), schváliť šablóny upratovacie + Airbnb, štart po 4. 1. · follow-up Fermin a Halvor |
 | 🧩 HUGSA (firemný agent) | `/projekt hugsa` | Luk premýšľa — moduly nestavať; otvorené otázky a)–c) |
-| 🧵 Skredderstuen | `/projekt skredderstuen` | Luk zmeria dutinku cievky a čelo stola (Gmail preposielanie + filter proti spamu ✅ 15. 12.) |
+| 🧵 Skredderstuen | `/projekt skredderstuen` | 20. 12.: mazivá vybrané (Super Lube 21030 z TOOLS, olej Sipmed 15 z amatec.no — Luk kúpi) · Luk zmeria dutinku cievky a čelo stola |
 | 📚 Štúdium majetku | `/projekt majetok` | zapisovať oblasť + hodiny pri príjmoch; B2B zoznam sameie ⏸ |
 
 ## Spoločné — nedokončené
