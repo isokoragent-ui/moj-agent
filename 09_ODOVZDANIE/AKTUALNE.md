@@ -2,7 +2,7 @@
 
 *Krátky prehľad. Detail každého projektu je v `09_ODOVZDANIE/projekty/<projekt>.md`. Na začiatku okna Luk povie, čoho sa týka (alebo `/projekt <názov>`) → agent načíta len ten súbor. `/odovzdaj` zapíše detail do projektu a sem len jeden riadok.*
 
-**Naposledy:** 2026-12-20 (nedeľa) 21:15, okno „Mazivá na servis šijačiek“ (skredderstuen).
+**Naposledy:** 2026-12-21 (pondelok), okno „Mazivá na servis šijačiek“ (skredderstuen).
 
 ## Projekty
 | Projekt | Otvor | Stav / najbližší krok |
