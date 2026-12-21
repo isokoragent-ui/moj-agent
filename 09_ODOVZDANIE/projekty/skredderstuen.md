@@ -8,7 +8,7 @@
 - **Schémy:** `07_SCHEMY/UPRAVA_VIDEA.md`
 
 ## Stav
-**Naposledy:** 2026-12-20 21:15, okno „Mazivá na servis šijačiek“ — vybrané mazivá: tuk Super Lube 21030 (TOOLS), olej Sipmed 15 (amatec.no); zapísané v Pozor. Luk ich kúpi sám. ĎALŠÍ KROK: stojan na nite a čelá stola (bod 0ž).
+**Naposledy:** 2026-12-21, okno „Mazivá na servis šijačiek“ — mazivá vybrané (tuk Super Lube 21030 z TOOLS, olej Sipmed 15 z amatec.no), Luk ich kúpi sám. Dopyt zákazníka (overlock) riešil Luk sám, v pamäti sa nevedie. ĎALŠÍ KROK: stojan na nite a čelá stola (bod 0ž).
 
 ## Nedokončené — pokračovať tu
 0q. 🧠 **Monikin agent — pamäť a práca s informáciami** (15. 12.): Luk vloží blok z `02_PRACA/sijacie_stroje/PRE_MONIKIN_AGENTA_pamat_a_praca.md` → agent urobí inventúru a návrh novej štruktúry (rozcestník + projekty, hľadanie, príkazy), presun až po „áno“.
@@ -17,7 +17,6 @@
 0š. 🧵 **Šijacie stroje / Skredderstuen** (okno Šijacie stroje) → `02_PRACA/sijacie_stroje/README.md`: Reel hotový a schválený → **manželka ho zverejní ručne** (video + popis zo `04_texty/`). Otvorené: b) logo/farby a názvy FB/IG profilov; c) ďalšie videá, keď Luk pošle fotky/videá z opráv (napr. jeden stroj pred/po, štvorec 1:1 do feedu); d) ak Luk pošle text piesne „En dråpe olje“ → verzia so spevom, „en dråpe olje“ na záber „Smører“.
 
 ## Pozor (čo by ďalšieho vypálilo)
-- **Dopyty na priemyselné stroje mimo Agderu (21. 12., Juki overlock, Oslo):** Luk nechodí (Oslo 350 km, tam a späť 700 km), diely na priemyselné stroje nedrží. Odporúča: servis **Amatec AS** (tel. 22 90 53 30), **Sømsenteret**, alebo miestneho mechanika so živnosťou cez krajčírstva v okolí; ideálne stáleho mechanika na pravidelnú údržbu. Krátka rada áno, telefonická konzultácia nie. Ak by predsa šiel: všetky náklady vrátane cesty.
 - **Mazivá na servis šijačiek (20. 12.):** olej = číry riedky olej na šijacie stroje (biely minerálny, ISO VG 10–22, bez kyselín; nie WD-40 ani „3 v 1“) len do mazacích otvorov a na hriadele. Tuk = len ozubené kolesá: **Super Lube 21030** (syntetický s PTFE, NLGI 2, bezpečný pre plasty; TOOLS Arendal/Kristiansand, Polyalkemi, Sikkerhetsekspert ~190–225 kr). **92003** je silikónový tuk na plasty a gumu — na kovové kolesá slabší. Husqvarna tuk do prevodov krovinoreza len na kovové kolesá. Neznáme lacné „PTFE-fett“ v litri (Ferber Painting) bez technického listu nebrať. **Luk rozhodol:** tuk Super Lube 21030 z TOOLS (len ten); silikónový prípadne z Jula; olej **Sipmed 15** z amatec.no (biely olej ISO VG 15).
 - **Preposlaná pošta padá v strihy.agent do Spamu (15. 12.):** preposielanie fungovalo, ale správy končili v Spame. Oprava: v strihy.agent filter `to:(strihnapostavu@gmail.com OR wykrojnamiare@gmail.com OR mittsymonster@gmail.com OR tilpassetsnitt@skredderstuen.no)` → „Nikdy neposielať do spamu“. Pri novej preposielanej adrese ju dopísať do filtra (Nastavenia → Filtre → upraviť). Filtre sa dajú robiť len na webe v počítači, nie v aplikácii. Test vždy z inej, tretej adresy.
 - **Pošta monika@skredderstuen.no:** DNS domény je na **Wixe** (nie One.com). 30. 10. pridaný SPF `v=spf1 include:_custspf.one.com ~all` → Gmail doručuje. DKIM chýba (voliteľné, selektory One.com `rsa1`, `ed1`) → `07_SCHEMY/EMAIL_NEDORUCI_NA_GMAIL.md`.
