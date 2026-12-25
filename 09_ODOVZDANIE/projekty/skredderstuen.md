@@ -11,7 +11,6 @@
 **Naposledy:** 2026-12-21, okno „Mazivá na servis šijačiek“ — mazivá vybrané (tuk Super Lube 21030 z TOOLS, olej Sipmed 15 z amatec.no), Luk ich kúpi sám. Dopyt zákazníka (overlock) riešil Luk sám, v pamäti sa nevedie. ĎALŠÍ KROK: stojan na nite a čelá stola (bod 0ž).
 
 ## Nedokončené — pokračovať tu
-0r. 🧵 **Etsy — strihy na mieru z fotky** (25. 12.): návrh v `02_PRACA/sijacie_stroje/ETSY_STRIHY_NA_MIERU.md`. **Stav:** fotku ukážkového odevu Monika má. Zadanie pre jej agenta: `PRE_MONIKIN_AGENTA_etsy.md` (Luk ho vloží), čakáme na výsledok kontroly obchodu, fotky a hodiny na strih. Strih robí Monika, agent len výpočty; odev pre zákazníčku sa nešije. Potom stav obchodu a cena. Zverejniť až po „áno“.
 0q. 🧠 **Monikin agent — pamäť a práca s informáciami** (15. 12.): Luk vloží blok z `02_PRACA/sijacie_stroje/PRE_MONIKIN_AGENTA_pamat_a_praca.md` → agent urobí inventúru a návrh novej štruktúry (rozcestník + projekty, hľadanie, príkazy), presun až po „áno“.
 0p. ✉️ **Pošta strihov — 4 kanály v strihy.agent** (z okna B2B 15. 12.): Luk vloží Monikinmu agentovi časť B z `02_PRACA/sijacie_stroje/PRE_MONIKIN_AGENTA_posta_strihy.md` → štítky + filtre, „Odoslať ako“ pre 4 adresy, test odpovedí (konektor nemá pole „Od“), triedič pošty. Odporúčané: DKIM + DMARC pre skredderstuen.no na Wixe.
 0ž. 🧵 **Skredderstuen – stojan na nite a čelá stola** (okno Zvuk/video): **Luk:** a) zmerať otvor dutinky cievky → vybrať kolík 6/7/8 mm, skúšobná tlač jedného kolíka; b) puzzle zámok OK, alebo pridať cvakací zúbok? → potom agent exportuje `*_puzzle` súbory na tlač (zatiaľ len vizuál); c) zmerať výšku čela (spodok lubu → spodok spodného hranola) a šírku hore/dole; d) „jeden rad držiakov“ = stĺpec dlaždíc (tak nakreslené) alebo stĺpec jednotlivých kolíkov? **Agent potom:** prekresliť čelá podľa rozmerov, zoznam materiálu.
@@ -26,6 +25,7 @@
 - **Skredderstuen ≠ Isokor (KÓD #25):** iná firma (manželkina), nikdy nezverejňovať cez Isokor účty ani značku Isokor v Metricoole (vlastná značka Skredderstuen v Metricoole áno, od 18. 12.). Hudbu do videí nepočujem — úsek vyberám meraním (BPM, hlasitosť, štruktúra); prepis spevu nejde (modely Whisper/Vosk z cloudu blokované). Fotky z mobilu majú EXIF otočenie — `video_reel.py` ho rieši.
 
 ## Hotové (súhrn)
+- **25. 12.:** Etsy strihy na mieru z fotky — Monikin agent podľa zadania `PRE_MONIKIN_AGENTA_etsy.md` fungoval, Luk: „dokončili sme to“. Podrobnosti (či je ponuka zverejnená, cena) sú u Monikinho agenta, tu neoverené. Podklady: `02_PRACA/sijacie_stroje/ETSY_STRIHY_NA_MIERU.md`. Pozor: Etsy zakazuje AI strihy a postupy.
 - **20. 12.:** vybrané mazivá na servis (Super Lube 21030 z TOOLS, Sipmed 15 z amatec.no) → Pozor.
 - **15. 12. (obed):** zistené, že preposlaná pošta padala do Spamu → filter „nikdy do spamu“ pre 4 adresy v strihy.agent hotový, test z litenhusservice prišiel do Doručenej ✅.
 - **15. 12.:** Gmail strihnapostavu → strihy.agent preposiela; Monikin agent pripojený na Gmail — všetko funguje (Luk).
