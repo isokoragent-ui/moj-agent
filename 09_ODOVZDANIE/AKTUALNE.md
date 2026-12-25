@@ -13,7 +13,7 @@
 | 🏡 Hytteservice | `/projekt hytteservice` | beží od 29. 10.; overiť ceny vzhľadom na MVA; Luk rozdistribuuje reklamu |
 | 🤝 Obchod B2B | `/projekt b2b` | 19. 12.: **oslovovanie e-mailom pripravené** (`02_PRACA/oslovovanie/`; doména ✅ SPF+DKIM+DMARC pass; šablóna sklenárstva ✅) · ďalej cez týždeň: hľadač doplní e-maily (164 firiem), schváliť šablóny upratovacie + Airbnb, štart po 4. 1. · follow-up Fermin a Halvor |
 | 🧩 HUGSA (firemný agent) | `/projekt hugsa` | Luk premýšľa — moduly nestavať; otvorené otázky a)–c) |
-| 🧵 Skredderstuen | `/projekt skredderstuen` | 25. 12.: **Etsy strihy na mieru** — návrh hotový, strih robí Monika; čaká fotka ukážkového odevu · 20. 12.: mazivá vybrané (Super Lube 21030 z TOOLS, olej Sipmed 15 z amatec.no — Luk kúpi) · Luk zmeria dutinku cievky a čelo stola |
+| 🧵 Skredderstuen | `/projekt skredderstuen` | 25. 12.: **Etsy strihy na mieru** — návrh hotový, Luk vloží zadanie Monikinmu agentovi (`PRE_MONIKIN_AGENTA_etsy.md`) · 20. 12.: mazivá vybrané (Super Lube 21030 z TOOLS, olej Sipmed 15 z amatec.no — Luk kúpi) · Luk zmeria dutinku cievky a čelo stola |
 | 📚 Štúdium majetku | `/projekt majetok` | zapisovať oblasť + hodiny pri príjmoch; B2B zoznam sameie ⏸ |
 
 ## Spoločné — nedokončené
