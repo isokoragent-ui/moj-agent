@@ -10,8 +10,9 @@
 | výkon | 8 kW tepla alebo ~1 kWe | ~2,5 kWe | ~8,5 kWe |
 
 ## Otvorené
-- Luk 27. 12.: má knihu na stavbu agregátu na drevoplyn (veľký, dá sa pripojiť aj na auto); **chce niečo menšie**. Agent navrhol: S, alebo na malú elektrinu splyňovač na drevené uhlie (skoro bez dechtu). Čaká: kúrenie alebo elektrina? + fotky strán s rozmermi z knihy na porovnanie.
-- Odporúčanie agenta: prvý postaviť M. Luk ešte nerozhodol; aj to, či S má kúriť, alebo robiť elektrinu.
+- **⏸ Zadanie na neskôr (Luk 27. 12. večer): spraviť novú dokumentáciu na MENŠÍ generátor na pohon malých benzínových motorov** ako energetickú rezervu. Dreva má Luk veľmi veľa → palivo je drevo. Kniha na veľký agregát je roky požičaná, nepočítať s ňou.
+  - Smer: vychádzať z veľkosti S (196 cm³, ~1 kWe); zvážiť aj dvojstupňovo: z dreva vypáliť uhlie → malý splyňovač na uhlie (takmer bez dechtu, no stratí sa veľká časť energie dreva; pri nadbytku dreva to nevadí).
+  - Pred návrhom zistiť: aký motor/centrálu má (cm³, otáčky).
 - Pred stavbou: DSB / brannvesen (výnimka pre domácu výrobu drevoplynu nenájdená), poisťovňa.
 - Pred rezaním porovnať trysky s originálom tabuliek SERI (Table 5-2) — weby FAO a SERI sú z cloudu blokované, čítané len výňatky z vyhľadávania.
 - Návrh prototypu, nič neodskúšané.
