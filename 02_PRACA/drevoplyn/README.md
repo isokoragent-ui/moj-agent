@@ -10,6 +10,7 @@
 | výkon | 8 kW tepla alebo ~1 kWe | ~2,5 kWe | ~8,5 kWe |
 
 ## Otvorené
+- Luk 27. 12.: má knihu na stavbu agregátu na drevoplyn (veľký, dá sa pripojiť aj na auto); **chce niečo menšie**. Agent navrhol: S, alebo na malú elektrinu splyňovač na drevené uhlie (skoro bez dechtu). Čaká: kúrenie alebo elektrina? + fotky strán s rozmermi z knihy na porovnanie.
 - Odporúčanie agenta: prvý postaviť M. Luk ešte nerozhodol; aj to, či S má kúriť, alebo robiť elektrinu.
 - Pred stavbou: DSB / brannvesen (výnimka pre domácu výrobu drevoplynu nenájdená), poisťovňa.
 - Pred rezaním porovnať trysky s originálom tabuliek SERI (Table 5-2) — weby FAO a SERI sú z cloudu blokované, čítané len výňatky z vyhľadávania.
