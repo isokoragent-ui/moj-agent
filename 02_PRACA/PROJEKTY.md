@@ -81,6 +81,3 @@
 - **Čo:** údržba nehnuteľností, opravy, manuálne práce
 - **Stav:** ✅ beží — prevažne robím pre a.s.
 - **Faktúry, agenda, raporty, rozpočet (od 11. 11. 2026):** 🟢 oddelene od AS — ORG.NR. 912689441 MVA, účet 2938 13 10130, faktúry od č. 530 (šablóna Lukas Hric Liten Husservice) → `02_PRACA/zivnost/README.md`
-
-## Teslova parná turbína (súkromný nápad, 27. 12. 2026)
-- **Stav:** ⏸ základný návrh hotový (veľkosť, účinnosť, 3D model); opravy z bezpečnostnej kontroly čakajú na Lukovo „áno“ → `02_PRACA/tesla_turbina/README.md`
