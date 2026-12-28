@@ -299,6 +299,30 @@
       "platba": "firemna_karta",
       "doklad": true,
       "zdroj": "faktura:PostNord-4353869"
+    },
+    {
+      "datum": "2026-12-26",
+      "typ": "prijem",
+      "suma": 448.0,
+      "mva": 25,
+      "kanal": "eshop",
+      "kto": "E-shop #1054",
+      "popis": "Shopify objednávka #1054 (26. 12. 21:10) — Isokor Polish for blanke overflater 349 + doprava Standardlevering 99, doručenie Fetsund (Erlend Espedal). MVA 89,60 (v Shopify už vypočítaná). Platba Vipps/MobilePay — poplatok bude vo výplate Vipps.",
+      "platba": "vipps",
+      "doklad": true,
+      "zdroj": "shopify:#1054"
+    },
+    {
+      "datum": "2026-12-28",
+      "typ": "vydavok",
+      "suma": 77.0,
+      "mva": 25,
+      "kategoria": "doprava",
+      "kto": "PostNord",
+      "popis": "Zásielka 5 kg (Service Point, pakkeautomat Fetsund stasjon) — e-shop #1054, objednávka 1003899229, transakcia 4368732 (10:25), sendingsnr. 70581500537873410 — 61,60 + MVA 15,40. Karta AS (Visa). Kvittering prišla e-mailom (PDF).",
+      "platba": "firemna_karta",
+      "doklad": true,
+      "zdroj": "faktura:PostNord-4368732"
     }
   ]
 }

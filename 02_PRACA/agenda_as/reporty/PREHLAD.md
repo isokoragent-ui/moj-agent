@@ -1,27 +1,27 @@
-# Priebežný prehľad od registrácie MVA k 18. 12. 2026
+# Priebežný prehľad od registrácie MVA k 28. 12. 2026
 
-*Isokor - Skandinavia AS · 6. 11. 2026 – 18. 12. 2026 · vygenerované 18. 12. 2026 · sumy v NOK*
+*Isokor - Skandinavia AS · 6. 11. 2026 – 28. 12. 2026 · vygenerované 28. 12. 2026 · sumy v NOK*
 
 ## Súhrn od začiatku
 
 | | Spolu |
 |---|---:|
-| Príjmy bez MVA | 16 527,56 |
-| Výdavky bez MVA | 12 299,92 |
-| **Výsledok** | **4 227,64** |
-| MVA vybraná (výstup) | 4 131,89 |
-| MVA zaplatená (vstup, odpočet) | 2 727,89 |
-| MVA na odvod | 1 404 |
-| Najazdené km | 536 |
+| Príjmy bez MVA | 16 885,96 |
+| Výdavky bez MVA | 12 361,52 |
+| **Výsledok** | **4 524,44** |
+| MVA vybraná (výstup) | 4 221,49 |
+| MVA zaplatená (vstup, odpočet) | 2 743,29 |
+| MVA na odvod | 1 478,20 |
+| Najazdené km | 802 |
 
-Priemer na mesiac (30 dní): výsledok **2 949,52** · cieľ 40 000–50 000.
+Priemer na mesiac (30 dní): výsledok **2 561** · cieľ 40 000–50 000.
 
 ## Príjmy podľa kanála
 
 | Kanál | Počet | S MVA | Bez MVA | MVA |
 |---|---:|---:|---:|---:|
 | Faktúry — počítajú sa z 02_PRACA/faktury, sem NEzapisovať | 2 | 14 750 | 11 800 | 2 950 |
-| E-shop isokor-skandinavia.no (Shopify) | 13 | 3 889,60 | 3 111,68 | 777,92 |
+| E-shop isokor-skandinavia.no (Shopify) | 14 | 4 337,60 | 3 470,08 | 867,52 |
 | Predaj v obchode Myra, Vegårshei | 1 | 2 019,85 | 1 615,88 | 403,97 |
 
 ## Príjmy podľa oblasti (zárobok na hodinu)
@@ -29,7 +29,7 @@ Priemer na mesiac (30 dní): výsledok **2 949,52** · cieľ 40 000–50 000.
 | Oblasť | Počet | Bez MVA | Hodiny | Kr/h | vs. hranica 1 119 |
 |---|---:|---:|---:|---:|---|
 | Výroba na zákazku (lavice, drevo) | 1 | 11 480 | 14,0 | 820 | ⚠️ pod |
-| bez oblasti | 14 | 4 727,56 | — | — |  |
+| bez oblasti | 15 | 5 085,96 | — | — |  |
 | Produkty Isokor (predaj) | 1 | 320 | — | — |  |
 
 *Kr/h = príjem bez MVA ÷ hodiny (práca + cesta, všetci ľudia), pred materiálom a nákladmi. Bez hodín sa nedá zrátať — doplň `hodiny` k príjmu alebo faktúre.*
@@ -40,7 +40,7 @@ Priemer na mesiac (30 dní): výsledok **2 949,52** · cieľ 40 000–50 000.
 |---|---:|---:|---:|---:|---:|
 | Obchod a dielňa Myra — zariadenie, nájom, energie | 9 | 12 019,44 | 9 615,55 | 2 403,89 | 78 % |
 | Shopify, Metricool, aplikácie, domény | 3 | 1 254,61 | 1 254,61 | 0 | 10 % |
-| PostNord, Bring, preprava tovaru | 13 | 993 | 794,40 | 198,60 | 6 % |
+| PostNord, Bring, preprava tovaru | 14 | 1 070 | 856 | 214 | 7 % |
 | Náradie a vybavenie | 1 | 627 | 501,60 | 125,40 | 4 % |
 | Bankové a platobné poplatky (Shopify Payments, Vipps) | 10 | 133,76 | 133,76 | 0 | 1 % |
 
@@ -65,6 +65,7 @@ Priemer na mesiac (30 dní): výsledok **2 949,52** · cieľ 40 000–50 000.
 - 11. 11. 2026: Stathelle (JYSK Bamble, Langrønningen 6) – Larvik (JYSK, Elveveien 135) og tilbake — 212 km
 - 13. 11. 2026: Arendal (JYSK, Sagvannsveien 52) og tilbake — 108 km
 - 16. 11. 2026: Arendal (Megaflis, Sørsvannsveien 4 D) og tilbake — 108 km
+- 21. 12. 2026: Sandefjord og tilbake — 266 km
 
 ## Aktivity (marketing, predaj, stretnutia)
 
