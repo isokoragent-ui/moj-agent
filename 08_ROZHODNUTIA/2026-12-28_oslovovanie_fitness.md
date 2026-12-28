@@ -5,6 +5,8 @@
 - Začať hneď (28. 12.), pokračovať ut a st. Prvý až druhý týždeň fitness centrá, potom sklenári, pohrebné služby, výrobcovia náhrobkov.
 - Zber adries v rámci **celého Nórska**. Oslovujeme firmy **aj živnostníkov**, nie súkromné schránky.
 - E-mail: príjemný, stručný, nenásilný, 3 produkty: EcoNeutral (pach potu, lavičky, šatňa, topánky), Cleaner = Fett- og flekkfjerner (mastné stopy na gumových aj kovových závažiach), Baderomsrens. Pri záujme dohodnúť širšie spektrum.
+- **Koncepty odosiela Luk ručne**, agent ich len pripraví.
+- Atletix (Vegårshei, Tvedestrand) neoslovovať — Luk ich pozná.
 - Prostredie prepnuté na neobmedzený prístup na internet (Luk schválil).
 
 **Agent upravil (dôvod v README oslovovania):** osobné pracovné adresy (meno@firma.no) nie — zakazuje ich výklad § 15; slovo „dezinfekcia“ nie — biocídne pravidlá; „100 %“ nie — rozhodnutie z 30. 10.
