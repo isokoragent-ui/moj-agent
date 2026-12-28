@@ -113,7 +113,7 @@ if (m === 'epost') {
   root.innerHTML = `<div class="ep"><div class="img"><img src="${U.epost_foto || U.flaske_foto}"></div><div class="badge2"><b>−20&nbsp;%</b><span>hele uken</span></div>
     <div class="txt"><div class="k">Ukens produkt</div><h1>${esc(U.epost_tittel)}</h1><p>${esc(U.epost_tekst)}</p>
     <div class="pr"><span class="n">${esc(U.na)}<small>kr</small></span><span class="w">før ${esc(U.for)} kr</span></div>
-    <div class="end">${esc(U.uke)} · rabatten trekkes i kassen</div><div class="cta">${esc(U.epost_knapp)} →</div></div></div>`;
+    <div class="end">${esc(U.uke)} · rabatten trekkes i kassen</div><div class="cta">${esc(U.epost_knapp)} →</div>${U.advarsel ? `<p style="font-size:17px;margin-top:26px">${esc(U.advarsel)}</p>` : ''}</div></div>`;
 }
 if (m === 'steg') {
   const i = +q.get('i'); const s = U.steg[i];

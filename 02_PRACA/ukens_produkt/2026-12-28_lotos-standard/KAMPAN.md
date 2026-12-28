@@ -115,7 +115,7 @@ Segment „Nyhetsbrev – kunder med kjøp“ = 32 ľudí (28. 12.).
 | pi 1. 1. 10:30 | Siste dag | [odkaz](https://app.metricool.com/planner/calendar?blogId=7484747&openWithPostUuid=795155299984687482) |
 | pi 1. 1. 12:00 | Story | [odkaz](https://app.metricool.com/planner/calendar?blogId=7484747&openWithPostUuid=7133800540884323198) |
 
-Súbory: `cdn.shopify.com/s/files/1/0719/7389/6371/files/ukens_lotos_*` (aj `ukens_lotos_email.jpg`).
+Súbory: `cdn.shopify.com/s/files/1/0719/7389/6371/files/ukens_lotos_*` (aj `ukens_lotos_epost.jpg`).
 
 ## Videá na stránke produktu (Luk 28. 12.)
 Tri verzie **bez ceny a zľavy** pridané ku galérii produktu za fotku: `grafika/lotos_produktvideo_interior|sko|bukse.mp4`.
