@@ -6,7 +6,8 @@
 ```
 02_PRACA/oslovovanie/
   nastavenie.json        zahrievanie schránky, kedy pripomienka, kedy „bez odpovede“
-  ODOSLANE.csv           archív: komu sme už písali a ako to skončilo → NIKDY dvakrát
+  DATABAZA.md            prehľad pre Luka: dialóg / čaká / pripomenuté / odmietli / nedoručené / pripravené (vyrába sa sám)
+  ODOSLANE.csv           denník odoslaných: 1 riadok = 1 e-mail (adresa, dátum, E1/E2, Gmail vlákno)
   davky/RRRR-MM-DD.md    denná dávka na schválenie (vygeneruje nástroj)
   odvetvia/<odvetvie>/   každé odvetvie zvlášť, nič sa nemieša
      odvetvie.json       kódy odvetvia (NACE z Brreg), kľúčové slová, zapnuté/vypnuté
@@ -16,17 +17,33 @@
 Odvetvia teraz (Luk 28. 12.): zapnuté len **treningove_centra** (celé Nórsko, 1.–2. týždeň) → potom sklenarstva, pohrebné služby, kamenárstva (náhrobky). Ostatné vypnuté.
 Nové odvetvie = nový priečinok s `odvetvie.json` + `SABLONA.md` (skopíruj susedný, zmeň kódy a text).
 
+## Databáza = jediný zdroj pravdy (Luk 28. 12.)
+Komu sme písali, sa zisťuje **z databázy, nie z odoslanej pošty**: `najdi <e-mail|názov>`. Preto sa zapisuje HNEĎ po každom e-maile, nie až na konci dávky.
+- Riadok firmy sa **nikdy nemaže** — aj odmietnutá a neozvaná ostáva s adresou, aby sa nedala osloviť znova.
+- Dve nezávislé poistky: stav firmy + denník `ODOSLANE.csv`. `davka` aj `odoslane` oslovenú adresu nepustia a povedia prečo.
+- `kontrola` porovná zoznamy s denníkom (beží aj v `prehlad`). Pri CHYBA neodosielať, kým sa nevyrieši.
+- Ak Luk niečo pošle sám, povie to → `odoslane <orgnr>`.
+
+| Čo sa stalo | Príkaz `odpoved <e-mail> …` | Ďalej |
+|---|---|---|
+| chcú viac | `zaujem "čo chcú" --krok "čo pripraviť"` | návrh odpovede → Luk schváli |
+| píšeme si | `dialog "o čom" --krok "…"` | žiadne automatické pripomienky |
+| odmietli | `nezaujem` / `odhlaseny` | už nikdy |
+| neozvali sa po pripomienke | samo (`upratat`) → `bez_odpovede` | už nikdy; ak sa ozvú neskôr sami → `dialog` |
+| nedoručené | `bounce` | `doplnit` inú adresu → smie dostať prvý e-mail |
+| automatická odpoveď | `autoodpoved "do kedy"` | stav sa nemení |
+
 ## Cesta jednej firmy
-`doplnit` (firma sedí, chýba e-mail) → `novy` → **E1** → po 5 prac. dňoch (týždeň, Luk 28. 12.) bez odpovede **E2** → po ďalších 7 prac. dňoch bez odpovede **archív „bez_odpovede“** (zmizne zo zoznamu, ostane v `ODOSLANE.csv`, už ju neoslovíme).
-Odpoveď kedykoľvek: `zaujem` (ostáva, ide do LUDIA.md / klienti) · `nezaujem` / `odhlaseny` / `bounce` → archív hneď.
+`doplnit` (firma sedí, chýba e-mail) → `novy` → **E1** → po 5 prac. dňoch (týždeň, Luk 28. 12.) bez odpovede **E2** → po ďalších 7 prac. dňoch bez odpovede **`bez_odpovede`** (ostáva v databáze, už ju neoslovíme).
+Odpoveď kedykoľvek → tabuľka vyššie. Záujem ide aj do LUDIA.md / klienti.
 Max **2 e-maily na firmu**. Žiadne tretie „naháňanie“.
 
 ## Denný rytmus (po–pi, ráno)
-1. `python3 _nastroje/oslovovanie.py upratat` — vyhodí tých, čo sa neozvali.
+1. `python3 _nastroje/oslovovanie.py upratat` — uzavrie tých, čo sa neozvali ani po pripomienke.
 2. Hlavné okno prejde `label:salg` → odpovede zapíše `odpoved <orgnr> …`.
 3. `python3 _nastroje/oslovovanie.py davka` → `davky/<dnes>.md` (najprv pripomienky, potom noví striedavo z odvetví).
 4. **Luk prečíta dávku a povie „áno“** (môže vyškrtnúť firmy).
-5. Agent pripraví koncepty → Luk ich schváli („áno“ na konkrétnu dávku) → **odosiela agent** (`send_message` s draftId), medzi e-mailmi **pauza 1–2 minúty**, nikdy naraz (Luk 28. 12.). Pred odoslaním pozrieť `in:sent`, či niečo neposlal Luk sám; po každom hneď `odoslane <orgnr>`.
+5. Agent pripraví koncepty → Luk ich schváli („áno“ na konkrétnu dávku) → **odosiela agent** (`send_message` s draftId), medzi e-mailmi **pauza 1–2 minúty**, nikdy naraz (Luk 28. 12.). Po KAŽDOM e-maile hneď `odoslane <orgnr>:<gmail-vlákno>`, až potom ďalší. Pred pripomienkami najprv vyhodnotiť odpovede (krok 2). E2 ide do rovnakého vlákna (stĺpec `vlakno`).
 6. Keď dochádzajú `novy`: hľadač klientov doplní e-maily (`doplnit`) alebo nazbiera ďalšie (`zber`).
 
 ## Prečo práve takto (prieskum 19. 12.)
@@ -46,8 +63,8 @@ Max **2 e-maily na firmu**. Žiadne tretie „naháňanie“.
 - **Zdroj e-mailov:** Brreg + weby firiem (`najdiweb` → `webyzapis` → `weby`). Ku každej adrese sa ukladá URL. Adresy nehádať.
 - **„Desinfeksjon / desinfiserende“ v e-mailoch nepísať:** dezinfekčné prostriedky sú biocídy s vlastnými požiadavkami (miljodirektoratet.no). Písať „rengjøring“, „nøytraliserer lukt“.
 - **Pasca Gmail konektora:** adresu webu v texte prerobí na `google.com/url?q=…`. Koncept robiť cez `htmlBody` a doménu rozdeliť: `isokor-skandinavia<span>.no</span>`. Po prvom koncepte dávky vždy overiť `get_draft`.
-- Každý e-mail: kto píše (firma, meno, telefón) + veta, že netreba nič odhlasovať, príde najviac jedna pripomienka a po „nei takk“ nič (Luk 28. 12.). Tento sľub dodržať: po E2 už nikdy nepísať. Odhlásenie = archív hneď, navždy.
-- GDPR: oprávnený záujem (B2B ponuka relevantná k ich práci). V archíve ostáva len firma, doména a dátumy — celú adresu po uzavretí nedržíme.
+- Každý e-mail: kto píše (firma, meno, telefón) + veta, že netreba nič odhlasovať, príde najviac jedna pripomienka a po „nei takk“ nič (Luk 28. 12.). Tento sľub dodržať: po E2 už nikdy nepísať. Odhlásenie = uzavreté hneď, navždy.
+- GDPR: oprávnený záujem (B2B ponuka relevantná k ich práci). Všeobecnú adresu firmy držíme aj po uzavretí — práve preto, aby sme im už nenapísali (Luk 28. 12.; ruší pôvodné „len doména“).
 - **Nič neodchádza bez Lukovho „áno“** na konkrétnu dávku. Ceny v e-mailoch len schválené Lukom.
 
 ## Doména isokor-skandinavia.no — overené 19. 12. 2026

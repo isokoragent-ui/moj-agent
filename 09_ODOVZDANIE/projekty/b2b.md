@@ -21,6 +21,7 @@
    - **Doména overená 19. 12.:** DKIM ✅, DMARC ✅ (p=REJECT), **SPF ✅ zapnuté 19. 12. 19:31** (štandard One.com `include:_custspf.one.com ~all`, cez Aida) → **overené 19:53: spf=pass, dkim=pass, dmarc=pass** — doména pripravená. Detail → README „Doména“.
    - **28. 12. — zistenia:** WebSearch e-maily nevracia; sieť je už otvorená, čítajú sa priamo weby firiem (`najdiweb`, `weby`). Sklenári s e-mailom v registri: celé Nórsko ~46 → pri nich tiež čítať weby. Ekra Glass: 23. 11. automatická odpoveď = Luk im už asi písal → overiť.
    - Agent pripraví koncepty → Luk ich schváli („áno“ na konkrétnu dávku) → **odosiela agent** (`send_message` s draftId), medzi e-mailmi **pauza 1–2 minúty**, nikdy naraz (Luk 28. 12.). Ut a st ďalšie koncepty po 10; pripomienka po 5 prac. dňoch.
+   - **Databáza (Luk 28. 12.):** jediný zdroj pravdy, odoslanú poštu neprehľadávať. Prehľad `02_PRACA/oslovovanie/DATABAZA.md`, „písali sme im?“ → `oslovovanie.py najdi`, odpovede → `odpoved <e-mail> zaujem|dialog|nezaujem|odhlaseny|bounce|autoodpoved`, po každom e-maile hneď `odoslane <orgnr>:<vlákno>`. Riadky sa nemažú.
    - **Atletix (Vegårshei + Tvedestrand) neoslovovať** — Luk ich pozná osobne; stav `mimo`. Nahradené Søgne Active.
    - **Luk 28. 12.:** hotové e-maily chce ako **koncepty v Gmaile** agenta (isokor.agent) + databáza s vyhodnotením odpovedí (pozitívna / negatívna / pokračovať) — stavy už vie `oslovovanie.py odpoved`.
    - **PÔVODNÝ PLÁN (WebSearch neúčinný, viď vyššie):** pustiť `hladac-klientov` → doplniť e-maily k 164 firmám v stave `doplnit` (WebSearch, so zdrojom) + pridať firmy zo starého zoznamu 15 sklenárov. Brreg má e-mail len pri ~15–20 %.
@@ -47,7 +48,7 @@
 
 ## Pozor (čo by ďalšieho vypálilo)
 - **Push zoznamov kontaktov** môže zablokovať automatická kontrola (citlivé údaje) → Luk ho povolí jednorazovo.
-- **Oslovovanie:** max 2 e-maily na firmu; kto sa neozve, ide do `ODOSLANE.csv` a už nikdy znova. Firmy aj ENK, ale len všeobecné adresy (post@…), nie meno@ ani gmail. Zahrievanie 10→30/deň po týždňoch.
+- **Oslovovanie:** max 2 e-maily na firmu; kto sa neozve ani po pripomienke, má stav `bez_odpovede` a už nikdy znova. Firmy aj ENK, ale len všeobecné adresy (post@…), nie meno@ ani gmail. Zahrievanie 10→30/deň po týždňoch.
 - **Oslovenia idú zo salg@** (predvolená v isokor.agent) — všetko, čo agent odošle z Gmailu, ide ako salg@. Každý e-mail po „áno“; prvé 2 týždne max 10–20 denne. Odpovede: `label:salg`. Návod a pasce → `07_SCHEMY/ODOSLAT_AKO_DOMENA.md`.
 - Cloud nemá prístup na IMAP/SMTP (len HTTPS) → schránky len cez Gmail, nikdy heslo do cloudu.
 - E-maily posiela Luk ručne, agent pripraví text (nikdy v Lukovom mene bez kontroly).
