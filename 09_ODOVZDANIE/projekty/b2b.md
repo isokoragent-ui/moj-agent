@@ -28,6 +28,13 @@
    - Potom šablóny upratovacie_firmy a airbnb_prenajom na schválenie (treningove_centra ⏸).
    - **Zdroj adries (Luk 19. 12.):** aj osobné pracovné e-maily zverejnené na weboch firiem (so zdrojom URL + meno/rola). Weby firiem sú z cloudu blokované → hľadač ide cez WebSearch. Šablóna tréningových centier ⏸ neskôr (ktoré produkty „naturlig“, firemný cenník).
    - Starý zoznam 15 sklenárov (`02_PRACA/emaily/2026-11-23_sklenarske_firmy_ZOZNAM.md`) — firmy mimo kódu 43.340 doplniť do `odvetvia/sklenarstva` ručne (hľadač).
+01. 💰 **VEĽKOOBCHODNÝ CENNÍK PRE FIRMY (Luk 28. 12.)** — Luk pošle tabuľku nákupných cien **28. 12. večer alebo ut 29. 12. ráno** → agent hneď prepočíta náklady až po koncovú cenu a navrhne veľkoobchodné ceny; schvaľuje Luk.
+   - Ceny sa budú meniť: Luk má s výrobcom niečo dohodnuté; od januára ceny **za liter**, dovoz v **25 l bandaskách**. Prvá skúška v januári: **Descaling 25 l**, podľa nej sa zariadi zvyšok.
+   - Spraviť **dva výpočty**: A) dnešné hotové fľaše, B) 25 l + vlastné plnenie (liter + doprava/clo + prázdna fľaša a rozprašovač + etiketa + čas plnenia + straty).
+   - Vychádzať z `02_PRACA/ANALYZA_CIEN_2026-10.md`: nákup EUR × 15 → veľkoobchod × 1,468 → + 25 % MVA. Známe chyby: Glass Profi a Polisher 500 ml majú veľkoobchod s MVA drahší než e-shop; pri viacerých ostáva predajcovi len 11–21 %. Treba dve úrovne: vlastná spotreba firmy × ďalší predaj (polica vo fitness).
+   - Chýba: doprava a clo na kus, skutočný kurz, EcoNeutral 100 ml, súpravy, PostNord.
+   - Pri stáčaní overiť PRED spustením: povinnosti toho, kto plní a označuje (CLP etiketa, UFI/PCN, Produktregisteret), vhodné obaly pre kyslé výrobky.
+   - Kým nie je cenník: kto prejaví záujem, dostane informácie o produktoch a že ponuku pošleme; **žiadne čísla**.
 0. 🤖 **PROJEKT DŇA 16. 12. — pomocní agenti na získavanie klientov** (Luk 15. 12. v noci: „postavíme, otestujeme, potom roztiahneme aj do Monikinho agenta na ponuku strihov pre krajčírstva“).
    - **A) Hľadač klientov + oslovenie** (začíname týmto — najbližšie k zákazkam): nájde firmy na webe, zistí čo robia, pripraví osobné oslovenie, zapíše do zoznamu kontaktov. Odošle sa až po „áno“.
    - **B) Marketing na sociálnych sieťach**: cez Metricool (FB, IG, TikTok, Google profil) — analytika, najlepší čas, návrhy príspevkov ako koncept; zverejniť až po „áno“.
