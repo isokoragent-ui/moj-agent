@@ -8,7 +8,7 @@
 - **Schémy:** `07_SCHEMY/ODOSLAT_AKO_DOMENA.md`
 
 ## Stav
-**Naposledy:** 2026-12-28 (po) — **štart fitness centrami, celé Nórsko.** 169 použiteľných adries (Brreg + weby firiem), 1 142 firiem bez e-mailu, 71 len s osobnou adresou (neposielať). Šablóna v3 a prvá dávka 10 (Agder) = **10 e-mailov ODOSLANÝCH 28. 12.** (2 Luk, 8 agent) → `02_PRACA/oslovovanie/davky/2026-12-28.md`. Rozhodnutie → `08_ROZHODNUTIA/2026-12-28_oslovovanie_fitness.md`.
+**Naposledy:** 2026-12-28 (po) — **štart fitness centrami, celé Nórsko.** 169 použiteľných adries (Brreg + weby firiem), 1 142 firiem bez e-mailu, 71 len s osobnou adresou (neposielať). Šablóna v3 a prvá dávka 10 (Agder) = **10 e-mailov ODOSLANÝCH 28. 12.** (2 Luk, 8 agent) → `02_PRACA/oslovovanie/davky/2026-12-28_1.md`. Rozhodnutie → `08_ROZHODNUTIA/2026-12-28_oslovovanie_fitness.md`.
 
 **Predtým:** 2026-12-19 21:00 (so), okno „oslovovanie firiem“ — systém oslovovania po odvetviach postavený a otestovaný; doména overená a SPF zapnuté (spf/dkim/dmarc pass); šablóna sklenárstva schválená; hľadač smie brať aj zverejnené pracovné e-maily (so zdrojom). Nič neodoslané. Luk pokračuje cez týždeň v práci.
 
@@ -21,6 +21,7 @@
    - **Doména overená 19. 12.:** DKIM ✅, DMARC ✅ (p=REJECT), **SPF ✅ zapnuté 19. 12. 19:31** (štandard One.com `include:_custspf.one.com ~all`, cez Aida) → **overené 19:53: spf=pass, dkim=pass, dmarc=pass** — doména pripravená. Detail → README „Doména“.
    - **28. 12. — zistenia:** WebSearch e-maily nevracia; sieť je už otvorená, čítajú sa priamo weby firiem (`najdiweb`, `weby`). Sklenári s e-mailom v registri: celé Nórsko ~46 → pri nich tiež čítať weby. Ekra Glass: 23. 11. automatická odpoveď = Luk im už asi písal → overiť.
    - Agent pripraví koncepty → Luk ich schváli („áno“ na konkrétnu dávku) → **odosiela agent** (`send_message` s draftId), medzi e-mailmi **pauza 1–2 minúty**, nikdy naraz (Luk 28. 12.). Ut a st ďalšie koncepty po 10; pripomienka po 5 prac. dňoch.
+   - **2. dávka 28. 12.** (Luk chcel navyše, spolu 20 za deň namiesto plánovaných 10): 10 konceptov v Gmaile → `davky/2026-12-28_2.md`; stav odoslania = `DATABAZA.md`.
    - **Databáza (Luk 28. 12.):** jediný zdroj pravdy, odoslanú poštu neprehľadávať. Prehľad `02_PRACA/oslovovanie/DATABAZA.md`, „písali sme im?“ → `oslovovanie.py najdi`, odpovede → `odpoved <e-mail> zaujem|dialog|nezaujem|odhlaseny|bounce|autoodpoved`, po každom e-maile hneď `odoslane <orgnr>:<vlákno>`. Riadky sa nemažú.
    - **Atletix (Vegårshei + Tvedestrand) neoslovovať** — Luk ich pozná osobne; stav `mimo`. Nahradené Søgne Active.
    - **Luk 28. 12.:** hotové e-maily chce ako **koncepty v Gmaile** agenta (isokor.agent) + databáza s vyhodnotením odpovedí (pozitívna / negatívna / pokračovať) — stavy už vie `oslovovanie.py odpoved`.
