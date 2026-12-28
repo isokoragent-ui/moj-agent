@@ -18,4 +18,4 @@ Pravidlá: na sklade aspoň ~10 ks (inak doplniť pred týždňom) · máme skut
 | 6.–11. 12. 2026 | Kjøleskapsrens | 🟢 naplánované 2. 12. (e-mail zadáva Luk) | — |
 | 13.–18. 12. 2026 | Fett- og flekkfjerner → `2026-12-13_fett-og-flekkfjerner/` | 🟢 naplánované 11. 12. (e-mail zadáva Luk) | — |
 | 20.–25. 12. 2026 | Sofarens | 🟢 naplánované 19. 12. | — |
-| 28. 12. 2026 – 1. 1. 2027 | Lotos Standard (UKE 53) → `2026-12-28_lotos-standard/` | 🟡 zľava beží, príspevky čakajú na „áno“ | — |
+| 28. 12. 2026 – 1. 1. 2027 | Lotos Standard (UKE 53) → `2026-12-28_lotos-standard/` | 🟢 naplánované 28. 12. (e-mail zadáva Luk) | — |

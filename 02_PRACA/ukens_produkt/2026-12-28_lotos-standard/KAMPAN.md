@@ -1,6 +1,6 @@
 # Ukens produkt č. 4 — Isokor Lotos Standard · po 28. 12. 2026 – pi 1. 1. 2027
 
-*Stav 28. 12.: ✅ zľava AKTÍVNA · ✅ videá, grafiky, texty, e-mail pripravené · ⏳ Metricool čaká na Lukovo „áno“ · ⏳ e-mail zadáva Luk v Messaging.*
+*Stav 28. 12.: ✅ zľava AKTÍVNA · ✅ videá, grafiky, texty, e-mail pripravené · ✅ Metricool naplánovaný (Luk „áno“ 28. 12.) · ⏳ e-mail zadáva Luk v Messaging.*
 
 ## Produkt
 https://isokor-skandinavia.no/products/lotos-standard · `gid://shopify/Product/8384193331379` · 249 → **199,20 kr** · sklad v Shopify **10 ks** (overiť s Lukom)
@@ -101,5 +101,21 @@ YouTube/TikTok názvy: „Beskytt sofa, stol og teppe | Isokor Lotos Standard“
 ## E-mail → `02_PRACA/emaily/2026-12-28_nyhetsbrev_Ukens_produkt_Lotos.md`
 Segment „Nyhetsbrev – kunder med kjøp“ = 32 ľudí (28. 12.).
 
-## Po „áno“
-Grafiky + reely do Shopify Súborov → Metricool (značka 7484747, autoPublish) → odkazy sem. Po 4. 1. výsledky.
+## ✅ NAPLÁNOVANÉ v Metricoole 28. 12. (10 príspevkov, autoPublish, PENDING)
+| Kedy | Čo | Plánovač |
+|---|---|---|
+| po 28. 12. 19:00 | Reel 1 interiér | [odkaz](https://app.metricool.com/planner/calendar?blogId=7484747&openWithPostUuid=706678477818708182) |
+| ut 29. 12. 10:30 | Ukens produkt FB/IG/Threads | [odkaz](https://app.metricool.com/planner/calendar?blogId=7484747&openWithPostUuid=-8497707805124833460) |
+| ut 29. 12. 10:35 | Google | [odkaz](https://app.metricool.com/planner/calendar?blogId=7484747&openWithPostUuid=3083416772110665666) |
+| ut 29. 12. 12:00 | Story | [odkaz](https://app.metricool.com/planner/calendar?blogId=7484747&openWithPostUuid=-1077542319057386841) |
+| st 30. 12. 10:30 | karusel FB/IG | [odkaz](https://app.metricool.com/planner/calendar?blogId=7484747&openWithPostUuid=3241373027670510671) |
+| st 30. 12. 10:30 | karusel Threads | [odkaz](https://app.metricool.com/planner/calendar?blogId=7484747&openWithPostUuid=2521369320904868550) |
+| st 30. 12. 19:00 | Reel 3 topánky | [odkaz](https://app.metricool.com/planner/calendar?blogId=7484747&openWithPostUuid=8926159329957466069) |
+| št 31. 12. 11:00 | Reel 2 nohavice | [odkaz](https://app.metricool.com/planner/calendar?blogId=7484747&openWithPostUuid=-7690151701551693522) |
+| pi 1. 1. 10:30 | Siste dag | [odkaz](https://app.metricool.com/planner/calendar?blogId=7484747&openWithPostUuid=795155299984687482) |
+| pi 1. 1. 12:00 | Story | [odkaz](https://app.metricool.com/planner/calendar?blogId=7484747&openWithPostUuid=7133800540884323198) |
+
+Súbory: `cdn.shopify.com/s/files/1/0719/7389/6371/files/ukens_lotos_*` (aj `ukens_lotos_email.jpg`).
+
+## Výsledky (po 4. 1.)
+*(doplní agent)*
