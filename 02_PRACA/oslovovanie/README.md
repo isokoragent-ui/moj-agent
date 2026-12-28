@@ -13,7 +13,7 @@
      kontakty.csv        zoznam firiem + stav
      SABLONA.md          E1 (prvý e-mail) + E2 (pripomienka) v nórčine
 ```
-Odvetvia teraz: **sklenarstva · treningove_centra · upratovacie_firmy · airbnb_prenajom** (zapnuté) · spravcovia_nehnutelnosti (vypnuté).
+Odvetvia teraz (Luk 28. 12.): zapnuté len **treningove_centra** (celé Nórsko, 1.–2. týždeň) → potom sklenarstva, pohrebné služby, kamenárstva (náhrobky). Ostatné vypnuté.
 Nové odvetvie = nový priečinok s `odvetvie.json` + `SABLONA.md` (skopíruj susedný, zmeň kódy a text).
 
 ## Cesta jednej firmy
@@ -38,10 +38,14 @@ Max **2 e-maily na firmu**. Žiadne tretie „naháňanie“.
 - Zdroj kontaktov: **Brreg (data.brreg.no)** — verejný register, odvetvie podľa kódu NACE, e-mail má ~15–20 % firiem. Zvyšok `doplnit` (web firmy, Google). gulesider.no vracia 403, 1881 e-maily nedáva.
 
 ## Pravidlá (právo + slušnosť)
-- **Len firmy (AS, ASA, ANS, DA, NUF, SA).** ENK (živnostník = fyzická osoba) a súkromné adresy (gmail, hotmail, online.no…) nástroj vynecháva: nórsky markedsføringsloven § 15 vyžaduje pre e-mailový marketing **fyzickým osobám** vopred súhlas.
-- **Zdroj e-mailov (Luk 19. 12.):** register Brreg + **adresy, ktoré firma sama zverejnila na webe / v katalógu** — aj osobné pracovné (meno@firma.no) majiteľa, vedúceho alebo človeka, ktorého sa ponuka týka. Ku každej doplnenej adrese sa ukladá **zdroj** (URL) a meno/rola v poznámke. Nehádať adresy (meno@domena bez zverejnenia), nepridávať súkromné schránky (gmail, hotmail, online.no…).
-- Pri osobnej pracovnej adrese písať oslovenie k práci toho človeka. *Výklad Forbrukertilsynet k osobným pracovným adresám agent neoveril (web z cloudu blokovaný) — rozhodol Luk.*
-- **Weby firiem sú z cloudu blokované** (proxy 403) → hľadač dopĺňa z výsledkov vyhľadávania (WebSearch), kde je e-mail jasne pri firme.
+- **Rozhoduje ADRESA, nie forma firmy (overené 28. 12. 2026 v usmernení Forbrukertilsynet k § 15, bod 2.4):**
+  - ✅ `post@firma.no`, `info@…`, `kontakt@…` — adresa, ktorá nepatrí konkrétnemu človeku. Platí aj pre živnostníkov (ENK) — Luk 28. 12.: oslovujeme aj ich.
+  - ❌ `meno.priezvisko@firma.no` — zakázané bez súhlasu, **aj keď je ponuka pre firmu a adresa je v Brreg**. (Ruší pokyn z 19. 12. o osobných pracovných adresách.) Nástroj ich drží v stave `osobna` a do dávky nedáva; dá sa zavolať.
+  - ❌ súkromné schránky (gmail, hotmail, online.no…). Pri pochybnosti neposielať — zodpovedá odosielateľ.
+  - Zdroj: forbrukertilsynet.no → Veiledninger → „markedsføring via e-post, SMS o.l.“
+- **Zdroj e-mailov:** Brreg + weby firiem (`najdiweb` → `webyzapis` → `weby`). Ku každej adrese sa ukladá URL. Adresy nehádať.
+- **„Desinfeksjon / desinfiserende“ v e-mailoch nepísať:** dezinfekčné prostriedky sú biocídy s vlastnými požiadavkami (miljodirektoratet.no). Písať „rengjøring“, „nøytraliserer lukt“.
+- **Pasca Gmail konektora:** adresu webu v texte prerobí na `google.com/url?q=…`. Koncept robiť cez `htmlBody` a doménu rozdeliť: `isokor-skandinavia<span>.no</span>`. Po prvom koncepte dávky vždy overiť `get_draft`.
 - Každý e-mail: kto píše (firma, meno, telefón) + veta o odhlásení („svar «nei takk»“). Odhlásenie = archív hneď, navždy.
 - GDPR: oprávnený záujem (B2B ponuka relevantná k ich práci). V archíve ostáva len firma, doména a dátumy — celú adresu po uzavretí nedržíme.
 - **Nič neodchádza bez Lukovho „áno“** na konkrétnu dávku. Ceny v e-mailoch len schválené Lukom.

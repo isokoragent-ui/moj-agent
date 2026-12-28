@@ -13,6 +13,8 @@ Gmail (salg@) až po „áno“.
 
     python3 _nastroje/oslovovanie.py prehlad
     python3 _nastroje/oslovovanie.py zber sklenarstva [--max 40] [--aj-bez-emailu] [--aj-enk]
+    python3 _nastroje/oslovovanie.py weby treningove_centra      (e-maily z webov firiem)
+    python3 _nastroje/oslovovanie.py najdiweb treningove_centra 0 400 > a.json ; … webyzapis treningove_centra a.json
     python3 _nastroje/oslovovanie.py doplnit <orgnr> <email> [zdroj-URL] [--meno "Meno, rola"]
     python3 _nastroje/oslovovanie.py davka [--pocet 15] [--datum 2026-12-21]
     python3 _nastroje/oslovovanie.py odoslane <orgnr> [<orgnr> …] [--datum D]
@@ -21,10 +23,13 @@ Gmail (salg@) až po „áno“.
 
 STAVY v kontakty.csv:
   doplnit (firma sedí, chýba e-mail — doplní hľadač z webu alebo Luk) → novy → e1 (prvý e-mail odišiel) → e2 (pripomienka odišla)
+  mimo = do odvetvia nepatrí, neposiela sa
+  osobna = známe je len meno@firma.no → NEPOSIELAŤ (§ 15, výklad Forbrukertilsynet), hľadať post@ alebo volať
   → odpoveď: zaujem (ostáva v zozname, rieši sa ručne)
   → archív (ODOSLANE.csv): bez_odpovede · nezaujem · odhlaseny · bounce
 """
-import csv, json, sys, urllib.request, urllib.parse
+import csv, html, json, re, sys, urllib.request, urllib.parse, urllib.robotparser
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -46,13 +51,22 @@ SUKROMNE = ("@gmail.", "@hotmail.", "@outlook.", "@live.", "@yahoo.", "@icloud."
 FORMY_OK = ["AS", "ASA", "ANS", "DA", "NUF", "SA"]   # firmy; ENK = fyzická osoba, FLI/STI = spolky a nadácie
 
 
-VSEOBECNE = ("post", "firmapost", "info", "kontakt", "mail", "booking", "resepsjon", "kundeservice",
-             "salg", "admin", "kontor", "office", "service", "ordre", "faktura", "hei", "hello")
+VSEOBECNE = {"post", "epost", "e-post", "firmapost", "postmottak", "info", "kontakt", "contact", "mail", "booking",
+             "resepsjon", "resepsjonen", "kundeservice", "kundesenter", "salg", "admin", "administrasjon", "kontor",
+             "office", "service", "ordre", "hei", "hello", "hallo", "support", "medlem", "medlemsservice", "trening",
+             "treningssenter", "senter", "gym", "drift"}
 
 
 def osobna_adresa(mail):
-    """meno@firma.no — adresát je fyzická osoba (pozor na § 15); post@/info@ = firma."""
-    return mail.split("@")[0].lower() not in VSEOBECNE
+    """meno@firma.no patrí konkrétnemu človeku → § 15 zakazuje aj v práci. post@/info@/nazovfirmy@ = firma.
+    Pri pochybnosti radšej True (Forbrukertilsynet: odosielateľ sa musí uistiť)."""
+    lok, _, dom = mail.lower().partition("@")
+    zaklad = re.sub(r"[^a-z0-9]", "", dom.rsplit(".", 1)[0])
+    return lok not in VSEOBECNE and re.sub(r"[^a-z0-9]", "", lok) != zaklad
+
+
+def stav_podla(mail):
+    return "doplnit" if not mail else ("osobna" if osobna_adresa(mail) else "novy")
 
 
 def sukromny(mail):
@@ -156,11 +170,16 @@ def limit_dna(kedy):
 
 # ─── príkazy ─────────────────────────────────────────────────────────
 def brreg(kody, kommuner, stranka):
-    q = {"naeringskode": ",".join(kody), "kommunenummer": ",".join(kommuner),
-         "size": "200", "page": str(stranka)}
+    q = {"naeringskode": ",".join(kody), "size": "200", "page": str(stranka)}
+    if kommuner:                       # prázdne = celé Nórsko
+        q["kommunenummer"] = ",".join(kommuner)
     url = "https://data.brreg.no/enhetsregisteret/api/enheter?" + urllib.parse.urlencode(q)
     with urllib.request.urlopen(url, timeout=30) as r:
         return json.load(r)
+
+
+def zorad(riadky):
+    riadky.sort(key=lambda r: (r["stav"] != "novy", int(r.get("priorita") or 9), r["navn"]))
 
 
 def zber(argv):
@@ -170,7 +189,7 @@ def zber(argv):
     aj_enk = "--aj-enk" in argv
     bez_mailu = "--aj-bez-emailu" in argv
     formy = c.get("formy", FORMY_OK) + (["ENK"] if aj_enk else [])
-    kommuner = [k for k, (_, p) in KOMUNY.items() if p <= c.get("max_priorita_obce", 3)]
+    kommuner = [] if c.get("cele_norsko") else [k for k, (_, p) in KOMUNY.items() if p <= c.get("max_priorita_obce", 3)]
     slova = [s.lower() for s in c.get("slova_v_nazve_alebo_aktivite", [])]
     vylucit = [s.lower() for s in c.get("vylucit_slova", [])]
     org, dom = vsetky_znamy()
@@ -191,8 +210,10 @@ def zber(argv):
                 preskocene["enk" if forma == "ENK" else "ina_forma"] += 1; continue  # ENK = fyzická osoba → § 15
             if not mail and not bez_mailu:
                 preskocene["bez_emailu"] += 1; continue
-            if sukromny(mail) and not aj_enk:
-                preskocene["sukromny_email"] += 1; continue
+            if sukromny(mail):
+                preskocene["sukromny_email"] += 1; mail = ""     # firma ostáva, súkromná schránka nie
+                if not bez_mailu:
+                    continue
             if slova and not any(s in text for s in slova):
                 preskocene["mimo_odvetvia"] += 1; continue
             if any(s in text for s in vylucit):
@@ -209,7 +230,7 @@ def zber(argv):
                 "telefon": e.get("mobil") or e.get("telefon") or "", "web": e.get("hjemmeside", ""),
                 "naeringskode": e.get("naeringskode1", {}).get("kode", ""),
                 "aktivitet": " ".join(e.get("aktivitet", []))[:200],
-                "stav": "novy" if mail else "doplnit", "pridane": date.today().isoformat(),
+                "stav": stav_podla(mail), "pridane": date.today().isoformat(),
                 "zdroj": "brreg" if mail else "",
             })
             org.add(e["organisasjonsnummer"])
@@ -219,10 +240,129 @@ def zber(argv):
         stranka += 1
         if stranka >= d.get("page", {}).get("totalPages", 0):
             break
-    riadky.sort(key=lambda r: (r["stav"] != "novy", int(r.get("priorita") or 9), r["navn"]))
+    zorad(riadky)
+    # meno@ v dávke nikdy — aj staré riadky
+    for r in riadky:
+        if r["stav"] == "novy" and osobna_adresa(r["epost"]):
+            r["stav"] = "osobna"
     zapis(odv, riadky)
     print(f"{odv}: pridaných {pridane} · spolu v zozname {len(riadky)}")
     print("preskočené:", ", ".join(f"{k} {v}" for k, v in preskocene.items() if v))
+
+
+# ─── e-maily z webov firiem ──────────────────────────────────────────
+UA = "Mozilla/5.0 (compatible; kontakt-sjekk/1.0)"
+RE_MAIL = re.compile(r"[a-z0-9._+-]+@[a-z0-9-]+(?:\.[a-z0-9-]+)*\.[a-z]{2,}", re.I)
+
+
+def stiahni(url):
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=8) as r:
+            if "html" not in r.headers.get("Content-Type", "html"):
+                return "", url
+            return html.unescape(r.read(1_500_000).decode("utf-8", "replace")), r.geturl()
+    except Exception:
+        return "", url
+
+
+def koren(host):
+    return ".".join(host.lower().removeprefix("www.").split(".")[-2:])
+
+
+def z_webu(web):
+    """Vráti (mail, url) — len všeobecnú adresu na vlastnej doméne firmy. Max 4 stránky, rešpektuje robots.txt."""
+    web = web if web.startswith("http") else "https://" + web
+    host = urllib.parse.urlparse(web).netloc
+    if not host or any(x in host for x in ("facebook.", "instagram.", "linktr.ee")):
+        return None
+    rob = urllib.robotparser.RobotFileParser()
+    txt, _ = stiahni(f"https://{host}/robots.txt")
+    rob.parse([] if "<" in txt[:200] else txt.splitlines())
+    fronta, videne = [web, f"https://{host}/kontakt", f"https://{host}/kontakt-oss"], set()
+    while fronta and len(videne) < 4:
+        u = fronta.pop(0)
+        if u in videne or not rob.can_fetch(UA, u):
+            videne.add(u); continue
+        videne.add(u)
+        t, kon = stiahni(u)
+        if not t:
+            continue
+        dom = koren(urllib.parse.urlparse(kon).netloc)
+        for m in RE_MAIL.findall(urllib.parse.unquote(t)):
+            m = m.lower().strip(".")
+            if koren(m.split("@")[1]) in (dom, koren(host)) and not osobna_adresa(m) and not sukromny(m):
+                return m, kon
+        odk = [urllib.parse.urljoin(kon, h) for h in re.findall(r'href="([^"#]+)"', t) if "konta" in h.lower()]
+        fronta = [o for o in odk if koren(urllib.parse.urlparse(o).netloc) == dom][:2] + fronta
+    return None
+
+
+def hladaj_web(r):
+    """Skúsi <nazov>.no a uzná ho LEN ak stránka obsahuje org. číslo alebo celý názov firmy."""
+    n = re.sub(r"\b(as|asa|da|ans|sa|nuf)\b", " ", r["navn"].lower()).strip()
+    holy = re.sub(r"\s+", " ", re.sub(r"[^a-z0-9æøå]+", " ", n)).strip()
+    slug = holy.replace("æ", "ae").replace("ø", "o").replace("å", "a")
+    if len(slug) < 5:
+        return None
+    for d in dict.fromkeys([slug.replace(" ", ""), slug.replace(" ", "-")]):
+        t, kon = stiahni(f"https://{d}.no")
+        if not t or koren(urllib.parse.urlparse(kon).netloc) != d + ".no":
+            continue
+        text = re.sub(r"\s+", " ", re.sub(r"[^a-z0-9æøå]+", " ", re.sub(r"<[^>]+>", " ", t).lower()))
+        if r["orgnr"] in text.replace(" ", "") or (holy in text and " " in holy):
+            return d + ".no"
+    return None
+
+
+def najdiweb(argv):
+    """najdiweb <odvetvie> <od> <do> — po častiach, aby jeden beh trval krátko; vypíše JSON {orgnr: web}."""
+    c = [r for r in citaj(argv[0]) if r["stav"] == "doplnit" and not r["web"]]
+    c = c[int(argv[1]):int(argv[2])]
+    with ThreadPoolExecutor(25) as ex:
+        v = list(ex.map(hladaj_web, c))
+    print(json.dumps({r["orgnr"]: w for r, w in zip(c, v) if w}))
+
+
+def webyzapis(argv):
+    """webyzapis <odvetvie> <subor.json …> — doplní nájdené weby do zoznamu."""
+    m = {}
+    for f in argv[1:]:
+        m.update(json.loads(Path(f).read_text()))
+    riadky = citaj(argv[0])
+    for r in riadky:
+        if not r["web"] and r["orgnr"] in m:
+            r["web"] = m[r["orgnr"]]
+    zapis(argv[0], riadky)
+    print(f"doplnených webov {len(m)}")
+
+
+def weby(argv):
+    odv = argv[0]
+    riadky = citaj(odv)
+    ciel = []
+    for r in riadky:
+        if r["stav"] not in ("doplnit", "osobna"):
+            continue
+        w = r["web"] or (r["epost"].split("@")[1] if r["epost"] else "")
+        if w:
+            ciel.append((r, w))
+    pouzite = {r["epost"].split("@")[1] for o in odvetvia() for r in citaj(o) if r["epost"] and r["stav"] != "osobna"}
+    pouzite |= {a["epost_domena"].lower() for a in archiv()}
+    n = 0
+    with ThreadPoolExecutor(20) as ex:
+        for (r, w), v in zip(ciel, ex.map(lambda x: z_webu(x[1]), ciel)):
+            if not v:
+                continue
+            d = v[0].split("@")[1]
+            if d in pouzite:            # reťazec / dve firmy na jednej doméne → len raz
+                r["poznamka"] = (r["poznamka"] + f" rovnaká doména už v zozname ({d})").strip(); continue
+            pouzite.add(d)
+            r["epost"], r["zdroj"], r["stav"] = v[0], v[1], "novy"
+            n += 1
+    zorad(riadky)
+    zapis(odv, riadky)
+    print(f"{odv}: prečítaných webov {len(ciel)}, nových e-mailov {n}")
 
 
 def vypln(text, r):
@@ -298,8 +438,8 @@ def doplnit(argv):
     r["zdroj"] = zdroj or r.get("zdroj", "")
     if meno:
         r["poznamka"] = (r.get("poznamka", "") + f" kontakt: {meno}").strip()
-    if r["stav"] == "doplnit":
-        r["stav"] = "novy"
+    if r["stav"] in ("doplnit", "osobna", "novy"):
+        r["stav"] = stav_podla(mail)
     zapis(o, riadky)
     print(f"{r['navn']}: e-mail {mail} → {r['stav']}")
 
@@ -341,11 +481,11 @@ def upratat(argv):
 def prehlad(argv):
     kedy = dnes(argv)
     print(f"Dnes {kedy} · limit dňa {limit_dna(kedy)} (zahrievanie od {nast()['start_odosielania']})")
-    print(f"{'odvetvie':24} {'doplnit':>7} {'novy':>5} {'e1':>4} {'e2':>4} {'zaujem':>7}  aktívne")
+    print(f"{'odvetvie':24} {'doplnit':>7} {'novy':>5} {'osobna':>7} {'e1':>4} {'e2':>4} {'zaujem':>7}  aktívne")
     for o in odvetvia():
         rs = citaj(o)
         p = lambda s: sum(1 for r in rs if r["stav"] == s)
-        print(f"{o:24} {p('doplnit'):>7} {p('novy'):>5} {p('e1'):>4} {p('e2'):>4} {p('zaujem'):>7}  {'áno' if cfg(o).get('aktivne', True) else 'nie'}")
+        print(f"{o:24} {p('doplnit'):>7} {p('novy'):>5} {p('osobna'):>7} {p('e1'):>4} {p('e2'):>4} {p('zaujem'):>7}  {'áno' if cfg(o).get('aktivne', True) else 'nie'}")
     a = archiv()
     if a:
         from collections import Counter
@@ -357,4 +497,4 @@ if __name__ == "__main__":
         sys.exit(__doc__)
     prikaz, argv = sys.argv[1], sys.argv[2:]
     {"zber": zber, "davka": davka, "odoslane": odoslane, "odpoved": odpoved,
-     "upratat": upratat, "prehlad": prehlad, "doplnit": doplnit}.get(prikaz, lambda a: sys.exit(__doc__))(argv)
+     "upratat": upratat, "weby": weby, "najdiweb": najdiweb, "webyzapis": webyzapis, "prehlad": prehlad, "doplnit": doplnit}.get(prikaz, lambda a: sys.exit(__doc__))(argv)

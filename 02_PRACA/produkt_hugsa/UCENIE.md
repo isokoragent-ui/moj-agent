@@ -32,3 +32,6 @@
 - 2026-12-19 · pasca · SPF na koreni domény: pred zapnutím over v hlavičkách, kto posiela s akou envelope doménou (Shopify používa vlastnú poddoménu mailer…, root SPF ho neovplyvní). AI asistent registrátora (One.com Aida) vie zapnúť štandardný záznam, ale je opatrný bez dôkazov.
 - 2026-12-25 · schéma · Zadanie pre cudzieho agenta, ktorý si úlohy mení po svojom: čo je rozhodnuté + dôvody, čo je neoverené, poradie práce, rozsah („urob to, o čo ťa požiadali, nápad až na koniec jednou vetou“), prvý krok; vložiť v novom rozhovore. Fungovalo na prvý raz. → `02_PRACA/sijacie_stroje/PRE_MONIKIN_AGENTA_etsy.md`
 - 2026-12-28 · pasca · Zber firemných e-mailov: WebSearch adresy nevracia (15 firiem → 0). Treba čítať priamo weby firiem — sieť prostredia overiť pred sľubom zákazníkovi.
+- 2026-12-28 · nástroj · Weby firiem dohľadať podľa názvu (<nazov>.no) a uznať len pri zhode org. čísla/názvu na stránke, potom vytiahnuť všeobecnú adresu z kontaktnej stránky. Výsledky vždy prejsť očami (parkované domény).
+- 2026-12-28 · pasca · Nórsko § 15: reklamný e-mail na meno@firma.no je zakázaný aj v B2B, post@firma.no povolený (usmernenie Forbrukertilsynet 2.4).
+- 2026-12-28 · pasca · Gmail konektor prerába adresy webov v koncepte na google.com/url odkazy → doménu rozdeliť cez <span>.
