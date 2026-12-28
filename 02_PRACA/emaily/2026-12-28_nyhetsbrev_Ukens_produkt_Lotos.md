@@ -15,10 +15,11 @@ Lotos Standard for 199,20 kr fram til fredag. Ingen kode – rabatten trekkes i 
 
 ## Poradie blokov
 1. Logo
-2. Obrázok `ukens_lotos_email.jpg` → odkaz na produkt
+2. Obrázok `ukens_lotos_epost.jpg` → odkaz na produkt
 3. Text 1
 4. Tlačidlo „Se Lotos Standard“ → odkaz na produkt (pozadie `#1f4d36`, text `#ffffff`)
-5. Text 2
+5. Obrázok `ukens_lotos_epost_video.jpg` (play, „Se hvordan det virker“) → odkaz na produkt (videá sú v galérii)
+6. Text 2
 
 **Odkaz:**
 ```
