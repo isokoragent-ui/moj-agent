@@ -26,7 +26,7 @@ Max **2 e-maily na firmu**. Žiadne tretie „naháňanie“.
 2. Hlavné okno prejde `label:salg` → odpovede zapíše `odpoved <orgnr> …`.
 3. `python3 _nastroje/oslovovanie.py davka` → `davky/<dnes>.md` (najprv pripomienky, potom noví striedavo z odvetví).
 4. **Luk prečíta dávku a povie „áno“** (môže vyškrtnúť firmy).
-5. **Odosiela Luk ručne z konceptov v Gmaile (Luk 28. 12.) — agent NIKDY neodosiela.** Agent pripraví koncepty; potom v odoslanej pošte (`in:sent`) overí, čo naozaj odišlo, a až to zapíše `odoslane <orgnr…> --datum D`.
+5. Agent pripraví koncepty → Luk ich schváli („áno“ na konkrétnu dávku) → **odosiela agent** (`send_message` s draftId), medzi e-mailmi **pauza 1–2 minúty**, nikdy naraz (Luk 28. 12.). Pred odoslaním pozrieť `in:sent`, či niečo neposlal Luk sám; po každom hneď `odoslane <orgnr>`.
 6. Keď dochádzajú `novy`: hľadač klientov doplní e-maily (`doplnit`) alebo nazbiera ďalšie (`zber`).
 
 ## Prečo práve takto (prieskum 19. 12.)
