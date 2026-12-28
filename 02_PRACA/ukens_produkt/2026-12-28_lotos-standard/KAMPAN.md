@@ -117,5 +117,8 @@ Segment „Nyhetsbrev – kunder med kjøp“ = 32 ľudí (28. 12.).
 
 Súbory: `cdn.shopify.com/s/files/1/0719/7389/6371/files/ukens_lotos_*` (aj `ukens_lotos_email.jpg`).
 
+## Videá na stránke produktu (Luk 28. 12.)
+Tri verzie **bez ceny a zľavy** pridané ku galérii produktu za fotku: `grafika/lotos_produktvideo_interior|sko|bukse.mp4`.
+
 ## Výsledky (po 4. 1.)
 *(doplní agent)*
