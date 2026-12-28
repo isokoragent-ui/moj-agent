@@ -21,7 +21,7 @@
    - **Doména overená 19. 12.:** DKIM ✅, DMARC ✅ (p=REJECT), **SPF ✅ zapnuté 19. 12. 19:31** (štandard One.com `include:_custspf.one.com ~all`, cez Aida) → **overené 19:53: spf=pass, dkim=pass, dmarc=pass** — doména pripravená. Detail → README „Doména“.
    - **28. 12. — zistenia:** WebSearch e-maily nevracia; sieť je už otvorená, čítajú sa priamo weby firiem (`najdiweb`, `weby`). Sklenári s e-mailom v registri: celé Nórsko ~46 → pri nich tiež čítať weby. Ekra Glass: 23. 11. automatická odpoveď = Luk im už asi písal → overiť.
    - Agent pripraví koncepty → Luk ich schváli („áno“ na konkrétnu dávku) → **odosiela agent** (`send_message` s draftId), medzi e-mailmi **pauza 1–2 minúty**, nikdy naraz (Luk 28. 12.). Ut a st ďalšie koncepty po 10; pripomienka po 5 prac. dňoch.
-   - **2. dávka 28. 12.** (Luk chcel navyše, spolu 20 za deň namiesto plánovaných 10): 10 konceptov v Gmaile → `davky/2026-12-28_2.md`; stav odoslania = `DATABAZA.md`.
+   - **2. dávka 28. 12.** (Luk chcel navyše, spolu 20 za deň namiesto plánovaných 10): **ODOSLANÁ** → `davky/2026-12-28_2.md`.
    - **Databáza (Luk 28. 12.):** jediný zdroj pravdy, odoslanú poštu neprehľadávať. Prehľad `02_PRACA/oslovovanie/DATABAZA.md`, „písali sme im?“ → `oslovovanie.py najdi`, odpovede → `odpoved <e-mail> zaujem|dialog|nezaujem|odhlaseny|bounce|autoodpoved`, po každom e-maile hneď `odoslane <orgnr>:<vlákno>`. Riadky sa nemažú.
    - **Atletix (Vegårshei + Tvedestrand) neoslovovať** — Luk ich pozná osobne; stav `mimo`. Nahradené Søgne Active.
    - **Luk 28. 12.:** hotové e-maily chce ako **koncepty v Gmaile** agenta (isokor.agent) + databáza s vyhodnotením odpovedí (pozitívna / negatívna / pokračovať) — stavy už vie `oslovovanie.py odpoved`.
@@ -68,4 +68,4 @@
 - **Ekra & Voie (sklenári):** nová adresa post@ekraglass.no (stará post@ekra-voie.no nefunguje) — Luk vie.
 - **Okt–nov 2026:** oslovení Smajli, Profilco (Fermin), Halvor (GreenGuard), Sunkost; šablóna pre sklenárske firmy; zoznam 15 sklenárskych firiem.
 
-ĎALŠÍ KROK: ut 29. 12. pozrieť odpovede a vrátené správy (`label:salg`, mailer-daemon) → pripraviť 10 konceptov → po „áno“ odoslať s pauzami; to isté st 30. 12. Pripomienky prvej dávky od po 4. 1. 2027. Popri tom follow-up Fermin a Halvor.
+ĎALŠÍ KROK: ut 29. 12. pozrieť odpovede a vrátené správy (`label:salg`, mailer-daemon) + veľkoobchodný cenník z Lukovej tabuľky; **v ut nové e-maily neposielať** (28. 12. išlo 20 namiesto 10) → st 30. 12. ďalších 10 konceptov → po „áno“ odoslať s pauzami. Pripomienky prvej dávky od po 4. 1. 2027. Popri tom follow-up Fermin a Halvor.

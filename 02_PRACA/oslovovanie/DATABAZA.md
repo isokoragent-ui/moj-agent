@@ -2,23 +2,33 @@
 
 *Vyrába sa sama z `kontakty.csv` a `ODOSLANE.csv` — ručne neupravovať.*
 
-**Spolu odoslaných e-mailov:** 10 · **posledný:** 2026-12-28
+**Spolu odoslaných e-mailov:** 20 · **posledný:** 2026-12-28
 
 ## 💬 Prebieha dialóg / majú záujem — 0
 
-## 📤 Prvý e-mail odoslaný, čakáme — 10
+## 📤 Prvý e-mail odoslaný, čakáme — 20
 
 | Firma | E-mail | Odoslané | Pripomienka od | Poznámka |
 |---|---|---|---|---|
+| 3 T PIRBADET AS (Trondheim) | 3t@3t.no | 2026-12-28 | 2027-01-04 |  |
+| ACTIN TRENINGSSENTER AS (Sarpsborg) | post@actintrening.no | 2026-12-28 | 2027-01-04 |  |
+| ACTIO TRENING AS (Kinn) | post@actiotrening.no | 2026-12-28 | 2027-01-04 |  |
+| ACTIVE TRENING AS (Fredrikstad) | kontakt@activetrening.no | 2026-12-28 | 2027-01-04 |  |
+| AKTIV OTTA AS (Sel) | post@aktivotta.no | 2026-12-28 | 2027-01-04 |  |
+| AMBASSADEN TRENING AS (Oslo) | post@ambassaden-trening.no | 2026-12-28 | 2027-01-04 |  |
+| ANTERIOR FITNESS AS (Bergen) | post@crossfitanterior.no | 2026-12-28 | 2027-01-04 |  |
+| ARENA TRENING AS (Lillestrøm) | post@arenatrening.no | 2026-12-28 | 2027-01-04 |  |
 | ATLETICA - IDRETTENS TRENINGSSENTER AS (Arendal) | post@atletica.no | 2026-12-28 | 2027-01-04 |  |
 | BLINDLEIA PERFORMANCE CENTER AS (Lillesand) | post@crossfitblindleia.no | 2026-12-28 | 2027-01-04 |  |
 | CROSSFIT 46 KONGSGÅRD AS (Kristiansand) | post@crossfit46.no | 2026-12-28 | 2027-01-04 |  |
 | CROSSFIT GRIMSTAD AS (Grimstad) | post@crossfitgrimstad.no | 2026-12-28 | 2027-01-04 |  |
 | DRA LASSET AS (Risør) | post@dralasset.no | 2026-12-28 | 2027-01-04 |  |
+| FITFORLIFE AS (Lindesnes) | post@sprek-mandal.no | 2026-12-28 | 2027-01-04 |  |
 | FITNESS 24/7 AS (Grimstad) | post@fitness247.no | 2026-12-28 | 2027-01-04 |  |
 | FLEKKERØY TRENINGSSENTER AS (Kristiansand) | post@flekkeroytreningssenter.no | 2026-12-28 | 2027-01-04 |  |
 | GARAGE GYM AS (Vennesla) | post@garagegym.no | 2026-12-28 | 2027-01-04 |  |
 | LILLESAND TRENINGSSENTER AS (Lillesand) | hei@lillesandtreningssenter.no | 2026-12-28 | 2027-01-04 |  |
+| MANDAL TRENINGSSENTER AS (Lindesnes) | post@mandaltreningssenter.no | 2026-12-28 | 2027-01-04 |  |
 | SØGNE ACTIVE AS (Kristiansand) | post@sogneactive.no | 2026-12-28 | 2027-01-04 |  |
 
 ## 🔔 Pripomienka odoslaná — ďalej už nepíšeme — 0
@@ -47,18 +57,10 @@
 | TROMSØ GOLFSENTER AS (Tromsø) | post@tromsogolfsenter.no | treningove_centra | mimo – nie je klasické fitness |
 | VESTERÅLEN PADEL AS (Hadsel) | post@vesteralenpadel.no | treningove_centra | mimo – nie je klasické fitness |
 
-## 🕓 Pripravené na oslovenie — 173
+## 🕓 Pripravené na oslovenie — 163
 
 | Firma | E-mail | Odvetvie | Poznámka |
 |---|---|---|---|
-| 3 T PIRBADET AS (Trondheim) | 3t@3t.no | treningove_centra |  |
-| ACTIN TRENINGSSENTER AS (Sarpsborg) | post@actintrening.no | treningove_centra |  |
-| ACTIO TRENING AS (Kinn) | post@actiotrening.no | treningove_centra |  |
-| ACTIVE TRENING AS (Fredrikstad) | kontakt@activetrening.no | treningove_centra |  |
-| AKTIV OTTA AS (Sel) | post@aktivotta.no | treningove_centra |  |
-| AMBASSADEN TRENING AS (Oslo) | post@ambassaden-trening.no | treningove_centra |  |
-| ANTERIOR FITNESS AS (Bergen) | post@crossfitanterior.no | treningove_centra |  |
-| ARENA TRENING AS (Lillestrøm) | post@arenatrening.no | treningove_centra |  |
 | ARENA TRENINGSSENTER AS (Stavanger) | post@arena-treningssenter.no | treningove_centra |  |
 | ASKIM TRENING OG HELSE AS (Indre Østfold) | kundesenter@sporty.no | treningove_centra |  |
 | ASKIM TRENINGSSENTER AS (Indre Østfold) | post@askimtreningssenter.no | treningove_centra |  |
@@ -97,7 +99,6 @@
 | FEELGOOD VOLLEBEKK AS (Oslo) | hei@2care.no | treningove_centra |  |
 | FELIZ TRENING AS (Stavanger) | post@feliztrening.no | treningove_centra |  |
 | FIT4 AS (Bærum) | post@fit4.no | treningove_centra |  |
-| FITFORLIFE AS (Lindesnes) | post@sprek-mandal.no | treningove_centra |  |
 | FITNESS24SEVEN AS (Oslo) | info@fitness24seven.com | treningove_centra |  |
 | FITNESSPOINT EIDSVOLL AS (Eidsvoll) | drift@fitnesspoint.no | treningove_centra |  |
 | FLOW FITNESS AS (Stryn) | info@flowfitness.no | treningove_centra |  |
@@ -148,7 +149,6 @@
 | LISTA MILJØSERVICE AS (Farsund) | post@listamiljoservice.no | upratovacie_firmy |  |
 | LUSTER TRENINGSSENTER AS (Luster) | post@lustertrening.no | treningove_centra |  |
 | MAMAYOGA AS (Oslo) | post@mamayoga.no | treningove_centra |  |
-| MANDAL TRENINGSSENTER AS (Lindesnes) | post@mandaltreningssenter.no | treningove_centra |  |
 | MAXGYM BUVIKA AS (Skaun) | kontakt@maxgym.no | treningove_centra |  |
 | MBG AS (Bergen) | post@sclub.no | treningove_centra |  |
 | MJUKEN GYM AS (Rennebu) | post@mjukengym.no | treningove_centra |  |
