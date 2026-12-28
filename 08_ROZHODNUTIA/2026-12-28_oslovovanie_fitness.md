@@ -10,3 +10,5 @@
 - Prostredie prepnuté na neobmedzený prístup na internet (Luk schválil).
 
 **Agent upravil (dôvod v README oslovovania):** osobné pracovné adresy (meno@firma.no) nie — zakazuje ich výklad § 15; slovo „dezinfekcia“ nie — biocídne pravidlá; „100 %“ nie — rozhodnutie z 30. 10.
+
+- **Databáza oslovených = jediný zdroj pravdy**, neprehľadáva sa odoslaná pošta. Uzavreté firmy ostávajú aj s adresou (predtým len doména), aby nedostali e-mail znova.

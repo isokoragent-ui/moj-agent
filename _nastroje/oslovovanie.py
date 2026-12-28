@@ -5,7 +5,10 @@
 ═══════════════════════════════════════════════════════════════════════
 PREČO: B2B e-maily (sklenárstva, tréningové centrá, upratovacie firmy,
 Airbnb…) — každé odvetvie vo vlastnom priečinku, nič sa nemieša.
-Kto sa neozve, vypadne zo zoznamu do archívu a už ho znova neoslovíme.
+DATABÁZA = jediný zdroj pravdy (odoslaná pošta sa neprehľadáva):
+  odvetvia/*/kontakty.csv  každá firma, jej stav a dátumy — riadok sa NIKDY nemaže
+  ODOSLANE.csv             denník odoslaných: 1 riadok = 1 e-mail; druhá poistka proti duplicite
+  DATABAZA.md              čitateľný prehľad pre Luka, vyrába sa sám po každej zmene
 Postup a pravidlá → 02_PRACA/oslovovanie/README.md
 
 NIČ NEODOSIELA. Dávka je len návrh pre Luka; odosiela hlavné okno cez
@@ -17,16 +20,19 @@ Gmail (salg@) až po „áno“.
     python3 _nastroje/oslovovanie.py najdiweb treningove_centra 0 400 > a.json ; … webyzapis treningove_centra a.json
     python3 _nastroje/oslovovanie.py doplnit <orgnr> <email> [zdroj-URL] [--meno "Meno, rola"]
     python3 _nastroje/oslovovanie.py davka [--pocet 15] [--datum 2026-12-21]
-    python3 _nastroje/oslovovanie.py odoslane <orgnr> [<orgnr> …] [--datum D]
-    python3 _nastroje/oslovovanie.py odpoved <orgnr> zaujem|nezaujem|odhlaseny|bounce [poznámka]
+    python3 _nastroje/oslovovanie.py odoslane <orgnr>[:<gmail-vlákno>] … [--datum D]
+    python3 _nastroje/oslovovanie.py odpoved <orgnr|e-mail> zaujem|dialog|nezaujem|odhlaseny|bounce|autoodpoved [poznámka] [--krok "čo ďalej"]
+    python3 _nastroje/oslovovanie.py najdi <e-mail|orgnr|názov>    (písali sme im už?)
+    python3 _nastroje/oslovovanie.py kontrola                       (duplicity, nezrovnalosti)
     python3 _nastroje/oslovovanie.py upratat [--datum D]
 
 STAVY v kontakty.csv:
   doplnit (firma sedí, chýba e-mail — doplní hľadač z webu alebo Luk) → novy → e1 (prvý e-mail odišiel) → e2 (pripomienka odišla)
   mimo = do odvetvia nepatrí, neposiela sa
   osobna = známe je len meno@firma.no → NEPOSIELAŤ (§ 15, výklad Forbrukertilsynet), hľadať post@ alebo volať
-  → odpoveď: zaujem (ostáva v zozname, rieši sa ručne)
-  → archív (ODOSLANE.csv): bez_odpovede · nezaujem · odhlaseny · bounce
+  odpoveď: zaujem (chcú viac) → dialog (píšeme si, dalsi_krok = čo ďalej)
+  uzavreté, UŽ NIKDY nepísať: bez_odpovede · nezaujem · odhlaseny · bounce (adresa neexistuje)
+  autoodpoved = len poznámka, stav sa nemení
 """
 import csv, html, json, re, sys, urllib.request, urllib.parse, urllib.robotparser
 from concurrent.futures import ThreadPoolExecutor
@@ -39,14 +45,17 @@ from sameie_agder import KOMUNY  # Agder obce + priorita vzdialenosti (KÓD #1: 
 
 PRIEC = ROOT / "02_PRACA" / "oslovovanie"
 ODV = PRIEC / "odvetvia"
-ARCHIV = PRIEC / "ODOSLANE.csv"
+LOG = PRIEC / "ODOSLANE.csv"
+DATABAZA = PRIEC / "DATABAZA.md"
 NAST = PRIEC / "nastavenie.json"
 DAVKY = PRIEC / "davky"
 
 POLIA = ["orgnr", "navn", "forma", "kommune", "priorita", "epost", "telefon", "web",
-         "naeringskode", "aktivitet", "stav", "pridane", "e1", "e2", "odpoved", "poznamka", "zdroj"]
-POLIA_ARCH = ["orgnr", "navn", "epost_domena", "odvetvie", "stav", "e1", "e2", "uzavrete"]
+         "naeringskode", "aktivitet", "stav", "pridane", "e1", "e2", "odpoved", "poznamka", "zdroj",
+         "vlakno", "dalsi_krok"]
+POLIA_LOG = ["datum", "typ", "epost", "orgnr", "navn", "odvetvie", "vlakno"]
 UZAVRETE = {"bez_odpovede", "nezaujem", "odhlaseny", "bounce"}
+ODPOVEDE = ["zaujem", "dialog", "nezaujem", "odhlaseny", "bounce", "autoodpoved"]
 SUKROMNE = ("@gmail.", "@hotmail.", "@outlook.", "@live.", "@yahoo.", "@icloud.", "@online.no", "@me.com")
 FORMY_OK = ["AS", "ASA", "ANS", "DA", "NUF", "SA"]   # firmy; ENK = fyzická osoba, FLI/STI = spolky a nadácie
 
@@ -119,30 +128,52 @@ def zapis(odv, riadky):
             w.writerow({k: r.get(k, "") for k in POLIA})
 
 
-def archiv():
-    if not ARCHIV.exists():
+def log():
+    if not LOG.exists():
         return []
-    with ARCHIV.open(encoding="utf-8") as h:
+    with LOG.open(encoding="utf-8") as h:
         return list(csv.DictReader(h))
 
 
-def do_archivu(odv, r, stav, kedy):
-    nove = not ARCHIV.exists()
-    with ARCHIV.open("a", encoding="utf-8", newline="") as h:
-        w = csv.DictWriter(h, fieldnames=POLIA_ARCH)
+def do_logu(odv, r, typ, kedy):
+    nove = not LOG.exists()
+    with LOG.open("a", encoding="utf-8", newline="") as h:
+        w = csv.DictWriter(h, fieldnames=POLIA_LOG)
         if nove:
             w.writeheader()
-        dom = r.get("epost", "").split("@")[-1]
-        # Minimalizácia údajov: v archíve len firma, doména a dátumy — nie celá adresa.
-        w.writerow({"orgnr": r["orgnr"], "navn": r["navn"], "epost_domena": dom, "odvetvie": odv,
-                    "stav": stav, "e1": r.get("e1", ""), "e2": r.get("e2", ""), "uzavrete": kedy.isoformat()})
+        w.writerow({"datum": kedy.isoformat(), "typ": typ, "epost": r["epost"].lower(), "orgnr": r["orgnr"],
+                    "navn": r["navn"], "odvetvie": odv, "vlakno": r.get("vlakno", "")})
+
+
+def prekazka(r, typ, zaznamy):
+    """Prečo sa tejto firme NESMIE poslať E1/E2; prázdne = smie. Pozerá stav aj denník odoslaných."""
+    mail = r["epost"].lower()
+    na_adresu = [z["typ"] for z in zaznamy if z["epost"] == mail]
+    firme = [z for z in zaznamy if z["orgnr"] == r["orgnr"]]
+    if not mail:
+        return "chýba e-mail"
+    if osobna_adresa(mail) or sukromny(mail):
+        return "osobná alebo súkromná adresa"
+    if typ == "E1":
+        if r["stav"] != "novy":
+            return f"stav {r['stav']}"
+        if na_adresu:
+            return f"na {mail} už odišlo: {', '.join(na_adresu)}"
+        if firme and " bounce" not in r["poznamka"]:
+            return f"firme sme už písali na {firme[0]['epost']}"
+        return ""
+    if r["stav"] != "e1":
+        return f"stav {r['stav']}"
+    if na_adresu != ["E1"]:
+        return f"v denníku odoslaných je {na_adresu or 'nič'}, čakám práve jedno E1"
+    return ""
 
 
 def vsetky_znamy():
-    """orgnr a domény, ktoré už sú v niektorom zozname alebo v archíve — nikdy dvakrát."""
+    """orgnr a domény, ktoré už sú v niektorom zozname alebo v denníku — nikdy dvakrát."""
     org, dom = set(), set()
-    for a in archiv():
-        org.add(a["orgnr"]); dom.add(a["epost_domena"].lower())
+    for z in log():
+        org.add(z["orgnr"]); dom.add(z["epost"].split("@")[-1])
     for o in odvetvia():
         for r in citaj(o):
             org.add(r["orgnr"])
@@ -151,13 +182,14 @@ def vsetky_znamy():
     return org, dom
 
 
-def najdi(orgnr):
+def najdi(kluc):
+    """Podľa orgnr alebo e-mailu."""
     for o in odvetvia():
         riadky = citaj(o)
         for r in riadky:
-            if r["orgnr"] == orgnr:
+            if r["orgnr"] == kluc or (r["epost"] and r["epost"].lower() == kluc.lower()):
                 return o, riadky, r
-    sys.exit(f"orgnr {orgnr} nie je v žiadnom zozname")
+    sys.exit(f"{kluc} nie je v žiadnom zozname")
 
 
 def limit_dna(kedy):
@@ -348,7 +380,7 @@ def weby(argv):
         if w:
             ciel.append((r, w))
     pouzite = {r["epost"].split("@")[1] for o in odvetvia() for r in citaj(o) if r["epost"] and r["stav"] != "osobna"}
-    pouzite |= {a["epost_domena"].lower() for a in archiv()}
+    pouzite |= {z["epost"].split("@")[1] for z in log()}
     n = 0
     with ThreadPoolExecutor(20) as ex:
         for (r, w), v in zip(ciel, ex.map(lambda x: z_webu(x[1]), ciel)):
@@ -383,14 +415,27 @@ def davka(argv):
     kedy = dnes(argv)
     n = nast()
     limit = int(argv[argv.index("--pocet") + 1]) if "--pocet" in argv else limit_dna(kedy)
-    vyber = []
+    vyber, zaznamy, stop = [], log(), []
     # 1) pripomienky, ktoré sú na rade (E1 pred ≥ N pracovnými dňami, bez odpovede)
     for o in odvetvia():
         for r in citaj(o):
             if r["stav"] == "e1" and prac_dni(date.fromisoformat(r["e1"]), kedy) >= n["pripomienka_po_prac_dnoch"]:
-                vyber.append((o, r, "E2"))
+                p = prekazka(r, "E2", zaznamy)
+                stop.append((r, p)) if p else vyber.append((o, r, "E2"))
     # 2) noví — striedavo z odvetví, ktoré sú zapnuté, najbližšie obce najprv
-    rady = {o: [r for r in citaj(o) if r["stav"] == "novy"] for o in odvetvia() if cfg(o).get("aktivne", True)}
+    rady, adresy = {}, set()
+    for o in odvetvia():
+        if not cfg(o).get("aktivne", True):
+            continue
+        rady[o] = []
+        for r in citaj(o):
+            if r["stav"] != "novy":
+                continue
+            p = prekazka(r, "E1", zaznamy) or ("adresa je v zozname dvakrát" if r["epost"].lower() in adresy else "")
+            if p:
+                stop.append((r, p)); continue
+            adresy.add(r["epost"].lower())
+            rady[o].append(r)
     while len(vyber) < limit and any(rady.values()):
         for o in list(rady):
             if rady[o] and len(vyber) < limit:
@@ -411,20 +456,31 @@ def davka(argv):
     f.write_text("\n".join(out), encoding="utf-8")
     e2 = sum(1 for v in vyber if v[2] == "E2")
     print(f"Dávka {kedy}: {len(vyber)} (nové {len(vyber) - e2}, pripomienky {e2}) → {f.relative_to(ROOT)}")
+    for r, p in stop:
+        print(f"  VYNECHANÉ {r['navn']}: {p}")
 
 
 def odoslane(argv):
+    """Zapíše sa hneď po odoslaní KAŽDÉHO e-mailu. E1→E2 len ak už prešiel čas pripomienky (omylom dvakrát = nič)."""
     kedy = dnes(argv)
-    for orgnr in [a for a in argv if a.isdigit() and len(a) == 9]:
+    for a in argv:
+        orgnr, _, vlakno = a.partition(":")
+        if not (orgnr.isdigit() and len(orgnr) == 9):
+            continue
         o, riadky, r = najdi(orgnr)
-        if r["stav"] == "novy":
-            r["stav"], r["e1"] = "e1", kedy.isoformat()
-        elif r["stav"] == "e1":
-            r["stav"], r["e2"] = "e2", kedy.isoformat()
-        else:
-            print(f"{orgnr}: stav {r['stav']} — nemením"); continue
+        typ = "E1" if r["stav"] == "novy" else "E2"
+        p = prekazka(r, typ, log())
+        if not p and typ == "E2" and prac_dni(date.fromisoformat(r["e1"]), kedy) < nast()["pripomienka_po_prac_dnoch"]:
+            p = f"E1 odišlo {r['e1']}, na pripomienku je skoro"
+        if p:
+            print(f"{orgnr} {r['navn']}: NEZAPÍSANÉ — {p}"); continue
+        r["stav"] = r_stav = typ.lower()
+        r[r_stav] = kedy.isoformat()
+        r["vlakno"] = vlakno or r.get("vlakno") or ""
+        do_logu(o, r, typ, kedy)
         zapis(o, riadky)
         print(f"{orgnr} {r['navn']}: → {r['stav']}")
+    databaza()
 
 
 def doplnit(argv):
@@ -434,6 +490,17 @@ def doplnit(argv):
     meno = argv[argv.index("--meno") + 1] if "--meno" in argv else ""
     zdroj = next((a for a in argv[2:] if a.startswith("http")), "")
     o, riadky, r = najdi(orgnr)
+    for z in log():
+        if z["epost"] == mail:
+            sys.exit(f"{mail}: sem sme už písali {z['datum']} ({z['navn']}) — nepridávam")
+    for x in odvetvia():
+        for y in citaj(x):
+            if y["epost"].lower() == mail and y["orgnr"] != orgnr:
+                sys.exit(f"{mail}: už je v zozname pri {y['navn']} ({x}) — nepridávam")
+    if r["stav"] in ("e1", "e2", "zaujem", "dialog", "bez_odpovede", "nezaujem", "odhlaseny", "mimo"):
+        sys.exit(f"{r['navn']}: stav {r['stav']} — adresu nemením")
+    if r["stav"] == "bounce":               # nedoručené → nová adresa smie dostať prvý e-mail
+        r["stav"], r["e1"], r["e2"], r["vlakno"] = "doplnit", "", "", ""
     r["epost"] = mail
     r["zdroj"] = zdroj or r.get("zdroj", "")
     if meno:
@@ -445,21 +512,28 @@ def doplnit(argv):
 
 
 def odpoved(argv):
-    orgnr, stav = argv[0], argv[1]
-    pozn = " ".join(a for a in argv[2:] if not a.startswith("--"))
-    o, riadky, r = najdi(orgnr)
-    r["odpoved"] = date.today().isoformat()
-    r["poznamka"] = (r.get("poznamka", "") + " " + pozn).strip()
-    if stav == "zaujem":
-        r["stav"] = "zaujem"
-        zapis(o, riadky)
-        print(f"{r['navn']}: ZÁUJEM — ostáva v zozname, pridaj do 02_PRACA/LUDIA.md / klienti")
-        return
-    if stav not in UZAVRETE:
-        sys.exit(f"stav musí byť zaujem alebo {', '.join(sorted(UZAVRETE))}")
-    do_archivu(o, r, stav, date.today())
-    zapis(o, [x for x in riadky if x["orgnr"] != orgnr])
-    print(f"{r['navn']}: {stav} → archív (už ho neoslovíme)")
+    if len(argv) < 2 or argv[1] not in ODPOVEDE:
+        sys.exit(f"odpoved <orgnr|e-mail> {'|'.join(ODPOVEDE)} [poznámka] [--krok …]")
+    stav, kedy = argv[1], dnes(argv)
+    o, riadky, r = najdi(argv[0])
+    if not r["e1"]:
+        sys.exit(f"{r['navn']}: ešte sme im nepísali (stav {r['stav']}) — nemením")
+    zvysok, pozn, i = argv[2:], [], 0
+    while i < len(zvysok):
+        if zvysok[i] in ("--krok", "--datum"):
+            if zvysok[i] == "--krok":
+                r["dalsi_krok"] = zvysok[i + 1]
+            i += 2; continue
+        pozn.append(zvysok[i]); i += 1
+    if stav != "autoodpoved":
+        r["stav"], r["odpoved"] = stav, kedy.isoformat()
+        if stav in UZAVRETE:
+            r["dalsi_krok"] = ""
+    zaznam = f"{kedy.isoformat()} {stav}" + (": " + " ".join(pozn) if pozn else "")
+    r["poznamka"] = " | ".join(x for x in (r.get("poznamka", ""), zaznam) if x)
+    zapis(o, riadky)
+    databaza()
+    print(f"{r['navn']}: {stav}" + (" — uzavreté, už im nepíšeme" if stav in UZAVRETE else ""))
 
 
 def upratat(argv):
@@ -467,29 +541,101 @@ def upratat(argv):
     dni = nast()["bez_odpovede_po_prac_dnoch"]
     spolu = 0
     for o in odvetvia():
-        riadky, ostava = citaj(o), []
+        riadky = citaj(o)
         for r in riadky:
             if r["stav"] == "e2" and prac_dni(date.fromisoformat(r["e2"]), kedy) >= dni:
-                do_archivu(o, r, "bez_odpovede", kedy); spolu += 1
+                r["stav"] = "bez_odpovede"; spolu += 1
                 print(f"  [{o}] {r['navn']} → bez_odpovede")
-            else:
-                ostava.append(r)
-        zapis(o, ostava)
-    print(f"Upratané: {spolu} do archívu.")
+        zapis(o, riadky)
+    databaza()
+    print(f"Uzavreté bez odpovede: {spolu}")
+
+
+def po_prac_dnoch(od, n):
+    d = od
+    while n:
+        d += timedelta(days=1)
+        n -= d.weekday() < 5
+    return d
+
+
+def databaza(argv=None):
+    """DATABAZA.md — všetky oslovené firmy podľa stavu + adresy, ktoré čakajú."""
+    n = nast()
+    vs = [(o, r) for o in odvetvia() for r in citaj(o)]
+    out = ["# Databáza oslovených firiem", "",
+           "*Vyrába sa sama z `kontakty.csv` a `ODOSLANE.csv` — ručne neupravovať.*", "",
+           f"**Spolu odoslaných e-mailov:** {len(log())} · **posledný:** {max((z['datum'] for z in log()), default='—')}", ""]
+    b = lambda t: str(t).replace("|", "·")
+
+    def cast(nadpis, stavy, stlpce, hodnoty):
+        rs = sorted([x for x in vs if x[1]["stav"] in stavy], key=lambda x: (x[1]["e1"], x[1]["navn"]))
+        out.extend([f"## {nadpis} — {len(rs)}", ""])
+        if rs:
+            out.append("| Firma | E-mail | " + " | ".join(stlpce) + " |")
+            out.append("|" + "---|" * (len(stlpce) + 2))
+            out.extend(f"| {b(r['navn'])} ({r['kommune'].title()}) | {r['epost']} | " + " | ".join(b(v) for v in hodnoty(o, r)) + " |" for o, r in rs)
+            out.append("")
+
+    cast("💬 Prebieha dialóg / majú záujem", ("zaujem", "dialog"), ["Stav", "Odpísali", "Ďalší krok", "Poznámka"],
+         lambda o, r: (r["stav"], r["odpoved"], r["dalsi_krok"], r["poznamka"]))
+    cast("📤 Prvý e-mail odoslaný, čakáme", ("e1",), ["Odoslané", "Pripomienka od", "Poznámka"],
+         lambda o, r: (r["e1"], po_prac_dnoch(date.fromisoformat(r["e1"]), n["pripomienka_po_prac_dnoch"]), r["poznamka"]))
+    cast("🔔 Pripomienka odoslaná — ďalej už nepíšeme", ("e2",), ["Prvý e-mail", "Pripomienka", "Uzavrie sa"],
+         lambda o, r: (r["e1"], r["e2"], po_prac_dnoch(date.fromisoformat(r["e2"]), n["bez_odpovede_po_prac_dnoch"])))
+    cast("⛔ Odmietli", ("nezaujem", "odhlaseny"), ["Odpísali", "Poznámka"], lambda o, r: (r["odpoved"], r["poznamka"]))
+    cast("🔕 Neozvali sa ani po pripomienke", ("bez_odpovede",), ["Prvý e-mail", "Pripomienka"], lambda o, r: (r["e1"], r["e2"]))
+    cast("✉️ Nedoručené — hľadať inú adresu", ("bounce",), ["Zistené"], lambda o, r: (r["odpoved"],))
+    cast("🚫 Neoslovovať (vyradené)", ("mimo",), ["Odvetvie", "Dôvod"], lambda o, r: (o, r["poznamka"]))
+    cast("🕓 Pripravené na oslovenie", ("novy",), ["Odvetvie", "Poznámka"], lambda o, r: (o, r["poznamka"]))
+    DATABAZA.write_text("\n".join(out) + "\n", encoding="utf-8")
+
+
+def hladaj(argv):
+    q = " ".join(argv).lower()
+    nasiel = False
+    for o in odvetvia():
+        for r in citaj(o):
+            if q in (r["epost"] + "|" + r["orgnr"] + "|" + r["navn"]).lower():
+                nasiel = True
+                print(f"[{o}] {r['navn']} · {r['epost'] or '—'} · stav {r['stav']} · E1 {r['e1'] or '—'} · E2 {r['e2'] or '—'} · odpoveď {r['odpoved'] or '—'}"
+                      + (f" · {r['poznamka']}" if r["poznamka"] else "") + (f" · ďalej: {r['dalsi_krok']}" if r["dalsi_krok"] else ""))
+    if not nasiel:
+        print("nie je v databáze")
+
+
+def kontrola(argv):
+    """Sedí stav firiem s denníkom odoslaných? Nie je adresa niekde dvakrát?"""
+    from collections import Counter
+    chyby, zaznamy = [], log()
+    vs = [(o, r) for o in odvetvia() for r in citaj(o)]
+    for pole in ("epost", "orgnr"):
+        for k, v in Counter(r[pole].lower() for _, r in vs if r[pole]).items():
+            if v > 1:
+                chyby.append(f"{pole} {k} je v zoznamoch {v}×")
+    for k, v in Counter((z["epost"], z["typ"]) for z in zaznamy).items():
+        if v > 1:
+            chyby.append(f"{k[0]}: {k[1]} odoslané {v}×")
+    v_logu = {(z["orgnr"], z["epost"], z["typ"], z["datum"]) for z in zaznamy}
+    v_zoz = {(r["orgnr"], r["epost"].lower(), t.upper(), r[t]) for _, r in vs for t in ("e1", "e2") if r[t]}
+    nove_adresy = {r["orgnr"] for _, r in vs if " bounce" in r["poznamka"]}
+    chyby += [f"v zozname áno, v denníku nie: {x}" for x in sorted(v_zoz - v_logu)]
+    chyby += [f"v denníku áno, v zozname nie: {x}" for x in sorted(v_logu - v_zoz) if x[0] not in nove_adresy]
+    print("\n".join("CHYBA " + c for c in chyby) or f"kontrola OK · firiem {len(vs)} · odoslaných {len(zaznamy)}")
+    if chyby:
+        sys.exit(1)
 
 
 def prehlad(argv):
     kedy = dnes(argv)
     print(f"Dnes {kedy} · limit dňa {limit_dna(kedy)} (zahrievanie od {nast()['start_odosielania']})")
-    print(f"{'odvetvie':24} {'doplnit':>7} {'novy':>5} {'osobna':>7} {'e1':>4} {'e2':>4} {'zaujem':>7}  aktívne")
+    stlpce = ["doplnit", "novy", "osobna", "e1", "e2", "zaujem", "dialog", "nezaujem", "odhlaseny", "bez_odpovede", "bounce", "mimo"]
+    print(f"{'odvetvie':24} " + " ".join(f"{s[:8]:>8}" for s in stlpce) + "  aktívne")
     for o in odvetvia():
         rs = citaj(o)
-        p = lambda s: sum(1 for r in rs if r["stav"] == s)
-        print(f"{o:24} {p('doplnit'):>7} {p('novy'):>5} {p('osobna'):>7} {p('e1'):>4} {p('e2'):>4} {p('zaujem'):>7}  {'áno' if cfg(o).get('aktivne', True) else 'nie'}")
-    a = archiv()
-    if a:
-        from collections import Counter
-        print("archív:", dict(Counter(x["stav"] for x in a)))
+        print(f"{o:24} " + " ".join(f"{sum(r['stav'] == s for r in rs):>8}" for s in stlpce) + f"  {'áno' if cfg(o).get('aktivne', True) else 'nie'}")
+    databaza()
+    kontrola([])
 
 
 if __name__ == "__main__":
@@ -497,4 +643,5 @@ if __name__ == "__main__":
         sys.exit(__doc__)
     prikaz, argv = sys.argv[1], sys.argv[2:]
     {"zber": zber, "davka": davka, "odoslane": odoslane, "odpoved": odpoved,
-     "upratat": upratat, "weby": weby, "najdiweb": najdiweb, "webyzapis": webyzapis, "prehlad": prehlad, "doplnit": doplnit}.get(prikaz, lambda a: sys.exit(__doc__))(argv)
+     "upratat": upratat, "weby": weby, "najdiweb": najdiweb, "webyzapis": webyzapis, "prehlad": prehlad,
+     "databaza": databaza, "najdi": hladaj, "kontrola": kontrola, "doplnit": doplnit}.get(prikaz, lambda a: sys.exit(__doc__))(argv)

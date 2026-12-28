@@ -35,3 +35,4 @@
 - 2026-12-28 · nástroj · Weby firiem dohľadať podľa názvu (<nazov>.no) a uznať len pri zhode org. čísla/názvu na stránke, potom vytiahnuť všeobecnú adresu z kontaktnej stránky. Výsledky vždy prejsť očami (parkované domény).
 - 2026-12-28 · pasca · Nórsko § 15: reklamný e-mail na meno@firma.no je zakázaný aj v B2B, post@firma.no povolený (usmernenie Forbrukertilsynet 2.4).
 - 2026-12-28 · pasca · Gmail konektor prerába adresy webov v koncepte na google.com/url odkazy → doménu rozdeliť cez <span>.
+- 2026-12-28 · schéma · Databáza oslovených kontaktov: riadok sa nikdy nemaže, stav firmy + samostatný denník odoslaných = dve nezávislé poistky; zápis po každom e-maile; druhý zápis v ten istý deň sa odmietne. → `_nastroje/oslovovanie.py`
