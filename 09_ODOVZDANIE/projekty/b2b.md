@@ -8,7 +8,7 @@
 - **Schémy:** `07_SCHEMY/ODOSLAT_AKO_DOMENA.md`
 
 ## Stav
-**Naposledy:** 2026-12-28 (po) — **štart fitness centrami, celé Nórsko.** 169 použiteľných adries (Brreg + weby firiem), 1 142 firiem bez e-mailu, 71 len s osobnou adresou (neposielať). Šablóna v2 a prvá dávka 10 (Agder) = **10 konceptov v Gmaile, NEODOSLANÉ, čakajú na „áno“** → `02_PRACA/oslovovanie/davky/2026-12-28.md`. Rozhodnutie → `08_ROZHODNUTIA/2026-12-28_oslovovanie_fitness.md`.
+**Naposledy:** 2026-12-28 (po) — **štart fitness centrami, celé Nórsko.** 169 použiteľných adries (Brreg + weby firiem), 1 142 firiem bez e-mailu, 71 len s osobnou adresou (neposielať). Šablóna v3 a prvá dávka 10 (Agder) = **10 konceptov v Gmaile, NEODOSLANÉ, čakajú na „áno“** → `02_PRACA/oslovovanie/davky/2026-12-28.md`. Rozhodnutie → `08_ROZHODNUTIA/2026-12-28_oslovovanie_fitness.md`.
 
 **Predtým:** 2026-12-19 21:00 (so), okno „oslovovanie firiem“ — systém oslovovania po odvetviach postavený a otestovaný; doména overená a SPF zapnuté (spf/dkim/dmarc pass); šablóna sklenárstva schválená; hľadač smie brať aj zverejnené pracovné e-maily (so zdrojom). Nič neodoslané. Luk pokračuje cez týždeň v práci.
 
@@ -20,7 +20,7 @@
    - **Čaká na Luka:** a) šablóny E1+E2: **sklenarstva ✅ 19. 12.** (podpis Lukas Hric, „naturlig“ len pri čistiacich); zostáva treningove_centra, upratovacie_firmy, airbnb_prenajom · b) termín štartu (agent odporúča po 4. 1. 2027 — sviatky).
    - **Doména overená 19. 12.:** DKIM ✅, DMARC ✅ (p=REJECT), **SPF ✅ zapnuté 19. 12. 19:31** (štandard One.com `include:_custspf.one.com ~all`, cez Aida) → **overené 19:53: spf=pass, dkim=pass, dmarc=pass** — doména pripravená. Detail → README „Doména“.
    - **28. 12. — zistenia:** WebSearch e-maily nevracia; sieť je už otvorená, čítajú sa priamo weby firiem (`najdiweb`, `weby`). Sklenári s e-mailom v registri: celé Nórsko ~46 → pri nich tiež čítať weby. Ekra Glass: 23. 11. automatická odpoveď = Luk im už asi písal → overiť.
-   - **Po „áno“:** odoslať koncepty (`send_message` s draftId), potom `oslovovanie.py odoslane <orgnr…>`. Ut a st ďalšia dávka po 10; pripomienka po 4 prac. dňoch.
+   - **Po „áno“:** odoslať koncepty (`send_message` s draftId), potom `oslovovanie.py odoslane <orgnr…>`. Ut a st ďalšia dávka po 10; pripomienka po 5 prac. dňoch (Luk 28. 12.: po týždni jedna, potom už nič).
    - **Luk 28. 12.:** hotové e-maily chce ako **koncepty v Gmaile** agenta (isokor.agent) + databáza s vyhodnotením odpovedí (pozitívna / negatívna / pokračovať) — stavy už vie `oslovovanie.py odpoved`.
    - **PÔVODNÝ PLÁN (WebSearch neúčinný, viď vyššie):** pustiť `hladac-klientov` → doplniť e-maily k 164 firmám v stave `doplnit` (WebSearch, so zdrojom) + pridať firmy zo starého zoznamu 15 sklenárov. Brreg má e-mail len pri ~15–20 %.
    - Potom šablóny upratovacie_firmy a airbnb_prenajom na schválenie (treningove_centra ⏸).

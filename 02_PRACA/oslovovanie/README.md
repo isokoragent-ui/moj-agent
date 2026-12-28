@@ -17,7 +17,7 @@ Odvetvia teraz (Luk 28. 12.): zapnuté len **treningove_centra** (celé Nórsko,
 Nové odvetvie = nový priečinok s `odvetvie.json` + `SABLONA.md` (skopíruj susedný, zmeň kódy a text).
 
 ## Cesta jednej firmy
-`doplnit` (firma sedí, chýba e-mail) → `novy` → **E1** → po 4 prac. dňoch bez odpovede **E2** → po ďalších 7 prac. dňoch bez odpovede **archív „bez_odpovede“** (zmizne zo zoznamu, ostane v `ODOSLANE.csv`, už ju neoslovíme).
+`doplnit` (firma sedí, chýba e-mail) → `novy` → **E1** → po 5 prac. dňoch (týždeň, Luk 28. 12.) bez odpovede **E2** → po ďalších 7 prac. dňoch bez odpovede **archív „bez_odpovede“** (zmizne zo zoznamu, ostane v `ODOSLANE.csv`, už ju neoslovíme).
 Odpoveď kedykoľvek: `zaujem` (ostáva, ide do LUDIA.md / klienti) · `nezaujem` / `odhlaseny` / `bounce` → archív hneď.
 Max **2 e-maily na firmu**. Žiadne tretie „naháňanie“.
 
@@ -46,7 +46,7 @@ Max **2 e-maily na firmu**. Žiadne tretie „naháňanie“.
 - **Zdroj e-mailov:** Brreg + weby firiem (`najdiweb` → `webyzapis` → `weby`). Ku každej adrese sa ukladá URL. Adresy nehádať.
 - **„Desinfeksjon / desinfiserende“ v e-mailoch nepísať:** dezinfekčné prostriedky sú biocídy s vlastnými požiadavkami (miljodirektoratet.no). Písať „rengjøring“, „nøytraliserer lukt“.
 - **Pasca Gmail konektora:** adresu webu v texte prerobí na `google.com/url?q=…`. Koncept robiť cez `htmlBody` a doménu rozdeliť: `isokor-skandinavia<span>.no</span>`. Po prvom koncepte dávky vždy overiť `get_draft`.
-- Každý e-mail: kto píše (firma, meno, telefón) + veta o odhlásení („svar «nei takk»“). Odhlásenie = archív hneď, navždy.
+- Každý e-mail: kto píše (firma, meno, telefón) + veta, že netreba nič odhlasovať, príde najviac jedna pripomienka a po „nei takk“ nič (Luk 28. 12.). Tento sľub dodržať: po E2 už nikdy nepísať. Odhlásenie = archív hneď, navždy.
 - GDPR: oprávnený záujem (B2B ponuka relevantná k ich práci). V archíve ostáva len firma, doména a dátumy — celú adresu po uzavretí nedržíme.
 - **Nič neodchádza bez Lukovho „áno“** na konkrétnu dávku. Ceny v e-mailoch len schválené Lukom.
 
