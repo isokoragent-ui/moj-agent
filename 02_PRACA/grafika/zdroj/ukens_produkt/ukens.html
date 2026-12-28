@@ -102,7 +102,7 @@ function kort(tittel, sub) {
       ${U.flaske_foto ? `<div class="pfoto"><img src="${U.flaske_foto}"></div>` : `<img class="bottle" src="${U.flaske}">`}
     </div>
     <div class="price"><span class="now">${esc(U.na)}<small>kr</small></span><span class="was">før ${esc(U.for)} kr</span>
-      <span class="end">Ukens pris ${esc(U.slutt)} · rabatten trekkes automatisk i kassen</span></div>
+      <span class="end">Ukens pris ${esc(U.slutt)} · rabatten trekkes automatisk i kassen</span>${U.advarsel ? `<span class="end" style="color:#3c5a47;font-weight:600;font-size:calc(var(--small) * .8)">${esc(U.advarsel)}</span>` : ''}</div>
     <div class="foot"><div class="p">${esc(U.produkt)} ${esc(U.storrelse)} <span>· ${U.fordeler.map(esc).join(' · ')}</span></div><div class="u">${esc(U.url)}</div></div>
   </div>`;
 }

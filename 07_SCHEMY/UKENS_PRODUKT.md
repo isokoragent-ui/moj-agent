@@ -60,3 +60,8 @@ Celé video + hlas ostáva, titulky dole (`@top` = hore), cenový panel na zábe
 - ⚠️ Lina môže poslať verziu s **vpálenými titulkami** → grafiky zo snímok orezať nad titulky (`crop=1080:1240:0:0`), Reel bez vlastných titulkov; preklepy v jej titulku prekryť pásom (`drawbox`, nepriehľadný) + opravený text. Čierny koniec videa odstrihnúť (`select=gt(scene,0.2)` nájde strihy).
 - ⚠️ Sklad v Shopify nemusí sedieť so skutočnosťou (Fett: 9 vs. 40–45 ks) → pred kampaňou overiť s Lukom, inak sa produkt po pár predajoch „vypredá“.
 - Pri ukážke karuselu posielať Lukovi **všetkých 6 slajdov**, nie výber (11. 12. myslel, že karusel chýba).
+
+## Pasce z 28. 12. 2026 (č. 4 Lotos Standard)
+- ⚠️ **Výrobok s klasifikáciou (SDS oddiel 2)** → do každého príspevku, e-mailu aj Story obrázka vety o nebezpečenstve; v JSON pole `advarsel`. Skontrolovať video: horľavý výrobok nesmie stáť pri sviečke/ohni.
+- `reel_hlas.py --cena-y=190` dá cenový panel hore (keď sú dole vpálené titulky). Emoji v titulkoch videa nejdú (štvorček).
+- Logo CapCut v rohu → orezať `crop=536:952:20:72` (zdroj 576×1024).
