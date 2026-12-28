@@ -4,7 +4,8 @@ pridajú sa titulky, na záverečnom zábere produktu cenový panel a posledný 
 aby sa cena dala prečítať (zvuk sa na konci stlmí).
 Použitie: python3 reel_hlas.py <video.mp4> <vystup.mp4> --cena-od=12 --zmrazit=2.5 \
           --cena="−20 %|119,20 kr|før 149 kr|t.o.m. fredag 11. desember|isokor-skandinavia.no" \
-          "0-3.9:Text" "3.9-8:Text" ... ["12-99:Text@top"]"""
+          "0-3.9:Text" "3.9-8:Text" ... ["12-99:Text@top"]
+--cena-y=<px> posunie cenový panel (predvolene 1290 = dole; 190 = hore)."""
 import subprocess, sys, tempfile
 from PIL import Image, ImageDraw, ImageFont
 
@@ -50,7 +51,7 @@ def caption(text, pos, path):
 def cena_panel(spec, path):
     pct, na, foer, slutt, url = spec.split("|")
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    x0, x1, y0, y1 = 70, W - 70, 1290, 1720
+    y0 = int(opts.get("--cena-y", 1290)); x0, x1, y1 = 70, W - 70, y0 + 430
     d.rounded_rectangle([x0, y0, x1, y1], 36, fill=CREAM + (246,))
     r = 125; cx, cy = x0 + 40 + r, y0 + 40 + r
     d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=RED)
@@ -76,6 +77,6 @@ if "--cena" in opts:
     flt.append(f"[{last}][{n}:v]overlay=0:0:enable='gte(t,{cena_od})'[v{n}]"); last = f"v{n}"; n += 1
 flt.append(f"[0:a]apad=pad_dur={zmraz},afade=t=out:st={dlzka - 0.8}:d={0.8 + zmraz * 0.6}[a]")
 subprocess.run(["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex", ";".join(flt), "-map", f"[{last}]", "-map", "[a]",
-                "-t", str(total), "-c:v", "libx264", "-crf", "19", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k",
+                "-t", str(total), "-c:v", "libx264", "-crf", "19", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-ar", "44100",
                 "-movflags", "+faststart", out], check=True)
 print(out, round(total, 1), "s")

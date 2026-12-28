@@ -1,0 +1,55 @@
+{
+  "slug": "lotos",
+  "uke": "28. des. – 1. jan.",
+  "slutt": "t.o.m. fredag 1. januar",
+  "produkt": "Isokor Lotos Standard",
+  "storrelse": "500 ml",
+  "flaske": "flaska_kjol_web.png",
+  "foto": "foto/lotos_sko_draper.jpg",
+  "tittel": "La vannet prelle av",
+  "undertittel": "Usynlig impregnering for klær, sko, skinn og tekstiler.",
+  "for": "249",
+  "na": "199,20",
+  "fordeler": [
+    "Vannavstøtende",
+    "Puster fortsatt"
+  ],
+  "steg": [
+    {
+      "foto": "foto/lotos_sko_rene.jpg",
+      "nr": "1",
+      "tittel": "Start med rene sko og klær",
+      "tekst": "Fjern smuss først – da fester impregneringen seg best.",
+      "pos": 55
+    },
+    {
+      "foto": "foto/lotos_bukse_spray.jpg",
+      "nr": "2",
+      "tittel": "Spray jevnt på",
+      "tekst": "Ute eller i et godt luftet rom, unna varme og åpen flamme.",
+      "pos": 60
+    },
+    {
+      "foto": "foto/lotos_bukse_torr.jpg",
+      "nr": "3",
+      "tittel": "La det tørke",
+      "tekst": "Klart til bruk etter 2–3 timer. Vent 24 timer for best holdbarhet.",
+      "pos": 50
+    },
+    {
+      "foto": "foto/lotos_bukse_vann.jpg",
+      "nr": "4",
+      "tittel": "Ut i vått vær",
+      "tekst": "Vannet preller av, og stoffet puster fortsatt. Holder i ca. 2–3 vask.",
+      "pos": 60
+    }
+  ],
+  "karusell_forside": "Slik impregnerer du sko og turklær",
+  "url": "isokor-skandinavia.no",
+  "flaske_foto": "foto/lotos_interior.jpg",
+  "epost_tittel": "La vannet prelle av",
+  "epost_tekst": "Usynlig impregnering for sko, klær og sofa. Stoffet puster fortsatt.",
+  "epost_knapp": "Se tilbudet",
+  "epost_foto": "foto/lotos_interior.jpg",
+  "advarsel": "Meget brannfarlig. Gir alvorlig øyeirritasjon. Kan forårsake døsighet eller svimmelhet."
+}
