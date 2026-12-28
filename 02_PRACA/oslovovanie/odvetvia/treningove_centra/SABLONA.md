@@ -1,17 +1,23 @@
-# Šablóna — tréningové centrá · NÁVRH (čaká na Lukovo schválenie)
-Uhol: šatne, sprchy, stroje, podložky — čistota bez ostrej chémie a pachu. Konkrétne produkty a ceny doplní Luk.
+# Šablóna — tréningové centrá · NÁVRH v2 28. 12. 2026 (podľa Lukovho zadania; čaká na „áno“)
+3 produkty: EcoNeutral (pach potu), Fett- og flekkfjerner = Cleaner (závažia, kov aj guma), Baderomsrens (sprchy).
+„Desinfeksjon“ NEPÍSAŤ — dezinfekčný prostriedok je biocíd a podlieha schváleniu. „Naturlig“ áno (je na etikete), „100 %“ nie (rozhodnutie 30. 10.).
+Názov firmy v texte zámerne nie je — registrovaný názov sa často líši od názvu centra (BOX1 AS = Gymbox).
 
 ## E1-predmet
-Renhold av garderobe og treningsutstyr – uten sterk kjemi
+Svettelukt og fettmerker på treningsutstyr – et naturlig alternativ
 
 ## E1
 Hei,
 
-Jeg tar kontakt med {firma} fordi treningssentre har mye renhold: garderober, dusjer, apparater og matter – ofte med sterke midler som lukter og sliter på overflatene.
+Jeg heter Lukas og jobber i Isokor Skandinavia i Agder. Vi leverer naturlige rengjøringsmidler basert på planteekstrakter og oljer, og jeg tror disse tre kan være nyttige hos dere:
 
-Isokor Skandinavia i Agder leverer naturlige rengjøringsmidler basert på vegetabilske oljer og naturlige ekstrakter, uten skarp kjemisk lukt. Medlemmene merker forskjellen, og de ansatte slipper å puste inn sterke damper.
+- EcoNeutral: nøytraliserer svettelukt på benker, i garderoben og i treningssko. Trenger ikke skylles.
+- Fett- og flekkfjerner: tar fettmerker og fingeravtrykk på manualer, håndtak og vektskiver, både i metall og gummi.
+- Baderomsrens: for dusjer, fliser og servanter.
 
-Kan jeg sende dere en kort oversikt over hvilke produkter som passer til garderobe og utstyr, og hva det koster for bedrifter?
+Har dere andre overflater som er vanskelige å holde rene, finner vi gjerne en løsning sammen.
+
+Høres dette interessant ut? Svar gjerne på denne e-posten, så sender jeg mer informasjon og priser for bedrifter.
 
 Med vennlig hilsen
 Lukas Hric
@@ -21,14 +27,14 @@ Isokor Skandinavia AS · Agder
 Ønsker dere ikke flere e-poster fra oss, svar «nei takk», så sletter vi dere fra listen.
 
 ## E2-predmet
-Re: Renhold av garderobe og treningsutstyr – uten sterk kjemi
+Re: Svettelukt og fettmerker på treningsutstyr – et naturlig alternativ
 
 ## E2
 Hei igjen,
 
-En kort oppfølging. Hvem hos {firma} bestemmer over renholdsmidler – daglig leder eller renholdsfirmaet dere bruker?
+En kort oppfølging av e-posten min. Hvem hos dere har ansvar for renhold og innkjøp av rengjøringsmidler?
 
-Et navn holder, så tar jeg kontakt direkte.
+Svar gjerne kort, så vet jeg om jeg skal sende mer informasjon.
 
 Med vennlig hilsen
 Lukas Hric
