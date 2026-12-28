@@ -10,7 +10,7 @@
 
 | Firma | E-mail | Odoslané | Pripomienka od | Poznámka |
 |---|---|---|---|---|
-| 3 T PIRBADET AS (Trondheim) | 3t@3t.no | 2026-12-28 | 2027-01-04 |  |
+| 3 T PIRBADET AS (Trondheim) | 3t@3t.no | 2026-12-28 | 2027-01-04 | 2026-12-28 autoodpoved: potvrdenie prijatia, ticket #47863703, cez sviatky odpovedia neskôr |
 | ACTIN TRENINGSSENTER AS (Sarpsborg) | post@actintrening.no | 2026-12-28 | 2027-01-04 |  |
 | ACTIO TRENING AS (Kinn) | post@actiotrening.no | 2026-12-28 | 2027-01-04 |  |
 | ACTIVE TRENING AS (Fredrikstad) | kontakt@activetrening.no | 2026-12-28 | 2027-01-04 |  |
