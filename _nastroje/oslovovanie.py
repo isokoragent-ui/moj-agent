@@ -11,8 +11,7 @@ DATABÁZA = jediný zdroj pravdy (odoslaná pošta sa neprehľadáva):
   DATABAZA.md              čitateľný prehľad pre Luka, vyrába sa sám po každej zmene
 Postup a pravidlá → 02_PRACA/oslovovanie/README.md
 
-NIČ NEODOSIELA. Dávka je len návrh pre Luka; odosiela hlavné okno cez
-Gmail (salg@) až po „áno“.
+NIČ NEODOSIELA. Odosiela hlavné okno cez Gmail (salg@) → pravidlá v README.
 
     python3 _nastroje/oslovovanie.py prehlad
     python3 _nastroje/oslovovanie.py zber sklenarstva [--max 40] [--aj-bez-emailu] [--aj-enk]
@@ -414,13 +413,14 @@ def sablona(odv):
 def davka(argv):
     kedy = dnes(argv)
     n = nast()
-    limit = int(argv[argv.index("--pocet") + 1]) if "--pocet" in argv else limit_dna(kedy)
+    limit = int(argv[argv.index("--pocet") + 1]) if "--pocet" in argv else max(0, limit_dna(kedy) - sum(z["datum"] == kedy.isoformat() for z in log()))
     vyber, zaznamy, stop = [], log(), []
     # 1) pripomienky, ktoré sú na rade (E1 pred ≥ N pracovnými dňami, bez odpovede)
     for o in odvetvia():
         for r in citaj(o):
             if r["stav"] == "e1" and prac_dni(date.fromisoformat(r["e1"]), kedy) >= n["pripomienka_po_prac_dnoch"]:
                 p = prekazka(r, "E2", zaznamy)
+                p = p or ("" if n.get("pripomienky_schvalene") else "pripomienky ešte Luk neschválil")
                 stop.append((r, p)) if p else vyber.append((o, r, "E2"))
     # 2) noví — striedavo z odvetví, ktoré sú zapnuté, najbližšie obce najprv
     rady, adresy = {}, set()
