@@ -4,7 +4,7 @@
 
 **Stav:** návrh odpovede pripravený, odosiela Luk (najprv v Messengeri „Prijať“). Ceny ani termíny nesľúbené.
 
-## Návrh odpovede
+## Návrh odpovede (v2, podľa Luka)
 Dobrý deň, Tomáš,
 
 ďakujem za správu, som rád, že vás to zaujalo.
@@ -17,17 +17,19 @@ Podobne by sa dalo nastaviť to, čo píšete:
 – reporty: príjmy, výdavky, DPH, nezaplatené faktúry
 – kontrolné hlásenie: pripraví a skontroluje podklady, podanie ostáva na vás alebo na účtovníčke
 
-Úprimne, české prostredie som zatiaľ nenastavoval, takže by sme začali menšou skúškou na pár dokladoch. Záleží hlavne na tom, aký program používate. Fakturoid má na AI vlastné oficiálne napojenie, pre Pohodu a ABRA Flexi existujú riešenia od iných vývojárov, tie by som najprv overil. Neskôr sa dá pridať napríklad pošta, kalendár alebo sledovanie zákaziek.
+Sú dve cesty. Buď sa agent napojí na program, ktorý už používate, ak to program umožňuje. Alebo faktúry vytvára priamo v PDF, pripraví ich na odoslanie e-mailom a vedie si vlastnú databázu, kde je všetko priradené ku klientom a projektom.
 
-Napíšte mi, prosím:
-1. V akom programe dnes fakturujete a účtujete?
-2. Koľko prijatých a vydaných faktúr máte približne za mesiac?
-3. Čo vám dnes zaberá najviac času?
+České prostredie som zatiaľ nenastavoval, preto by som sa chcel spýtať:
+1. Ako je to u vás s e-faktúrou? V niektorých krajinách je už povinná. Používate ju, alebo faktúry posielate v PDF?
+2. V akom programe dnes fakturujete a účtujete, ak nejaký máte?
+3. Čo potrebujete vyriešiť ako prvé?
 
-Podľa toho vám navrhnem, čím začať a čo by to obnášalo. Nezáväzne, samozrejme.
+Začali by sme tým, čo potrebujete teraz, najprv malou skúškou na pár dokladoch. Potom sa dajú postupne pridávať ďalšie veci, napríklad sledovanie zákaziek, pošta, kalendár alebo ďalšie projekty. Buď si ich nastavíte sami, alebo vám ich nastavíme my.
 
 S pozdravom
 Lukas
+
+*Počet faktúr za mesiac sa spýtať až neskôr (Luk).*
 
 ## Podklady: české systémy (vyhľadané 29. 12. 2026, nič nevyskúšané)
 | Systém | Napojenie na Claude |
