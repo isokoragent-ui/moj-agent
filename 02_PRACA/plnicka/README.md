@@ -14,3 +14,7 @@ Pred použitím má návrh pozrieť kvalifikovaný človek. Povinnosti pri stá�
 
 ## ĎALŠÍ KROK
 Luk pošle rozmery (st 30. 12.): priemer, výška, vnútorný priemer hrdla oboch fliaš → upraviť model.
+
+## Ďalšie možnosti (Luk 29. 12. chcel viac návrhov) → `plnicka_moznosti.png`
+A) váha + kohút (odporúčané na začiatok, prvá skúška 25 l) · B) plniaca zátka s odvzdušnením · C) odmerný valec + trojcestný ventil (valec celý pod bandaskou; odporúčaný ďalší krok) · D) hadicové čerpadlo (bandaska na zemi, elektrika) · E) pôvodná štvorica s plavákom — na jednu bandasku (50 fliaš) zbytočne zložitá.
+Časy sú odhad. **Luk ešte nevybral**; otázka: koľko fliaš naraz z jedného produktu.
