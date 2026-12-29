@@ -440,7 +440,7 @@ def davka(argv):
         for o in list(rady):
             if rady[o] and len(vyber) < limit:
                 vyber.append((o, rady[o].pop(0), "E1"))
-    vyber = vyber[:max(limit, sum(1 for v in vyber if v[2] == "E2"))]
+    vyber = vyber[:limit]        # pripomienky majú prednosť, ale denný limit platí aj pre ne
     DAVKY.mkdir(exist_ok=True)
     f = DAVKY / f"{kedy.isoformat()}.md"
     out = [f"# Dávka {kedy.isoformat()} — {len(vyber)} e-mailov (limit dňa {limit})",

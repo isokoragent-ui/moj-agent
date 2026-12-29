@@ -2,11 +2,11 @@
 
 *Vyrába sa sama z `kontakty.csv` a `ODOSLANE.csv` — ručne neupravovať.*
 
-**Spolu odoslaných e-mailov:** 30 · **posledný:** 2026-12-29
+**Spolu odoslaných e-mailov:** 40 · **posledný:** 2026-12-29
 
 ## 💬 Prebieha dialóg / majú záujem — 0
 
-## 📤 Prvý e-mail odoslaný, čakáme — 30
+## 📤 Prvý e-mail odoslaný, čakáme — 40
 
 | Firma | E-mail | Odoslané | Pripomienka od | Poznámka |
 |---|---|---|---|---|
@@ -40,6 +40,16 @@
 | BOOST TRENING AS (Haugesund) | post@boosttrening.no | 2026-12-29 | 2027-01-05 |  |
 | BOX1 AS (Fredrikstad) | info@gymbox.no | 2026-12-29 | 2027-01-05 |  |
 | BYGDAGYM AS (Bjørnafjorden) | hei@bygdagym.no | 2026-12-29 | 2027-01-05 |  |
+| BØRDI AS (Sunnfjord) | post@bordi.no | 2026-12-29 | 2027-01-05 |  |
+| CALMA FITNESS DA (Modum) | post@calmafitness.no | 2026-12-29 | 2027-01-05 |  |
+| COACH JOAKIM JACOBSEN (Stavanger) | post@crossfitask.no | 2026-12-29 | 2027-01-05 |  |
+| CORE FIT AS (Time) | hei@corefit.no | 2026-12-29 | 2027-01-05 |  |
+| CROSSFIT CENTRUM AS (Stavanger) | post@crossfitcentrum.no | 2026-12-29 | 2027-01-05 | 2026-12-29 autoodpoved: odpovedajú do 2–4 prac. dní; píšu z crossfitcentrum@gmail.com |
+| CROSSFIT ELVERUM AS (Elverum) | info@crossfitelverum.no | 2026-12-29 | 2027-01-05 |  |
+| CROSSFIT VOLDA AS (Volda) | post@crossfitvolda.no | 2026-12-29 | 2027-01-05 |  |
+| CROSSFIT ØYRO AS (Bjørnafjorden) | post@crossfitoyro.no | 2026-12-29 | 2027-01-05 |  |
+| DELTA IFORM AS (Karasjok) | post@deltaiform.no | 2026-12-29 | 2027-01-05 |  |
+| DENLANGU MUAY THAI AS (Lillestrøm) | post@denlangumuaythai.no | 2026-12-29 | 2027-01-05 |  |
 
 ## 🔔 Pripomienka odoslaná — ďalej už nepíšeme — 0
 
@@ -67,20 +77,10 @@
 | TROMSØ GOLFSENTER AS (Tromsø) | post@tromsogolfsenter.no | treningove_centra | mimo – nie je klasické fitness |
 | VESTERÅLEN PADEL AS (Hadsel) | post@vesteralenpadel.no | treningove_centra | mimo – nie je klasické fitness |
 
-## 🕓 Pripravené na oslovenie — 153
+## 🕓 Pripravené na oslovenie — 143
 
 | Firma | E-mail | Odvetvie | Poznámka |
 |---|---|---|---|
-| BØRDI AS (Sunnfjord) | post@bordi.no | treningove_centra |  |
-| CALMA FITNESS DA (Modum) | post@calmafitness.no | treningove_centra |  |
-| COACH JOAKIM JACOBSEN (Stavanger) | post@crossfitask.no | treningove_centra |  |
-| CORE FIT AS (Time) | hei@corefit.no | treningove_centra |  |
-| CROSSFIT CENTRUM AS (Stavanger) | post@crossfitcentrum.no | treningove_centra |  |
-| CROSSFIT ELVERUM AS (Elverum) | info@crossfitelverum.no | treningove_centra |  |
-| CROSSFIT VOLDA AS (Volda) | post@crossfitvolda.no | treningove_centra |  |
-| CROSSFIT ØYRO AS (Bjørnafjorden) | post@crossfitoyro.no | treningove_centra |  |
-| DELTA IFORM AS (Karasjok) | post@deltaiform.no | treningove_centra |  |
-| DENLANGU MUAY THAI AS (Lillestrøm) | post@denlangumuaythai.no | treningove_centra |  |
 | DRIV TRENING AS (Oslo) | post@drivtrening.no | treningove_centra |  |
 | DROTTNINGBORG VGS AS (Grimstad) | post@drottningborg.vgs.no | airbnb_prenajom |  |
 | E-GYM BRYNE AS (Hå) | post@egymbryne.no | treningove_centra |  |

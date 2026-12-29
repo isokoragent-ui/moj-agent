@@ -40,9 +40,9 @@ Max **2 e-maily na firmu**. Žiadne tretie „naháňanie“.
 
 ## Denný rytmus (po–pi, ráno)
 1. `python3 _nastroje/oslovovanie.py upratat` — uzavrie tých, čo sa neozvali ani po pripomienke.
-2. Hlavné okno prejde `label:salg` → odpovede zapíše `odpoved <orgnr> …`.
+2. Hlavné okno prejde `label:salg OR subject:Svettelukt` + nedoručenky (odpoveď môže prísť aj z gmailu firmy a bez štítka Salg) → odpovede zapíše `odpoved <orgnr> …`.
 3. `python3 _nastroje/oslovovanie.py davka` → `davky/<dnes>.md` (najprv pripomienky, potom noví striedavo z odvetví).
-4. **Trvalý súhlas (Luk 29. 12.):** fitness centrá, prvý e-mail E1, schválený text v3, v rámci denného limitu → pripraviť aj odoslať každý pracovný deň **bez schvaľovania dávky**. Čokoľvek iné (zmena textu, iné odvetvie, pripomienky E2 kým `pripomienky_schvalene` = false, odpovede ľuďom, ceny) → najprv „áno“.
+4. **Trvalý súhlas (Luk 29. 12.):** fitness centrá, prvý e-mail E1 (text v3) aj jedna pripomienka E2 po týždni, v rámci denného limitu → pripraviť aj odoslať každý pracovný deň **bez schvaľovania dávky**. Čokoľvek iné (zmena textu, iné odvetvie, odpovede ľuďom, ceny) → najprv „áno“.
 5. Agent pripraví koncepty a **odošle ich** (`send_message` s draftId), medzi e-mailmi **pauza 1–2 minúty**, nikdy naraz (Luk 28. 12.). Po KAŽDOM e-maile hneď `odoslane <orgnr>:<gmail-vlákno>`, až potom ďalší. Pred pripomienkami najprv vyhodnotiť odpovede (krok 2). E2 ide do rovnakého vlákna (stĺpec `vlakno`).
 6. Keď dochádzajú `novy`: hľadač klientov doplní e-maily (`doplnit`) alebo nazbiera ďalšie (`zber`).
 
