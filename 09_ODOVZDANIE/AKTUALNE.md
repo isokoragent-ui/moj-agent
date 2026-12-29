@@ -12,7 +12,7 @@
 | 🧾 Účtovníctvo (AS + živnosť) | `/projekt uctovnictvo` | 28. 12. #1054 ↔ PostNord 4368732 spárované · 22. 12.: jazda Sandefjord zapísaná; **jazdy na Myru doplniť cez sviatky** (prehľad v `02_PRACA/kjorebok/navrh/`) · spor o nájom Vegårshei ⏸ po Novom roku (3. reklamácia; jan. faktúra splatná 1. 1.) · 18. 12. #1053 ↔ PostNord 4353869 spárované; **Entelios 5 671 (splatná 21. 12.) nezaplatená — Luk zaplatí do st 30. 12.**, potom overiť; 18 dokladov Na tlač; pošta upratená (15. 12.: ďalších 6 do koša; nájom dec. zaplatený, PayPal OK); rozvaha čaká na závierku 2025 |
 | 🏡 Hytteservice | `/projekt hytteservice` | beží od 29. 10.; overiť ceny vzhľadom na MVA; Luk rozdistribuuje reklamu |
 | 🤝 Obchod B2B | `/projekt b2b` | 28. 12.: **štart oslovovania fitness centier** (celé Nórsko, 169 adries); 40 e-mailov odoslaných (28.–29. 12.); ďalej automaticky po–pi 9:17; veľkoobchodný cenník čaká na Lukovu tabuľku · follow-up Fermin a Halvor |
-| 🧩 HUGSA (firemný agent) | `/projekt hugsa` | Luk premýšľa — moduly nestavať; otvorené otázky a)–c) |
+| 🧩 HUGSA (firemný agent) | `/projekt hugsa` | 29. 12.: **prvý dopyt z Česka (T. Kalivoda)** — návrh odpovede hotový, odosiela Luk · Luk premýšľa — moduly nestavať; otvorené otázky a)–c) |
 | 🧵 Skredderstuen | `/projekt skredderstuen` | 25. 12.: **Etsy strihy na mieru** — dokončené s Monikiným agentom ✅ · 20. 12.: mazivá vybrané (Super Lube 21030 z TOOLS, olej Sipmed 15 z amatec.no — Luk kúpi) · Luk zmeria dutinku cievky a čelo stola |
 | 📚 Štúdium majetku | `/projekt majetok` | zapisovať oblasť + hodiny pri príjmoch; B2B zoznam sameie ⏸ |
 
