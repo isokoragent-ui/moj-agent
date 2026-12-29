@@ -5,6 +5,7 @@
   "_zahrievanie": "index = týždeň od štartu; po 6. týždni ostáva posledné číslo. Zvýšiť len ak bounce < 3 % a žiadna sťažnosť.",
   "dni_odosielania": "po–pi, ráno 8–10 Oslo (najlepšie ut–št)",
   "pripomienka_po_prac_dnoch": 5,
+  "pripomienky_schvalene": false,
   "bez_odpovede_po_prac_dnoch": 7,
   "max_emailov_na_firmu": 2
 }

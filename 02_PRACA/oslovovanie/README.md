@@ -42,8 +42,8 @@ Max **2 e-maily na firmu**. Žiadne tretie „naháňanie“.
 1. `python3 _nastroje/oslovovanie.py upratat` — uzavrie tých, čo sa neozvali ani po pripomienke.
 2. Hlavné okno prejde `label:salg` → odpovede zapíše `odpoved <orgnr> …`.
 3. `python3 _nastroje/oslovovanie.py davka` → `davky/<dnes>.md` (najprv pripomienky, potom noví striedavo z odvetví).
-4. **Luk prečíta dávku a povie „áno“** (môže vyškrtnúť firmy).
-5. Agent pripraví koncepty → Luk ich schváli („áno“ na konkrétnu dávku) → **odosiela agent** (`send_message` s draftId), medzi e-mailmi **pauza 1–2 minúty**, nikdy naraz (Luk 28. 12.). Po KAŽDOM e-maile hneď `odoslane <orgnr>:<gmail-vlákno>`, až potom ďalší. Pred pripomienkami najprv vyhodnotiť odpovede (krok 2). E2 ide do rovnakého vlákna (stĺpec `vlakno`).
+4. **Trvalý súhlas (Luk 29. 12.):** fitness centrá, prvý e-mail E1, schválený text v3, v rámci denného limitu → pripraviť aj odoslať každý pracovný deň **bez schvaľovania dávky**. Čokoľvek iné (zmena textu, iné odvetvie, pripomienky E2 kým `pripomienky_schvalene` = false, odpovede ľuďom, ceny) → najprv „áno“.
+5. Agent pripraví koncepty a **odošle ich** (`send_message` s draftId), medzi e-mailmi **pauza 1–2 minúty**, nikdy naraz (Luk 28. 12.). Po KAŽDOM e-maile hneď `odoslane <orgnr>:<gmail-vlákno>`, až potom ďalší. Pred pripomienkami najprv vyhodnotiť odpovede (krok 2). E2 ide do rovnakého vlákna (stĺpec `vlakno`).
 6. Keď dochádzajú `novy`: hľadač klientov doplní e-maily (`doplnit`) alebo nazbiera ďalšie (`zber`).
 
 ## Prečo práve takto (prieskum 19. 12.)
@@ -65,7 +65,8 @@ Max **2 e-maily na firmu**. Žiadne tretie „naháňanie“.
 - **Pasca Gmail konektora:** adresu webu v texte prerobí na `google.com/url?q=…`. Koncept robiť cez `htmlBody` a doménu rozdeliť: `isokor-skandinavia<span>.no</span>`. Po prvom koncepte dávky vždy overiť `get_draft`.
 - Každý e-mail: kto píše (firma, meno, telefón) + veta, že netreba nič odhlasovať, príde najviac jedna pripomienka a po „nei takk“ nič (Luk 28. 12.). Tento sľub dodržať: po E2 už nikdy nepísať. Odhlásenie = uzavreté hneď, navždy.
 - GDPR: oprávnený záujem (B2B ponuka relevantná k ich práci). Všeobecnú adresu firmy držíme aj po uzavretí — práve preto, aby sme im už nenapísali (Luk 28. 12.; ruší pôvodné „len doména“).
-- **Nič neodchádza bez Lukovho „áno“** na konkrétnu dávku. Ceny v e-mailoch len schválené Lukom.
+- **Nič neodchádza bez Lukovho „áno“** — výnimka je len trvalý súhlas v kroku 4.
+- **STOP — neodosielať a povedať Lukovi:** `kontrola` hlási CHYBA · niekto sa sťažuje · 2 a viac nedoručených z jednej dávky · nórsky sviatok alebo víkend. Ceny v e-mailoch len schválené Lukom.
 
 ## Doména isokor-skandinavia.no — overené 19. 12. 2026
 Z hlavičiek skutočných e-mailov odoslaných cez One.com (27. 10. a 23. 11., `Authentication-Results` od Gmailu aj One.com):
