@@ -2,11 +2,11 @@
 
 *Vyrába sa sama z `kontakty.csv` a `ODOSLANE.csv` — ručne neupravovať.*
 
-**Spolu odoslaných e-mailov:** 20 · **posledný:** 2026-12-28
+**Spolu odoslaných e-mailov:** 30 · **posledný:** 2026-12-29
 
 ## 💬 Prebieha dialóg / majú záujem — 0
 
-## 📤 Prvý e-mail odoslaný, čakáme — 20
+## 📤 Prvý e-mail odoslaný, čakáme — 30
 
 | Firma | E-mail | Odoslané | Pripomienka od | Poznámka |
 |---|---|---|---|---|
@@ -30,6 +30,16 @@
 | LILLESAND TRENINGSSENTER AS (Lillesand) | hei@lillesandtreningssenter.no | 2026-12-28 | 2027-01-04 |  |
 | MANDAL TRENINGSSENTER AS (Lindesnes) | post@mandaltreningssenter.no | 2026-12-28 | 2027-01-04 |  |
 | SØGNE ACTIVE AS (Kristiansand) | post@sogneactive.no | 2026-12-28 | 2027-01-04 |  |
+| ARENA TRENINGSSENTER AS (Stavanger) | post@arena-treningssenter.no | 2026-12-29 | 2027-01-05 |  |
+| ASKIM TRENING OG HELSE AS (Indre Østfold) | kundesenter@sporty.no | 2026-12-29 | 2027-01-05 |  |
+| ASKIM TRENINGSSENTER AS (Indre Østfold) | post@askimtreningssenter.no | 2026-12-29 | 2027-01-05 |  |
+| AUKRA TRENINGSSENTER AS (Aukra) | post@aukratreningssenter.no | 2026-12-29 | 2027-01-05 |  |
+| AURA TRENING OG HELSE AS (Aurskog-Høland) | post@auratrening.no | 2026-12-29 | 2027-01-05 |  |
+| BJERKA KRAFTSTASJON AS (Hemnes) | post@bjerkakraftstasjon.no | 2026-12-29 | 2027-01-05 |  |
+| BJØRGEN TRENINGSSENTER AS (Midtre Gauldal) | post@bjorgen-treningssenter.no | 2026-12-29 | 2027-01-05 |  |
+| BOOST TRENING AS (Haugesund) | post@boosttrening.no | 2026-12-29 | 2027-01-05 |  |
+| BOX1 AS (Fredrikstad) | info@gymbox.no | 2026-12-29 | 2027-01-05 |  |
+| BYGDAGYM AS (Bjørnafjorden) | hei@bygdagym.no | 2026-12-29 | 2027-01-05 |  |
 
 ## 🔔 Pripomienka odoslaná — ďalej už nepíšeme — 0
 
@@ -57,20 +67,10 @@
 | TROMSØ GOLFSENTER AS (Tromsø) | post@tromsogolfsenter.no | treningove_centra | mimo – nie je klasické fitness |
 | VESTERÅLEN PADEL AS (Hadsel) | post@vesteralenpadel.no | treningove_centra | mimo – nie je klasické fitness |
 
-## 🕓 Pripravené na oslovenie — 163
+## 🕓 Pripravené na oslovenie — 153
 
 | Firma | E-mail | Odvetvie | Poznámka |
 |---|---|---|---|
-| ARENA TRENINGSSENTER AS (Stavanger) | post@arena-treningssenter.no | treningove_centra |  |
-| ASKIM TRENING OG HELSE AS (Indre Østfold) | kundesenter@sporty.no | treningove_centra |  |
-| ASKIM TRENINGSSENTER AS (Indre Østfold) | post@askimtreningssenter.no | treningove_centra |  |
-| AUKRA TRENINGSSENTER AS (Aukra) | post@aukratreningssenter.no | treningove_centra |  |
-| AURA TRENING OG HELSE AS (Aurskog-Høland) | post@auratrening.no | treningove_centra |  |
-| BJERKA KRAFTSTASJON AS (Hemnes) | post@bjerkakraftstasjon.no | treningove_centra |  |
-| BJØRGEN TRENINGSSENTER AS (Midtre Gauldal) | post@bjorgen-treningssenter.no | treningove_centra |  |
-| BOOST TRENING AS (Haugesund) | post@boosttrening.no | treningove_centra |  |
-| BOX1 AS (Fredrikstad) | info@gymbox.no | treningove_centra |  |
-| BYGDAGYM AS (Bjørnafjorden) | hei@bygdagym.no | treningove_centra |  |
 | BØRDI AS (Sunnfjord) | post@bordi.no | treningove_centra |  |
 | CALMA FITNESS DA (Modum) | post@calmafitness.no | treningove_centra |  |
 | COACH JOAKIM JACOBSEN (Stavanger) | post@crossfitask.no | treningove_centra |  |
