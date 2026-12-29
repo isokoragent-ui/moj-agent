@@ -13,5 +13,6 @@ najprv sa sem pozrie. Sľuby, ktoré tu nie sú, neexistujú.*
 | Fermin Bjerke Rodriguez | majiteľ firmy **Profilco** — možný B2B partner (sklenené systémy: čistenie, impregnácia, hrdzavé škvrny) | osobne (Boligmesse Fornebu), telefón, e-mail | telefonát zač. novembra 2026 (bol på reise); follow-up e-mail odoslaný 23. 11. (Luk ručne) | dohoda: stretnúť sa v novembri alebo po Novom roku → `02_PRACA/emaily/2026-11-23_Fermin_Profilco_oppfolging_messe.md` |
 | kategorikoordinátor Sunkost (meno doplniť) | reťazec Sunkost — možný odberateľ série pre domácnosť | e-mail (priamy kontakt) | e-mail odoslaný 26. 11. 2026 (Luk ručne, s vlastnými úpravami) | čakám na odpoveď; ponúkame info, produktové listy, certifikáty, vzorky → `02_PRACA/emaily/2026-11-26_Sunkost_kategorikoordinator.md` |
 | Esso Vegårshei | benzínová stanica na Vegårshei (Heiveien 871) — odberateľ produktov Isokor (AS) | osobne | 24. 11. 2026 — Faktura 21: 4× GreenGuard, 400 kr s MVA, splatná 29. 11. | čakám platbu Faktury 21 do 29. 11.; **Følgeseddel 1** (24. 11.): 15× Antifog 100 ml, 750 kr s MVA → po podpise faktúra |
+| Tomáš Kalivoda | Česko — záujemca o účtovníctvo s AI (HUGSA) | Messenger | napísal 29. 12. 2026 | návrh odpovede pripravený, odosiela Luk → `02_PRACA/produkt_hugsa/2026-12-29_Kalivoda_odpoved_messenger.md` |
 
 *Kľúčoví klienti a partneri zatiaľ nie sú — všetko je v rozbehu.*
