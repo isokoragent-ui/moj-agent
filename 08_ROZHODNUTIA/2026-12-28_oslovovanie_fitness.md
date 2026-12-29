@@ -13,3 +13,4 @@
 
 - **Databáza oslovených = jediný zdroj pravdy**, neprehľadáva sa odoslaná pošta. Uzavreté firmy ostávajú aj s adresou (predtým len doména), aby nedostali e-mail znova.
 - **29. 12.: trvalý súhlas** — každý pracovný deň nová dávka fitness (E1, text v3, denný limit), agent aj odosiela. Iný text, odvetvie, odpovede a ceny stále po „áno“.
+- **29. 12.: pripomienky E2 automaticky** od 4. 1. 2027 (text schválený), v rámci denného limitu.
