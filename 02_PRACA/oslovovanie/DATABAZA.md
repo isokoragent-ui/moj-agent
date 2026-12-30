@@ -31,7 +31,7 @@
 | MANDAL TRENINGSSENTER AS (Lindesnes) | post@mandaltreningssenter.no | 2026-12-28 | 2027-01-04 |  |
 | SØGNE ACTIVE AS (Kristiansand) | post@sogneactive.no | 2026-12-28 | 2027-01-04 |  |
 | ARENA TRENINGSSENTER AS (Stavanger) | post@arena-treningssenter.no | 2026-12-29 | 2027-01-05 |  |
-| ASKIM TRENING OG HELSE AS (Indre Østfold) | kundesenter@sporty.no | 2026-12-29 | 2027-01-05 |  |
+| ASKIM TRENING OG HELSE AS (Indre Østfold) | kundesenter@sporty.no | 2026-12-29 | 2027-01-05 | 2026-12-29 autoodpoved: Sporty zákaznícke centrum, prípad 1059455; Gmail konektor túto správu skrýva, videná na snímke od Luka |
 | ASKIM TRENINGSSENTER AS (Indre Østfold) | post@askimtreningssenter.no | 2026-12-29 | 2027-01-05 |  |
 | AUKRA TRENINGSSENTER AS (Aukra) | post@aukratreningssenter.no | 2026-12-29 | 2027-01-05 |  |
 | AURA TRENING OG HELSE AS (Aurskog-Høland) | post@auratrening.no | 2026-12-29 | 2027-01-05 |  |
