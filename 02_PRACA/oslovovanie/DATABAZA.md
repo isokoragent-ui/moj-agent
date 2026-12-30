@@ -2,11 +2,11 @@
 
 *Vyrába sa sama z `kontakty.csv` a `ODOSLANE.csv` — ručne neupravovať.*
 
-**Spolu odoslaných e-mailov:** 60 · **posledný:** 2026-12-30
+**Spolu odoslaných e-mailov:** 80 · **posledný:** 2026-12-30
 
 ## 💬 Prebieha dialóg / majú záujem — 0
 
-## 📤 Prvý e-mail odoslaný, čakáme — 58
+## 📤 Prvý e-mail odoslaný, čakáme — 78
 
 | Firma | E-mail | Odoslané | Pripomienka od | Poznámka |
 |---|---|---|---|---|
@@ -65,9 +65,29 @@
 | FIT4 AS (Bærum) | post@fit4.no | 2026-12-30 | 2027-01-06 |  |
 | FITNESSPOINT EIDSVOLL AS (Eidsvoll) | drift@fitnesspoint.no | 2026-12-30 | 2027-01-06 |  |
 | FLOW FITNESS AS (Stryn) | info@flowfitness.no | 2026-12-30 | 2027-01-06 |  |
-| FRESH FITNESS AS (Oslo) | info@freshfitness.no | 2026-12-30 | 2027-01-06 |  |
+| FRESH FITNESS AS (Oslo) | info@freshfitness.no | 2026-12-30 | 2027-01-06 | 2026-12-30 autoodpoved: prípad 04121575 |
 | FRISK TRENINGSSENTER AS (Vindafjord) | post@frisktreningssenter.no | 2026-12-30 | 2027-01-06 |  |
 | FUNKFIT SYKKYLVEN AS (Sykkylven) | admin@funkfit.no | 2026-12-30 | 2027-01-06 |  |
+| GARRET GYM AS (Verdal) | post@garretgym.no | 2026-12-30 | 2027-01-06 |  |
+| GROVEN FITNESS AS (Midt-Telemark) | post@grovenfitness.no | 2026-12-30 | 2027-01-06 | 2026-12-30 autoodpoved: recepcia bez obsluhy do 4. 1. |
+| GULLBRING TRENING AS (Midt-Telemark) | post@gullbringtrening.no | 2026-12-30 | 2027-01-06 |  |
+| GUSTAVS GYM AS (Sel) | mail@gustavsgym.no | 2026-12-30 | 2027-01-06 |  |
+| GYM 4 YOU AS (Fredrikstad) | post@gym4you.no | 2026-12-30 | 2027-01-06 |  |
+| GYM CITY AS (Moss) | info@gymcity.no | 2026-12-30 | 2027-01-06 |  |
+| GYM RAGNAROK DA (Kristiansund) | post@gymragnarok.no | 2026-12-30 | 2027-01-06 |  |
+| GYM STRYN AS (Stryn) | post@gymstryn.no | 2026-12-30 | 2027-01-06 |  |
+| GYM1 HAMMERFEST AS (Hammerfest) | info@gym1-hammerfest.no | 2026-12-30 | 2027-01-06 |  |
+| HANS & OLAF TRENING AS (Oslo) | resepsjon@hansogolaf.no | 2026-12-30 | 2027-01-06 |  |
+| HAV59 AS (Drammen) | kontakt@hav59.no | 2026-12-30 | 2027-01-06 |  |
+| HEMNE TRENINGSSENTER AS (Heim) | post@hemnetreningssenter.no | 2026-12-30 | 2027-01-06 | 2026-12-30 autoodpoved: potvrdenie prijatia |
+| HIT IT AS (Rana) | hei@hit-it.no | 2026-12-30 | 2027-01-06 |  |
+| HOLTHS GYM AS (Kristiansund) | post@holthsgym.no | 2026-12-30 | 2027-01-06 |  |
+| HT-CLUB AS (Holmestrand) | post@ht-club.no | 2026-12-30 | 2027-01-06 |  |
+| IFORM TRENINGSSENTER AS (Bamble) | post@iformtreningssenter.no | 2026-12-30 | 2027-01-06 |  |
+| IGYM EXPRESS AS (Rana) | post@igymexpress.no | 2026-12-30 | 2027-01-06 |  |
+| IN SHAPE AS (Bergen) | post@in-shape.no | 2026-12-30 | 2027-01-06 |  |
+| JESSHEIM GYM AS (Ullensaker) | post@jessheimgym.no | 2026-12-30 | 2027-01-06 |  |
+| JØLSTER TRENINGSSENTER SA (Sunnfjord) | post@jolstertreningssenter.no | 2026-12-30 | 2027-01-06 |  |
 
 ## 🔔 Pripomienka odoslaná — ďalej už nepíšeme — 0
 
@@ -82,13 +102,14 @@
 | ELITE TRAINING GROUP AS (Horten) | post@crossfithorten.no | 2026-12-30 |
 | FITNESS24SEVEN AS (Oslo) | info@fitness24seven.com | 2026-12-30 |
 
-## 🚫 Neoslovovať (vyradené) — 13
+## 🚫 Neoslovovať (vyradené) — 14
 
 | Firma | E-mail | Odvetvie | Dôvod |
 |---|---|---|---|
 | ATLETIX TRENINGSSENTER AS (Vegårshei) | epost@atletix.no | treningove_centra | Luk ich pozná osobne – neoslovovať (28. 12.) |
 | ATLETIX TVEDESTRAND AS (Tvedestrand) |  | treningove_centra | Luk ich pozná osobne – neoslovovať (28. 12.) |
 | FRISBEESENTERET AS (Trondheim) | post@frisbeesenteret.no | treningove_centra | mimo – nie je klasické fitness |
+| HAPPYOGA STINE NATHALIE STØLEN (Vestby) | info@happyoga.no | treningove_centra | len hodiny jogy, nie fitness centrum |
 | KOODE AS (Oslo) | post@koode.no | treningove_centra | mimo – nie je klasické fitness |
 | MOSS PADELSENTER AS (Moss) | post@mosspadelsenter.no | treningove_centra | mimo – nie je klasické fitness |
 | NEXT PADEL AS (Modum) | post@nextpadel.no | treningove_centra | mimo – nie je klasické fitness |
@@ -100,7 +121,7 @@
 | TROMSØ GOLFSENTER AS (Tromsø) | post@tromsogolfsenter.no | treningove_centra | mimo – nie je klasické fitness |
 | VESTERÅLEN PADEL AS (Hadsel) | post@vesteralenpadel.no | treningove_centra | mimo – nie je klasické fitness |
 
-## 🕓 Pripravené na oslovenie — 114
+## 🕓 Pripravené na oslovenie — 93
 
 | Firma | E-mail | Odvetvie | Poznámka |
 |---|---|---|---|
@@ -109,29 +130,8 @@
 | EKRA GLASS AS (Arendal) | post@ekraglass.no | sklenarstva | 23. 11. im Luk písal na starú adresu (prišla len automatická odpoveď o zmene adresy) – pred oslovením overiť s Lukom |
 | EWA SERVICE AS (Lindesnes) | post@ewaservice.no | upratovacie_firmy |  |
 | FOSSELAND HYTTER AS (Kvinesdal) | info@fosselandhytter.com | airbnb_prenajom |  |
-| GARRET GYM AS (Verdal) | post@garretgym.no | treningove_centra |  |
 | GRIMSTAD RENHOLD AS (Arendal) | post@grimstadrenhold.no | upratovacie_firmy |  |
-| GROVEN FITNESS AS (Midt-Telemark) | post@grovenfitness.no | treningove_centra |  |
-| GULLBRING TRENING AS (Midt-Telemark) | post@gullbringtrening.no | treningove_centra |  |
-| GUSTAVS GYM AS (Sel) | mail@gustavsgym.no | treningove_centra |  |
-| GYM 4 YOU AS (Fredrikstad) | post@gym4you.no | treningove_centra |  |
-| GYM CITY AS (Moss) | info@gymcity.no | treningove_centra |  |
-| GYM RAGNAROK DA (Kristiansund) | post@gymragnarok.no | treningove_centra |  |
-| GYM STRYN AS (Stryn) | post@gymstryn.no | treningove_centra |  |
-| GYM1 HAMMERFEST AS (Hammerfest) | info@gym1-hammerfest.no | treningove_centra |  |
-| HANS & OLAF TRENING AS (Oslo) | resepsjon@hansogolaf.no | treningove_centra |  |
-| HAPPYOGA STINE NATHALIE STØLEN (Vestby) | info@happyoga.no | treningove_centra |  |
-| HAV59 AS (Drammen) | kontakt@hav59.no | treningove_centra |  |
-| HEMNE TRENINGSSENTER AS (Heim) | post@hemnetreningssenter.no | treningove_centra |  |
-| HIT IT AS (Rana) | hei@hit-it.no | treningove_centra |  |
-| HOLTHS GYM AS (Kristiansund) | post@holthsgym.no | treningove_centra |  |
 | HOVDEN HØYFJELLSENTER AS (Bykle) | post@hovdenhoyfjellsenter.no | airbnb_prenajom |  |
-| HT-CLUB AS (Holmestrand) | post@ht-club.no | treningove_centra |  |
-| IFORM TRENINGSSENTER AS (Bamble) | post@iformtreningssenter.no | treningove_centra |  |
-| IGYM EXPRESS AS (Rana) | post@igymexpress.no | treningove_centra |  |
-| IN SHAPE AS (Bergen) | post@in-shape.no | treningove_centra |  |
-| JESSHEIM GYM AS (Ullensaker) | post@jessheimgym.no | treningove_centra |  |
-| JØLSTER TRENINGSSENTER SA (Sunnfjord) | post@jolstertreningssenter.no | treningove_centra |  |
 | KFA - KOMPETANSE FOR FYSISK AKTIVITET AS (Oslo) | post@kfa.as | treningove_centra |  |
 | KI DRIFT AS (Stavanger) | resepsjon@kampsporthuset.no | treningove_centra |  |
 | KICK TRENINGSSENTER AS (Kongsberg) | post@kicktreningssenter.no | treningove_centra |  |
