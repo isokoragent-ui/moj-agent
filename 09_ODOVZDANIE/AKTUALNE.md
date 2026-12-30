@@ -17,7 +17,7 @@
 | 📚 Štúdium majetku | `/projekt majetok` | zapisovať oblasť + hodiny pri príjmoch; B2B zoznam sameie ⏸ |
 
 ## Spoločné — nedokončené
-13. Luk prejde `02_PRACA/PLAN.md` a dodá čísla pre Krok 0.
+13. 🧭 **Plán 2027** (`02_PRACA/PLAN_2027.md`, 30. 12.): návrh, čaká na Lukovo „áno“ → potom zoznam sameie + ponuka. Z `PLAN.md` stále chýbajú čísla pre Krok 0.
 20. **Metricool — únik údajov (oznámenie 30. 12.):** možno meno, e-mail, telefón, platby, posledné 4 čísla karty; heslá a celé čísla kariet nie. Luk: zapnúť dvojstupňové overenie v Metricoole, neklikať na odkazy v podozrivých správach.
 19. Higgsfield: kľúč z chatu zrušiť. Sprievodca: „pridať test do over.py“ — ponúknuť znova.
 
