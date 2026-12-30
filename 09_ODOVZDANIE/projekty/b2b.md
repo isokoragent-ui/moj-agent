@@ -23,7 +23,7 @@
    - **28. 12. — zistenia:** WebSearch e-maily nevracia; sieť je už otvorená, čítajú sa priamo weby firiem (`najdiweb`, `weby`). Sklenári s e-mailom v registri: celé Nórsko ~46 → pri nich tiež čítať weby. Ekra Glass: 23. 11. automatická odpoveď = Luk im už asi písal → overiť.
    - **TRVALÝ SÚHLAS (Luk 29. 12.):** fitness E1, text v3, denný limit → agent každý pracovný deň pripraví aj odošle bez schvaľovania dávky, pauzy 1–2 min. Naplánovaná úloha po–pi 9:17 Oslo v okne b2b. Pripomienky E2 od po 4. 1. tiež automaticky (Luk 29. 12. schválil), v rámci denného limitu. Podmienky a STOP → README krok 4 a Pravidlá.
    - **2. dávka 28. 12.** (Luk chcel navyše, spolu 20 za deň namiesto plánovaných 10): **ODOSLANÁ** → `davky/2026-12-28_2.md`.
-   - **3. dávka ut 29. 12.: 10 ODOSLANÝCH** (Luk: pripraviť a rovno pomaly posielať) → `davky/2026-12-29_1.md`. **4. dávka ten istý deň: ďalších 10** (Luk chcel navyše) → `_2.md`. Spolu 40.
+   - **3. dávka ut 29. 12.: 10 ODOSLANÝCH** (Luk: pripraviť a rovno pomaly posielať) → `davky/2026-12-29_1.md`. **4. dávka ten istý deň: ďalších 10** (Luk chcel navyše) → `_2.md`. **5. dávka st 30. 12.: 10** (automaticky, prvý beh úlohy) → `davky/2026-12-30.md`. Spolu 50; 1 vrátený (CrossFit Horten, doména neexistuje) → `davka` odteraz vopred overuje domény, 9 nefunkčných adries vyradených.
    - **Databáza (Luk 28. 12.):** jediný zdroj pravdy, odoslanú poštu neprehľadávať. Prehľad `02_PRACA/oslovovanie/DATABAZA.md`, „písali sme im?“ → `oslovovanie.py najdi`, odpovede → `odpoved <e-mail> zaujem|dialog|nezaujem|odhlaseny|bounce|autoodpoved`, po každom e-maile hneď `odoslane <orgnr>:<vlákno>`. Riadky sa nemažú.
    - **Atletix (Vegårshei + Tvedestrand) neoslovovať** — Luk ich pozná osobne; stav `mimo`. Nahradené Søgne Active.
    - **Luk 28. 12.:** hotové e-maily chce ako **koncepty v Gmaile** agenta (isokor.agent) + databáza s vyhodnotením odpovedí (pozitívna / negatívna / pokračovať) — stavy už vie `oslovovanie.py odpoved`.
@@ -70,4 +70,4 @@
 - **Ekra & Voie (sklenári):** nová adresa post@ekraglass.no (stará post@ekra-voie.no nefunguje) — Luk vie.
 - **Okt–nov 2026:** oslovení Smajli, Profilco (Fermin), Halvor (GreenGuard), Sunkost; šablóna pre sklenárske firmy; zoznam 15 sklenárskych firiem.
 
-ĎALŠÍ KROK: st 30. 12. odpovede a vrátené správy → ďalších 10 (rovnaká šablóna v3) → odoslať s pauzami. Veľkoobchodný cenník, keď Luk pošle tabuľku. Pripomienky prvej dávky od po 4. 1. 2027. Popri tom follow-up Fermin a Halvor.
+ĎALŠÍ KROK: št 31. 12. automatická dávka 9:17 (odpovede → ďalších 10); pi 1. 1. sviatok, neposiela sa. Veľkoobchodný cenník, keď Luk pošle tabuľku. Pripomienky prvej dávky od po 4. 1. 2027. Popri tom follow-up Fermin a Halvor.
