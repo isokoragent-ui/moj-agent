@@ -3,6 +3,8 @@
 *Návrh agenta Iso z `/nastav` 2026-10-17. Nie je to rozkaz — prejdeme ho
 spolu a Luk rozhodne, čo platí. Schválené časti pôjdu do `08_ROZHODNUTIA/`.*
 
+> **Novší návrh na rok 2027 (30. 12. 2026): `02_PRACA/PLAN_2027.md`** — čaká na Lukovo „áno“.
+
 **Cieľ:** 40 000 – 50 000 NOK čistého mesačne. Najprv poriadok a stabilné
 financie, potom rast.
 

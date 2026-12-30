@@ -16,6 +16,8 @@ a borettslag — strategické zdôvodnenie v `10_STUDIUM_MAJETOK/09_PREDAJNY_SYS
   (stará verzia). Cesty: (a) Luk otvorí session na claude.ai v počítači → agent navrhne
   prostredie s `data.brreg.no` → `api`; (b) Luk stiahne export z brreg.no a nahrá do `_inbox/`.
 
+- 2026-12-30: `data.brreg.no` **už funguje** (overené volaním): 707 sameie/borettslag v 6 najbližších obciach. Zoznam ešte nestiahnutý, čaká na „áno“ k `02_PRACA/PLAN_2027.md`.
+
 ## Ďalší krok (po zozname)
 1. Agent vyberie prioritu 1 (Vegårshei, Tvedestrand, Arendal, Risør, Gjerstad, Froland, Åmli).
 2. Agent pripraví ponuku po nórsky (ročná zmluva, pevná cena) → Luk schváli.
