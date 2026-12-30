@@ -21,6 +21,7 @@ Nové odvetvie = nový priečinok s `odvetvie.json` + `SABLONA.md` (skopíruj su
 Komu sme písali, sa zisťuje **z databázy, nie z odoslanej pošty**: `najdi <e-mail|názov>`. Preto sa zapisuje HNEĎ po každom e-maile, nie až na konci dávky.
 - Riadok firmy sa **nikdy nemaže** — aj odmietnutá a neozvaná ostáva s adresou, aby sa nedala osloviť znova.
 - Dve nezávislé poistky: stav firmy + denník `ODOSLANE.csv`. `davka` aj `odoslane` oslovenú adresu nepustia a povedia prečo.
+- `davka` pred výberom overí, či doména prijíma poštu (MX); nefunkčné vráti na `doplnit` (samostatne: `domeny`). Vzniklo 30. 12. po vrátenom e-maile z neexistujúcej domény.
 - `kontrola` porovná zoznamy s denníkom (beží aj v `prehlad`). Pri CHYBA neodosielať, kým sa nevyrieši.
 - Ak Luk niečo pošle sám, povie to → `odoslane <orgnr>`.
 

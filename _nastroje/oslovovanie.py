@@ -18,6 +18,7 @@ NIČ NEODOSIELA. Odosiela hlavné okno cez Gmail (salg@) → pravidlá v README.
     python3 _nastroje/oslovovanie.py weby treningove_centra      (e-maily z webov firiem)
     python3 _nastroje/oslovovanie.py najdiweb treningove_centra 0 400 > a.json ; … webyzapis treningove_centra a.json
     python3 _nastroje/oslovovanie.py doplnit <orgnr> <email> [zdroj-URL] [--meno "Meno, rola"]
+    python3 _nastroje/oslovovanie.py domeny                    (vyradí adresy, ktorých doména neprijíma poštu; beží aj v davke)
     python3 _nastroje/oslovovanie.py davka [--pocet 15] [--datum 2026-12-21]
     python3 _nastroje/oslovovanie.py odoslane <orgnr>[:<gmail-vlákno>] … [--datum D]
     python3 _nastroje/oslovovanie.py odpoved <orgnr|e-mail> zaujem|dialog|nezaujem|odhlaseny|bounce|autoodpoved [poznámka] [--krok "čo ďalej"]
@@ -410,7 +411,42 @@ def sablona(odv):
     return casti
 
 
+def prijima_postu(domena):
+    """MX záznam domény: True/False, None = nedalo sa zistiť (vtedy adresu nemeníme)."""
+    for _ in range(3):
+        try:
+            with urllib.request.urlopen(f"https://dns.google/resolve?type=MX&name={urllib.parse.quote(domena)}", timeout=8) as h:
+                j = json.load(h)
+        except Exception:
+            continue
+        if j.get("Status") == 3:            # doména neexistuje
+            return False
+        if j.get("Status") == 0:
+            return any(a["type"] == 15 and a["data"].split()[-1] != "." for a in j.get("Answer", []))
+    return None
+
+
+def domeny(argv=None):
+    """Pripravené adresy, ktorých doména neprijíma poštu → späť na doplnit (inak by sa e-mail vrátil)."""
+    for o in odvetvia():
+        riadky = citaj(o)
+        novi = [r for r in riadky if r["stav"] == "novy"]
+        with ThreadPoolExecutor(10) as ex:
+            vysl = list(ex.map(lambda r: prijima_postu(r["epost"].split("@")[1]), novi))
+        zle = [r for r, v in zip(novi, vysl) if v is False]
+        for r in zle:
+            print(f"  VYRADENÉ {r['navn']}: doména {r['epost']} neprijíma poštu")
+            r["poznamka"] = (r["poznamka"] + f" nefunkčná adresa {r['epost']}").strip()
+            r["epost"], r["stav"] = "", "doplnit"
+        if zle:
+            zapis(o, riadky)
+        nezistene = sum(v is None for v in vysl)
+        if nezistene:
+            print(f"  {o}: {nezistene} domén sa nepodarilo overiť")
+
+
 def davka(argv):
+    domeny()
     kedy = dnes(argv)
     n = nast()
     limit = int(argv[argv.index("--pocet") + 1]) if "--pocet" in argv else max(0, limit_dna(kedy) - sum(z["datum"] == kedy.isoformat() for z in log()))
@@ -642,6 +678,6 @@ if __name__ == "__main__":
     if len(sys.argv) < 2:
         sys.exit(__doc__)
     prikaz, argv = sys.argv[1], sys.argv[2:]
-    {"zber": zber, "davka": davka, "odoslane": odoslane, "odpoved": odpoved,
+    {"zber": zber, "domeny": domeny, "davka": davka, "odoslane": odoslane, "odpoved": odpoved,
      "upratat": upratat, "weby": weby, "najdiweb": najdiweb, "webyzapis": webyzapis, "prehlad": prehlad,
      "databaza": databaza, "najdi": hladaj, "kontrola": kontrola, "doplnit": doplnit}.get(prikaz, lambda a: sys.exit(__doc__))(argv)
