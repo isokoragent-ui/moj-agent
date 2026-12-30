@@ -2,11 +2,11 @@
 
 *Vyrába sa sama z `kontakty.csv` a `ODOSLANE.csv` — ručne neupravovať.*
 
-**Spolu odoslaných e-mailov:** 50 · **posledný:** 2026-12-30
+**Spolu odoslaných e-mailov:** 60 · **posledný:** 2026-12-30
 
 ## 💬 Prebieha dialóg / majú záujem — 0
 
-## 📤 Prvý e-mail odoslaný, čakáme — 49
+## 📤 Prvý e-mail odoslaný, čakáme — 58
 
 | Firma | E-mail | Odoslané | Pripomienka od | Poznámka |
 |---|---|---|---|---|
@@ -59,6 +59,15 @@
 | ENERGY FITNESS AS (Tønsberg) | hei@energyfitness.no | 2026-12-30 | 2027-01-06 | 2026-12-30 autoodpoved: potvrdenie prijatia |
 | ETG AS (Ringsaker) | post@ektetreningsglede.no | 2026-12-30 | 2027-01-06 |  |
 | F23 TRENING AS (Sandefjord) | post@f23trening.no | 2026-12-30 | 2027-01-06 |  |
+| FEEL24 AS (Vestvågøy) | kundeservice@feel24.no | 2026-12-30 | 2027-01-06 | 2026-12-30 autoodpoved: potvrdenie prijatia |
+| FEELGOOD VOLLEBEKK AS (Oslo) | hei@2care.no | 2026-12-30 | 2027-01-06 |  |
+| FELIZ TRENING AS (Stavanger) | post@feliztrening.no | 2026-12-30 | 2027-01-06 |  |
+| FIT4 AS (Bærum) | post@fit4.no | 2026-12-30 | 2027-01-06 |  |
+| FITNESSPOINT EIDSVOLL AS (Eidsvoll) | drift@fitnesspoint.no | 2026-12-30 | 2027-01-06 |  |
+| FLOW FITNESS AS (Stryn) | info@flowfitness.no | 2026-12-30 | 2027-01-06 |  |
+| FRESH FITNESS AS (Oslo) | info@freshfitness.no | 2026-12-30 | 2027-01-06 |  |
+| FRISK TRENINGSSENTER AS (Vindafjord) | post@frisktreningssenter.no | 2026-12-30 | 2027-01-06 |  |
+| FUNKFIT SYKKYLVEN AS (Sykkylven) | admin@funkfit.no | 2026-12-30 | 2027-01-06 |  |
 
 ## 🔔 Pripomienka odoslaná — ďalej už nepíšeme — 0
 
@@ -66,11 +75,12 @@
 
 ## 🔕 Neozvali sa ani po pripomienke — 0
 
-## ✉️ Nedoručené — hľadať inú adresu — 1
+## ✉️ Nedoručené — hľadať inú adresu — 2
 
 | Firma | E-mail | Zistené |
 |---|---|---|
 | ELITE TRAINING GROUP AS (Horten) | post@crossfithorten.no | 2026-12-30 |
+| FITNESS24SEVEN AS (Oslo) | info@fitness24seven.com | 2026-12-30 |
 
 ## 🚫 Neoslovovať (vyradené) — 13
 
@@ -90,7 +100,7 @@
 | TROMSØ GOLFSENTER AS (Tromsø) | post@tromsogolfsenter.no | treningove_centra | mimo – nie je klasické fitness |
 | VESTERÅLEN PADEL AS (Hadsel) | post@vesteralenpadel.no | treningove_centra | mimo – nie je klasické fitness |
 
-## 🕓 Pripravené na oslovenie — 124
+## 🕓 Pripravené na oslovenie — 114
 
 | Firma | E-mail | Odvetvie | Poznámka |
 |---|---|---|---|
@@ -98,17 +108,7 @@
 | EFFEKT RENHOLD AS (Arendal) | post@effektrenhold.no | upratovacie_firmy |  |
 | EKRA GLASS AS (Arendal) | post@ekraglass.no | sklenarstva | 23. 11. im Luk písal na starú adresu (prišla len automatická odpoveď o zmene adresy) – pred oslovením overiť s Lukom |
 | EWA SERVICE AS (Lindesnes) | post@ewaservice.no | upratovacie_firmy |  |
-| FEEL24 AS (Vestvågøy) | kundeservice@feel24.no | treningove_centra |  |
-| FEELGOOD VOLLEBEKK AS (Oslo) | hei@2care.no | treningove_centra |  |
-| FELIZ TRENING AS (Stavanger) | post@feliztrening.no | treningove_centra |  |
-| FIT4 AS (Bærum) | post@fit4.no | treningove_centra |  |
-| FITNESS24SEVEN AS (Oslo) | info@fitness24seven.com | treningove_centra |  |
-| FITNESSPOINT EIDSVOLL AS (Eidsvoll) | drift@fitnesspoint.no | treningove_centra |  |
-| FLOW FITNESS AS (Stryn) | info@flowfitness.no | treningove_centra |  |
 | FOSSELAND HYTTER AS (Kvinesdal) | info@fosselandhytter.com | airbnb_prenajom |  |
-| FRESH FITNESS AS (Oslo) | info@freshfitness.no | treningove_centra |  |
-| FRISK TRENINGSSENTER AS (Vindafjord) | post@frisktreningssenter.no | treningove_centra |  |
-| FUNKFIT SYKKYLVEN AS (Sykkylven) | admin@funkfit.no | treningove_centra |  |
 | GARRET GYM AS (Verdal) | post@garretgym.no | treningove_centra |  |
 | GRIMSTAD RENHOLD AS (Arendal) | post@grimstadrenhold.no | upratovacie_firmy |  |
 | GROVEN FITNESS AS (Midt-Telemark) | post@grovenfitness.no | treningove_centra |  |
