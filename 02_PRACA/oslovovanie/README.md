@@ -22,6 +22,7 @@ Komu sme písali, sa zisťuje **z databázy, nie z odoslanej pošty**: `najdi <e
 - Riadok firmy sa **nikdy nemaže** — aj odmietnutá a neozvaná ostáva s adresou, aby sa nedala osloviť znova.
 - Dve nezávislé poistky: stav firmy + denník `ODOSLANE.csv`. `davka` aj `odoslane` oslovenú adresu nepustia a povedia prečo.
 - `davka` pred výberom overí, či doména prijíma poštu (MX); nefunkčné vráti na `doplnit` (samostatne: `domeny`). Vzniklo 30. 12. po vrátenom e-maile z neexistujúcej domény.
+- Keď hľadanie v Gmaile hlási `omittedContent` (SUSPICIOUS_CONTENT), môže to byť skrytá odpoveď firmy → požiadať Luka o snímku zoznamu Salg. Od 29. 12. je jedna známa: Sporty, prípad 1059455 (automatická).
 - `kontrola` porovná zoznamy s denníkom (beží aj v `prehlad`). Pri CHYBA neodosielať, kým sa nevyrieši.
 - Ak Luk niečo pošle sám, povie to → `odoslane <orgnr>`.
 
