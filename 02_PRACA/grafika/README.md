@@ -136,3 +136,13 @@ Zdroj: `zdroj/sofarens/video/video.py` (obrázky `obr/`, Lukove z Gemini zmenše
 ## Ukens produkt — šablóna na každý týždeň (2026-12-01)
 Jeden produkt −20 % ne–pi. Zelená séria webu (#1f4d36, šalvia #eef3ec, červený odznak „−20 % hele uken"), DM Serif Display + Assistant; Lukova snímka z videa v rámčeku + fľaša s nórskou etiketou + cena „119,20 kr før 149 kr".
 Zdroj `zdroj/ukens_produkt/`: `uker/<nedela>_<produkt>.json` → `node render.js uker/… <výstup>` (portrait, square, story, karusel 1–6) · `python3 reel.py …` (Reel 9:16 z videa + titulky + karta s cenou; `--povodny-zvuk` = melódia z videa — Luk ju chce, inak hudba `hytteservice/hudba.py`). Výstupy v `02_PRACA/ukens_produkt/<týždeň>/grafika/`.
+
+## Balíčky — celoročné obrázky (2026-12-31)
+„To flasker. Ett blankt bad.“ / „To flasker. Ett rent kjøkken.“ Písmo Khand + Assistant, šesťuholníky z etikiet, bez Vianoc. Fľaše = Lukova fotka s nalepenými nórskymi etiketami.
+
+| Súbor | Na čo |
+|---|---|
+| `badepakken_hele_aret_nett.jpg`, `kjokkenpakken_hele_aret_nett.jpg` | hlavná fotka produktu, 2160 × 2160, 349 kr inkl. frakt |
+| `badepakken_hele_aret_butikk_a4.pdf`, `kjokkenpakken_hele_aret_butikk_a4.pdf` (+ `.png`) | A4 do obchodu, 249 kr |
+
+Zdroj: `zdroj/pakker_hele_aret/` → `node render.js` (PNG a PDF; webové JPG treba previesť z PNG). Fľaše `f_*.png` sú hotové; `flase.py` ich robí z výstupu `kjokkenpakken_jul/nalep.py`.
