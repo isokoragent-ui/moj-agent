@@ -8,7 +8,7 @@
 - **Schémy:** `07_SCHEMY/ODOSLAT_AKO_DOMENA.md`
 
 ## Stav
-**Naposledy:** 2026-12-30 17:15 (st), okno „e-mailový marketing“ — **90 fitness centier oslovených** (28.–31. 12.), 70 adries pripravených. Reakcie (31. 12.): 9 automatických potvrdení, 3 nedoručené, od človeka nič. Denná dávka po–pi 9:17 beží sama v tomto okne; pripomienky od po 4. 1. (najviac 15 denne, majú prednosť pred novými).
+**Naposledy:** 2026-12-31 (št), okno „e-mailový marketing“ — **90 fitness centier oslovených** (28.–31. 12.), 70 adries pripravených. Reakcie (31. 12.): 9 automatických potvrdení, 3 nedoručené, od človeka nič. Denná dávka po–pi 9:17 beží sama v tomto okne; pripomienky od po 4. 1. (najviac 15 denne, majú prednosť pred novými).
 
 **Predtým:** 2026-12-28 (po) — **štart fitness centrami, celé Nórsko.** 169 použiteľných adries (Brreg + weby firiem), 1 142 firiem bez e-mailu, 71 len s osobnou adresou (neposielať). Šablóna v3 a prvá dávka 10 (Agder) = **10 e-mailov ODOSLANÝCH 28. 12.** (2 Luk, 8 agent) → `02_PRACA/oslovovanie/davky/2026-12-28_1.md`. Rozhodnutie → `08_ROZHODNUTIA/2026-12-28_oslovovanie_fitness.md`.
 
@@ -61,6 +61,8 @@
 6. ✉️ **Smajli** (e-mail 29. 10.): odpoveď neznáma — Luk povie, či odpísal; inak follow-up.
 
 ## Pozor (čo by ďalšieho vypálilo)
+- **Adresy z registra Brreg bývajú zastarané:** k 31. 12. sa vrátili 3 z 30, z webov firiem 0 zo 60. Nedoručenky kontrolovať aj hneď po dávke.
+- **Zlučovanie do `main`:** viac okien píše v ten istý deň do denníka → konflikt; nechať oba zápisy.
 - **Gmail konektor niekedy skryje správu** (`omittedContent`, SUSPICIOUS_CONTENT) — môže to byť odpoveď firmy → požiadať Luka o snímku štítku Salg.
 - **Naplánovaná dávka beží v tomto okne** — okno nemazať ani nearchivovať, inak sa zastaví.
 - **Push zoznamov kontaktov** môže zablokovať automatická kontrola (citlivé údaje) → Luk ho povolí jednorazovo.
