@@ -17,7 +17,7 @@ Postup: Luk vytlačí → povie „vytlačené“ → agent zapíše do `zaznamy
 | 6 | 1. 12. 2026 | Vegårshei Eiendom | Faktúra 184820056 — nájom december, **splatná 1. 12.** | 1 313,00 | 262,50 | zaplatené 1. 12. (Luk potvrdil 15. 12.) | ☐ | ☐ |
 | 7 | 1. 1. 2027 | Vegårshei Eiendom | Faktúra 184820062 — nájom január **15 375** | — | — | — | ✋ netlačiť | — |
 | 8 | 6. 12. 2026 | Shopify | Faktúra 635524345 — predplatné 389 + aplikácie 146,52 + poplatky 4,96 | 540,48 | zahr. služba | karta \*2133 (AS) | ☐ | ✅ |
-| 9 | 7. 12. 2026 | Entelios | Faktúra 131004887579 — elektrina nov (1 529 kWh), **splatná 21. 12.**, KID 20751897000100014 | 5 671,28 | 1 134,26 | — (ešte nezaplatená) | ☐ | ✅ |
+| 9 | 7. 12. 2026 | Entelios | Faktúra 131004887579 — elektrina nov (1 529 kWh), **splatná 21. 12.**, KID 20751897000100014 | 5 671,28 | 1 134,26 | zaplatená (Luk 31. 12.), čaká na výpis | ☐ | ✅ |
 | 10 | 4. 11.–10. 12. | PostNord | 12 kvitteringov (9 vlákien v Gmaile) — zásielky e-shopu, transakcie 4189389 … 4322015 | 75/77 ks | 25 % | karta AS / Vipps | ☐ | ✅ |
 
 ## Poznámky

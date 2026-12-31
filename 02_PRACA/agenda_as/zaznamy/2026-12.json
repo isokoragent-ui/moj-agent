@@ -199,7 +199,7 @@
       "mva": 25,
       "kategoria": "obchod_dielna",
       "kto": "Entelios AS",
-      "popis": "Faktúra 131004887579 — elektrina KONTOR Hovlandsveien 1, 1. 11.–1. 12. 2026: 1 528,75 kWh, kraft 3 730,20 (244 øre/kWh) + nettleie 757,82 + poplatok 49 + MVA 1 134,26. Splatná 21. 12. 2026, KID 20751897000100014, účet 1503 96 36422 — ZATIAĽ NEZAPLATENÁ. Pozn.: obdobie 1.–5. 11. je pred registráciou MVA — rieši účtovníčka.",
+      "popis": "Faktúra 131004887579 — elektrina KONTOR Hovlandsveien 1, 1. 11.–1. 12. 2026: 1 528,75 kWh, kraft 3 730,20 (244 øre/kWh) + nettleie 757,82 + poplatok 49 + MVA 1 134,26. Splatná 21. 12. 2026, KID 20751897000100014, účet 1503 96 36422 — ZAPLATENÁ (Luk oznámil 31. 12.; dátum a účet potvrdí výpis). Pozn.: obdobie 1.–5. 11. je pred registráciou MVA — rieši účtovníčka.",
       "platba": "firemny_ucet",
       "doklad": true,
       "zdroj": "faktura:Entelios-131004887579"
