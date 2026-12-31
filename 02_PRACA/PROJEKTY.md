@@ -65,7 +65,7 @@
 *Sú tu diery na trhu — treba na nich pracovať a rozširovať predaj a služby.*
 
 ## B2B — oslovovanie firiem e-mailom po odvetviach (od 2026-12-19)
-- **Stav:** 🚀 beží (30. 12.) — fitness centrá: 80 oslovených, denná dávka po–pi 9:17, pripomienky od 4. 1. 2027 (`02_PRACA/oslovovanie/`). Ďalšie odvetvia čakajú na šablóny; veľkoobchodný cenník na tabuľku od Luka.
+- **Stav:** 🚀 beží (31. 12.) — fitness centrá: 90 oslovených, denná dávka po–pi 9:17, pripomienky od 4. 1. 2027 (`02_PRACA/oslovovanie/`). Ďalšie odvetvia čakajú na šablóny; veľkoobchodný cenník na tabuľku od Luka.
 
 ## B2B — sameie a borettslag v Agderi (Isokor AS, od 2026-11-20)
 - **Čo:** ročné zmluvy na údržbu (fasády, hrdza, sklo, dlažba) pre sameie/borettslag a obce
