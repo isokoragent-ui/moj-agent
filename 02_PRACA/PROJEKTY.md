@@ -57,7 +57,7 @@
 ### Služby s najväčším potenciálom (finančne veľmi zaujímavé)
 | Služba | Stav |
 |---|---|
-| Ekologické čistenie, impregnácia a obnova písma na náhrobných kameňoch | ⏸ e-shop kampaň odložená (návrh: `NAVRH_HROBY_2026-10.md`) |
+| Ekologické čistenie, impregnácia a obnova písma na náhrobných kameňoch | 🟢 kampaň začiatkom februára 2027 (Luk 31. 12.); služba aj vyrovnanie a osadenie, celé južné Nórsko → `08_ROZHODNUTIA/2026-12-31_nahrobky_cele_juzne_norsko.md` (starší návrh: `NAVRH_HROBY_2026-10.md`) |
 | Impregnácia a čistenie sklenených systémov, zábradlí a pod. | 🚀 rozbieha sa |
 | **Isokor Hytteservice** — zatvorenie chaty, kontrola každých 14 dní s Tilsynslogg pre poisťovňu, otvorenie na jar (Vegårshei, Tvedestrand, Risør) | 🚀 spustené 29. 10. 2026 (web + e-shop + príspevky) → `02_PRACA/hytteservice/README.md` |
 | B2B spolupráca s montážnikmi sklenených systémov (robia sami / alebo ponúkajú ďalej za províziu) | 🚀 oslovujem firmy — Smajli: návrh odoslaný (29. 10.), čaká sa na odpoveď |

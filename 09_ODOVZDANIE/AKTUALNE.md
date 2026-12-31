@@ -2,13 +2,13 @@
 
 *Krátky prehľad. Detail každého projektu je v `09_ODOVZDANIE/projekty/<projekt>.md`. Na začiatku okna Luk povie, čoho sa týka (alebo `/projekt <názov>`) → agent načíta len ten súbor. `/odovzdaj` zapíše detail do projektu a sem len jeden riadok.*
 
-**Naposledy:** 2026-12-30 (streda), okno „e-mailový marketing“ (b2b).
+**Naposledy:** 2026-12-31 (štvrtok), okno „Náhrobky – komentár Romerikes Blad“ (marketing).
 
 ## Projekty
 | Projekt | Otvor | Stav / najbližší krok |
 |---|---|---|
 | 🛒 E-shop | `/projekt eshop` | 15. 12.: SW treimpregnering pridaný do kategórie Fasade/tak/belegningsstein/treverk · produktové karty 28/37 (zostáva FVE, SW, Wash-In, FVP); po Novom roku téma PO SVIATKOCH 2027; SEO krok 1 |
-| 📣 Marketing | `/projekt marketing` | 20. 12.: Sofarens zverejnený všade (Threads opravené) · **sponzorovanie obrázka 50 kr/deň do pi 25. 12.** (v kontrole) · **po 21. 12. 19:00 sponzorovať aj video** · Linin plán UKE 53 → 31 (`02_PRACA/ukens_produkt/PLAN_2027_LINA.md`) · **28. 12. Lotos Standard:** zľava beží do pi 1. 1., 10 príspevkov naplánovaných v Metricoole, prvý dnes 19:00 (overiť); e-mail zadáva Luk |
+| 📣 Marketing | `/projekt marketing` | 31. 12.: 🪦 náhrobky — komentár na FB zverejnený ✅, e-shop: osadenie kameňa + celé južné Nórsko; február kampaň (Linine dátumy, Luk dá podklady), apríl Bergen · 20. 12.: Sofarens zverejnený všade (Threads opravené) · **sponzorovanie obrázka 50 kr/deň do pi 25. 12.** (v kontrole) · **po 21. 12. 19:00 sponzorovať aj video** · Linin plán UKE 53 → 31 (`02_PRACA/ukens_produkt/PLAN_2027_LINA.md`) · **28. 12. Lotos Standard:** zľava beží do pi 1. 1., 10 príspevkov naplánovaných v Metricoole, prvý dnes 19:00 (overiť); e-mail zadáva Luk |
 | 🧾 Účtovníctvo (AS + živnosť) | `/projekt uctovnictvo` | 28. 12. #1054 ↔ PostNord 4368732 spárované · 22. 12.: jazda Sandefjord zapísaná; **jazdy na Myru doplniť cez sviatky** (prehľad v `02_PRACA/kjorebok/navrh/`) · spor o nájom Vegårshei ⏸ po Novom roku (3. reklamácia; jan. faktúra splatná 1. 1.) · 18. 12. #1053 ↔ PostNord 4353869 spárované; **Entelios 5 671 (splatná 21. 12.) nezaplatená — Luk zaplatí do st 30. 12.**, potom overiť; 18 dokladov Na tlač; pošta upratená (15. 12.: ďalších 6 do koša; nájom dec. zaplatený, PayPal OK); rozvaha čaká na závierku 2025 |
 | 🏡 Hytteservice | `/projekt hytteservice` | beží od 29. 10.; overiť ceny vzhľadom na MVA; Luk rozdistribuuje reklamu |
 | 🤝 Obchod B2B | `/projekt b2b` | 31. 12.: **90 fitness centier oslovených**, zatiaľ len automatické odpovede; ďalej samo po–pi 9:17, pripomienky od po 4. 1.; veľkoobchodný cenník čaká na Lukovu tabuľku · follow-up Fermin a Halvor · 🧴 plnička fliaš: návrh hotový, čaká na rozmery od Luka (30. 12.) |
