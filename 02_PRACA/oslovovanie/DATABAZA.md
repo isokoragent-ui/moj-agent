@@ -2,11 +2,11 @@
 
 *Vyrába sa sama z `kontakty.csv` a `ODOSLANE.csv` — ručne neupravovať.*
 
-**Spolu odoslaných e-mailov:** 80 · **posledný:** 2026-12-30
+**Spolu odoslaných e-mailov:** 90 · **posledný:** 2026-12-31
 
 ## 💬 Prebieha dialóg / majú záujem — 0
 
-## 📤 Prvý e-mail odoslaný, čakáme — 78
+## 📤 Prvý e-mail odoslaný, čakáme — 87
 
 | Firma | E-mail | Odoslané | Pripomienka od | Poznámka |
 |---|---|---|---|---|
@@ -88,6 +88,15 @@
 | IN SHAPE AS (Bergen) | post@in-shape.no | 2026-12-30 | 2027-01-06 |  |
 | JESSHEIM GYM AS (Ullensaker) | post@jessheimgym.no | 2026-12-30 | 2027-01-06 |  |
 | JØLSTER TRENINGSSENTER SA (Sunnfjord) | post@jolstertreningssenter.no | 2026-12-30 | 2027-01-06 |  |
+| KI DRIFT AS (Stavanger) | resepsjon@kampsporthuset.no | 2026-12-31 | 2027-01-07 |  |
+| KICK TRENINGSSENTER AS (Kongsberg) | post@kicktreningssenter.no | 2026-12-31 | 2027-01-07 |  |
+| KONGSVINGER TRENINGSSENTER AS (Kongsvinger) | post@kongsvingertreningssenter.no | 2026-12-31 | 2027-01-07 |  |
+| KRAFT PERFORMANCE ERNST MATRE (Skien) | post@grenlandkampsportklubb.no | 2026-12-31 | 2027-01-07 |  |
+| LEVANGER GYM AS HELSESTUDIO (Levanger) | firmapost@levangergym.no | 2026-12-31 | 2027-01-07 |  |
+| LEVANGER TRENINGSSENTER AS (Levanger) | post@levangertreningssenter.no | 2026-12-31 | 2027-01-07 |  |
+| LIA TRENING AS (Oslo) | post@liatrening.no | 2026-12-31 | 2027-01-07 |  |
+| LIFT N RUN ÅS AS (Ås) | post@liftnrun.no | 2026-12-31 | 2027-01-07 |  |
+| LILLEBY TRENINGSSENTER AS (Trondheim) | post@lillebytreningssenter.no | 2026-12-31 | 2027-01-07 |  |
 
 ## 🔔 Pripomienka odoslaná — ďalej už nepíšeme — 0
 
@@ -95,12 +104,13 @@
 
 ## 🔕 Neozvali sa ani po pripomienke — 0
 
-## ✉️ Nedoručené — hľadať inú adresu — 2
+## ✉️ Nedoručené — hľadať inú adresu — 3
 
 | Firma | E-mail | Zistené |
 |---|---|---|
 | ELITE TRAINING GROUP AS (Horten) | post@crossfithorten.no | 2026-12-30 |
 | FITNESS24SEVEN AS (Oslo) | info@fitness24seven.com | 2026-12-30 |
+| KFA - KOMPETANSE FOR FYSISK AKTIVITET AS (Oslo) | post@kfa.as | 2026-12-31 |
 
 ## 🚫 Neoslovovať (vyradené) — 14
 
@@ -121,7 +131,7 @@
 | TROMSØ GOLFSENTER AS (Tromsø) | post@tromsogolfsenter.no | treningove_centra | mimo – nie je klasické fitness |
 | VESTERÅLEN PADEL AS (Hadsel) | post@vesteralenpadel.no | treningove_centra | mimo – nie je klasické fitness |
 
-## 🕓 Pripravené na oslovenie — 93
+## 🕓 Pripravené na oslovenie — 83
 
 | Firma | E-mail | Odvetvie | Poznámka |
 |---|---|---|---|
@@ -132,17 +142,7 @@
 | FOSSELAND HYTTER AS (Kvinesdal) | info@fosselandhytter.com | airbnb_prenajom |  |
 | GRIMSTAD RENHOLD AS (Arendal) | post@grimstadrenhold.no | upratovacie_firmy |  |
 | HOVDEN HØYFJELLSENTER AS (Bykle) | post@hovdenhoyfjellsenter.no | airbnb_prenajom |  |
-| KFA - KOMPETANSE FOR FYSISK AKTIVITET AS (Oslo) | post@kfa.as | treningove_centra |  |
-| KI DRIFT AS (Stavanger) | resepsjon@kampsporthuset.no | treningove_centra |  |
-| KICK TRENINGSSENTER AS (Kongsberg) | post@kicktreningssenter.no | treningove_centra |  |
-| KONGSVINGER TRENINGSSENTER AS (Kongsvinger) | post@kongsvingertreningssenter.no | treningove_centra |  |
 | KORSHAMN DRIFTSSELSKAP AS (Lyngdal) | post@korshamn.com | airbnb_prenajom |  |
-| KRAFT PERFORMANCE ERNST MATRE (Skien) | post@grenlandkampsportklubb.no | treningove_centra |  |
-| LEVANGER GYM AS HELSESTUDIO (Levanger) | firmapost@levangergym.no | treningove_centra |  |
-| LEVANGER TRENINGSSENTER AS (Levanger) | post@levangertreningssenter.no | treningove_centra |  |
-| LIA TRENING AS (Oslo) | post@liatrening.no | treningove_centra |  |
-| LIFT N RUN ÅS AS (Ås) | post@liftnrun.no | treningove_centra |  |
-| LILLEBY TRENINGSSENTER AS (Trondheim) | post@lillebytreningssenter.no | treningove_centra |  |
 | LILLESAND TRENINGSSTUDIO AS (Malvik) | post@lillesandtreningsstudio.no | treningove_centra |  |
 | LISTA FLYPARK EIENDOM AS (Farsund) | firmapost@listaflypark.no | airbnb_prenajom |  |
 | LUSTER TRENINGSSENTER AS (Luster) | post@lustertrening.no | treningove_centra |  |

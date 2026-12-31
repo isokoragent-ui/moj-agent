@@ -8,7 +8,7 @@
 - **Schémy:** `07_SCHEMY/ODOSLAT_AKO_DOMENA.md`
 
 ## Stav
-**Naposledy:** 2026-12-30 17:15 (st), okno „e-mailový marketing“ — **80 fitness centier oslovených** (28.–30. 12.), 80 adries pripravených. Reakcie: 9 automatických potvrdení, 2 nedoručené, od človeka nič. Denná dávka po–pi 9:17 beží sama v tomto okne; pripomienky od po 4. 1. (najviac 15 denne, majú prednosť pred novými).
+**Naposledy:** 2026-12-30 17:15 (st), okno „e-mailový marketing“ — **90 fitness centier oslovených** (28.–31. 12.), 70 adries pripravených. Reakcie (31. 12.): 9 automatických potvrdení, 3 nedoručené, od človeka nič. Denná dávka po–pi 9:17 beží sama v tomto okne; pripomienky od po 4. 1. (najviac 15 denne, majú prednosť pred novými).
 
 **Predtým:** 2026-12-28 (po) — **štart fitness centrami, celé Nórsko.** 169 použiteľných adries (Brreg + weby firiem), 1 142 firiem bez e-mailu, 71 len s osobnou adresou (neposielať). Šablóna v3 a prvá dávka 10 (Agder) = **10 e-mailov ODOSLANÝCH 28. 12.** (2 Luk, 8 agent) → `02_PRACA/oslovovanie/davky/2026-12-28_1.md`. Rozhodnutie → `08_ROZHODNUTIA/2026-12-28_oslovovanie_fitness.md`.
 
@@ -28,7 +28,7 @@
    - **28. 12. — zistenia:** WebSearch e-maily nevracia; sieť je už otvorená, čítajú sa priamo weby firiem (`najdiweb`, `weby`). Sklenári s e-mailom v registri: celé Nórsko ~46 → pri nich tiež čítať weby. Ekra Glass: 23. 11. automatická odpoveď = Luk im už asi písal → overiť.
    - **TRVALÝ SÚHLAS (Luk 29. 12.):** fitness E1, text v3, denný limit → agent každý pracovný deň pripraví aj odošle bez schvaľovania dávky, pauzy 1–2 min. Naplánovaná úloha po–pi 9:17 Oslo v okne b2b. Pripomienky E2 od po 4. 1. tiež automaticky (Luk 29. 12. schválil), v rámci denného limitu. Podmienky a STOP → README krok 4 a Pravidlá.
    - **2. dávka 28. 12.** (Luk chcel navyše, spolu 20 za deň namiesto plánovaných 10): **ODOSLANÁ** → `davky/2026-12-28_2.md`.
-   - **3. dávka ut 29. 12.: 10 ODOSLANÝCH** (Luk: pripraviť a rovno pomaly posielať) → `davky/2026-12-29_1.md`. **4. dávka ten istý deň: ďalších 10** (Luk chcel navyše) → `_2.md`. **5. dávka st 30. 12.: 10** (automaticky, prvý beh úlohy) → `davky/2026-12-30_1.md`. Spolu 50; 1 vrátený (CrossFit Horten, doména neexistuje) → `davka` odteraz vopred overuje domény, 9 nefunkčných adries vyradených. **6. dávka st 30. 12.: 10 navyše** → `_2.md`. **7. dávka o 13:00: 10** → `_3.md`. **8. dávka o 15:00: 10** → `_4.md`. Spolu 80 (dnes 40, na Lukovo želanie nad plán 10/deň).
+   - **3. dávka ut 29. 12.: 10 ODOSLANÝCH** (Luk: pripraviť a rovno pomaly posielať) → `davky/2026-12-29_1.md`. **4. dávka ten istý deň: ďalších 10** (Luk chcel navyše) → `_2.md`. **5. dávka st 30. 12.: 10** (automaticky, prvý beh úlohy) → `davky/2026-12-30_1.md`. Spolu 50; 1 vrátený (CrossFit Horten, doména neexistuje) → `davka` odteraz vopred overuje domény, 9 nefunkčných adries vyradených. **6. dávka st 30. 12.: 10 navyše** → `_2.md`. **7. dávka o 13:00: 10** → `_3.md`. **8. dávka o 15:00: 10** → `_4.md`. (30. 12. spolu 40, na Lukovo želanie nad plán 10/deň). **9. dávka št 31. 12.: 10** (automaticky) → `davky/2026-12-31.md`. Spolu 90, nedoručené 3 (3,3 %) — všetky z registra Brreg, žiadna z webu firmy.
    - **Databáza (Luk 28. 12.):** jediný zdroj pravdy, odoslanú poštu neprehľadávať. Prehľad `02_PRACA/oslovovanie/DATABAZA.md`, „písali sme im?“ → `oslovovanie.py najdi`, odpovede → `odpoved <e-mail> zaujem|dialog|nezaujem|odhlaseny|bounce|autoodpoved`, po každom e-maile hneď `odoslane <orgnr>:<vlákno>`. Riadky sa nemažú.
    - **Atletix (Vegårshei + Tvedestrand) neoslovovať** — Luk ich pozná osobne; stav `mimo`. Nahradené Søgne Active.
    - **Luk 28. 12.:** hotové e-maily chce ako **koncepty v Gmaile** agenta (isokor.agent) + databáza s vyhodnotením odpovedí (pozitívna / negatívna / pokračovať) — stavy už vie `oslovovanie.py odpoved`.
@@ -76,4 +76,4 @@
 - **Ekra & Voie (sklenári):** nová adresa post@ekraglass.no (stará post@ekra-voie.no nefunguje) — Luk vie.
 - **Okt–nov 2026:** oslovení Smajli, Profilco (Fermin), Halvor (GreenGuard), Sunkost; šablóna pre sklenárske firmy; zoznam 15 sklenárskych firiem.
 
-ĎALŠÍ KROK: št 31. 12. automatická dávka 9:17 (odpovede → ďalších 10); pi 1. 1. sviatok, neposiela sa. Veľkoobchodný cenník, keď Luk pošle tabuľku. Pripomienky prvej dávky od po 4. 1. 2027. Popri tom follow-up Fermin a Halvor.
+ĎALŠÍ KROK: po 4. 1. 2027 9:17 — odpovede a pripomienky (najviac 15); pi 1. 1. sviatok, neposiela sa. Veľkoobchodný cenník, keď Luk pošle tabuľku. Pripomienky prvej dávky od po 4. 1. 2027. Popri tom follow-up Fermin a Halvor.
