@@ -17,6 +17,7 @@
 **Predtým:** 2026-12-15 14:45, okno „B2B pomocní agenti“ — bod C hotový: schránka **salg@isokor-skandinavia.no** prijíma (preposielanie → isokor.agent, štítok Salg) aj odosiela (Gmail „Odoslať ako“, predvolená, overené u príjemcu: Doručené, bez „cez gmail.com“). Registre firiem (brreg API, 1881, proff, gulesider) povolené v cloude. Segment pre hľadača klientov Luk vyberie neskôr. Pripravený návod pre Monikinho agenta (4 schránky → strihy.agent).
 
 ## Nedokončené — pokračovať tu
+03. 🏢 **Ročné zmluvy sameie/borettslag + obce (návrh z Plánu 2027):** čaká na Lukovo „áno“ → zoznam výborov do ~45 min od Vegårshei + nórska ponuka na schválenie. Register funguje, 707 subjektov v 6 obciach. Ponuka patrí do jan–feb. → `02_PRACA/PLAN_2027.md`, `02_PRACA/b2b_sameie/`
 02. 🧴 **Plnička fliaš 100/500 ml (Luk 29. 12.)** → `02_PRACA/plnicka/README.md`: návrh hotový, netlačiť. Luk st 30. 12. pošle rozmery fliaš; rozhodne, či otočiť kolíky do strán a upevniť základňu.
 00. 📧 **OSLOVOVANIE E-MAILOM (Luk 19. 12.)** → `02_PRACA/oslovovanie/README.md` · `08_ROZHODNUTIA/2026-12-19_oslovovanie_firiem.md`
    - Odvetvia: sklenarstva · treningove_centra · upratovacie_firmy · airbnb_prenajom (zapnuté), spravcovia_nehnutelnosti (vypnuté). Stav: `python3 _nastroje/oslovovanie.py prehlad`.

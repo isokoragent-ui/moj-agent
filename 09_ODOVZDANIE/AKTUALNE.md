@@ -2,7 +2,7 @@
 
 *Krátky prehľad. Detail každého projektu je v `09_ODOVZDANIE/projekty/<projekt>.md`. Na začiatku okna Luk povie, čoho sa týka (alebo `/projekt <názov>`) → agent načíta len ten súbor. `/odovzdaj` zapíše detail do projektu a sem len jeden riadok.*
 
-**Naposledy:** 2026-12-31 (štvrtok), okno „Náhrobky – komentár Romerikes Blad“ (marketing).
+**Naposledy:** 2026-12-31 (štvrtok) 15:45, okno „Rozbor + plán 2027“ (spoločné, účtovníctvo); predtým „Náhrobky – komentár Romerikes Blad“ (marketing).
 
 ## Projekty
 | Projekt | Otvor | Stav / najbližší krok |
