@@ -144,5 +144,6 @@ Zdroj `zdroj/ukens_produkt/`: `uker/<nedela>_<produkt>.json` → `node render.js
 |---|---|
 | `badepakken_hele_aret_nett.jpg`, `kjokkenpakken_hele_aret_nett.jpg` | hlavná fotka produktu, 2160 × 2160, 349 kr inkl. frakt |
 | `badepakken_hele_aret_butikk_a4.pdf`, `kjokkenpakken_hele_aret_butikk_a4.pdf` (+ `.png`) | A4 do obchodu, 249 kr |
+| `pakker_hele_aret_butikk_2xA5_paa_A4.pdf` | A4 na šírku = 2 × A5 vedľa seba, do A5 stojana v obchode; rozrezať v strede (`a5_2ks.py` po `render.js`) |
 
 Zdroj: `zdroj/pakker_hele_aret/` → `node render.js` (PNG a PDF; webové JPG treba previesť z PNG). Fľaše `f_*.png` sú hotové; `flase.py` ich robí z výstupu `kjokkenpakken_jul/nalep.py`.
