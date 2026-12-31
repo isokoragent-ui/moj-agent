@@ -8,14 +8,14 @@
 - **Schémy:** `07_SCHEMY/ZVEREJNENIE_TEMY.md`, `07_SCHEMY/OBRAZKY_PRE_WEB.md`, `07_SCHEMY/ETIKETA_NA_FLASU.md`, `07_SCHEMY/AI_CHAT_SHOPIFY_INBOX.md`, `07_SCHEMY/ZALOHA_PRED_ZASAHOM.md`, `07_SCHEMY/NOVA_SLUZBA_NA_WEB.md`
 
 ## Stav
-**Naposledy:** 2026-12-06 — upratané: hotové veci zhrnuté, neaktuálne zmazané (pôvodný text v `09_ODOVZDANIE/archiv/AKTUALNE_2026-12-06_pred_projektami.md`).
-Živá téma: **„Isokor – JUL 2026 ceny + hviezdičky (24.11.)“** `…/156455600307`. Po Novom roku prepnúť na **„Isokor – PO SVIATKOCH 2027 (s podstránkami)“** `…/156287566003`.
+**Naposledy:** 2026-12-31 večer, okno „Novoročné želanie Nórsko“ — nová téma živá, balíčky bez Vianoc s celoročnými obrázkami.
+Živá téma: **„Isokor – PO SVIATKOCH 2027 (s podstránkami)“** `…/156287566003` (od 31. 12. 2026). Vianočná „Isokor – JUL 2026 ceny + hviezdičky (24.11.)“ `…/156455600307` ostáva v knižnici na ďalšie Vianoce.
 
 ## Nedokončené — pokračovať tu
 0. ⭐ **Muggfjerner — recenzie:** zbierať ďalšie (teraz 1,0 z 1, Benedicte); ak odpíše a bude spokojná → Fera „request_update“. ⏸ „Rist minst 5 sekunder“ zjednotiť na ostatných kartách — navrhnúť, meniť po „áno“.
 1. 🛒 **Produktové karty 28/37 + Junior** → `02_PRACA/web_podstranky/README.md`. Zostáva: SW (H225), FVE (H318, 28 ks), FVP (0 ks), Wash-In (odstrániť „Oversetters merknad … Lotos Profi“), GreenGuard ⏸ jar, služby (Hytteservice, Gravsteinvask — šablóna ukazuje „På lager · levering“, nesedí), Feriepakken (koncept → presmerovať na Badepakken po „áno“). Postup: texty z etikety/SDS → Luk „áno“ → `metafieldsSet` → overiť.
-   **Od Luka:** Fasaderens Plus 5 l (ADR 8) overiť s PostNord · SK etiketa SW EKO a Polisher · SDS Junior nahrať · SDS Multi Steinrens (= Gravsteinrens) a Peisglassrens · Badepakken text „trygg/hudvennlig“ pri H314 (cez výrobcu) · fotky pred/po (Fett- og flekkfjerner, LMS).
-2. 🎄 **Pred prepnutím na PO SVIATKOCH 2027 (január)** doplniť do nej: nové sekcie produktu (`02_PRACA/zalohy_temy/sekcie_produktu_2026-11-24/`), sekciu `isokor-hodnotenia` pod blogom (inak `/anmeldelse` z e-mailov skončí hore), Junior v „Populært“, AI chat, text formulára „Få ukens tilbud på e-post“, 10 šablón produktu.
+   **Od Luka:** Fasaderens Plus 5 l (ADR 8) overiť s PostNord · SK etiketa SW EKO a Polisher · SDS Junior nahrať · SDS Multi Steinrens (= Gravsteinrens) a Peisglassrens · fotky pred/po (Fett- og flekkfjerner, LMS).
+2. 👀 **Nová téma — Luk pozrie na mobile** úvodnú stránku a balíčky (agent živú stránku po poslednej úprave očami nevidel). Na mobile tlačidlo chatu prekrývalo spodnú lištu na kúpu (videné v náhľade) → chat posunúť vyššie; „Kunne ikke laste inn hentetilgjengelighet“ pri kúpe v náhľade — overiť naživo. Luk vytlačí nové A4 plagáty balíčkov.
 3. 🧹 **Luk zmaže staré kópie tém** (konektor nesmie): `…/156453994675`, `…/156454387891`, `…/156454813875`, `…/156455436467`, „Dawn – úprava úvodnej stránky 2026-10-18“.
 4. 📉 **Konverzia** (`02_PRACA/ESHOP_KONVERZIA_2026-11-24.md`): agent pripraví e-mail s prosbou o recenziu a UTM odkazy pre príspevky; merať týždenne. Doprava ostáva (nenavrhovať znova).
 5. 🤖 **AI chat** (živý od 29. 11.): Luk otestuje ako zákazník na mobile; rozhodne, či telefón v Kunnskapsbase; právnik k podmienkam (odporúčanie).
@@ -30,7 +30,7 @@
 14. Drobnosti od Luka: #1027 (248 NOK) označiť ako zaplatené · Google firemný profil (adresa, hodiny, fotky) · odinštalovať **Lovable** (agent potom overí cez API, že zmizla aj predajný kanál) · vymeniť **API kľúč Fery** (bol v chate) a nový uložiť cez formulár.
 
 ## Pozor (čo by ďalšieho vypálilo)
-- **Živú tému agent nemení** (zápis do MAIN blokovaný). Kód → kópia živej témy (`themeDuplicate`, `themeFilesUpsert` do nezverejnenej) + to isté do PO SVIATKOCH 2027; texty v sekciách mení Luk v editore (agent vedie). `theme_bash`/`theme_screenshot` bez oprávnenia. Názov témy max 50 znakov. „Na webe vidím inú verziu“ = náhľad → `?preview_theme_id=`.
+- **Živá téma:** meniť len po Lukovom „áno“. Od 31. 12. `theme_bash` → `theme_commit` → `theme_publish` funguje; na živej téme je commit vidno až po publish. Nástroje tém majú limit (čakať ~1 min medzi volaniami, screenshot často odmietne). Názov témy max 50 znakov. „Na webe vidím inú verziu“ = náhľad → `?preview_theme_id=`.
 - **Metapolia produktov idú online hneď** → vždy najprv „áno“. `faq.a` sa vypisuje ako HTML. Popis: `productUpdate` prepíše celý text → overiť SHA-256 (`translatableResource` → `body_html`). Výmena PDF cez `fileUpdate` mení `?v=` → upraviť aj odkaz.
 - **Tvrdenia:** len z etikety/SDS; pri H314/H225 varovanie v „Ikke bruk“, nikdy „trygg/skånsom/ufarlig“. Biocídne tvrdenia výrobcu Luk schválil (Baderomsrens, Muggfjerner, Clinic, Universalrens). LMS a kov: nepropagovať pozinkované/hliník (SDS 10.5), vetu „laget med sitron-, vin- og melkesyre“ nepoužívať.
 - **Fera:** hodnotenia vkladá app embed (nie sekcia) — presun skriptom nefunguje; zmeny cez API Fery idú hneď naživo; záloha `02_PRACA/zalohy_temy/fera_widgety_PRED_2026-11-24.json`.
@@ -38,7 +38,10 @@
 - Ceny: zmena = najprv záloha do `02_PRACA/zalohy/`, potom overiť čítaním. Badepakken má vlastný sklad (20) — predaj neodráta fľaše, stráži Luk. SDS na webe bez „på norsk“. SK originály: tabuľky sú často obrázky.
 - Web, `cdn.shopify.com` a Fera dokumentácia sú z cloudu blokované → zobrazenie overuje Luk na mobile.
 
+- **Popis Badepakken nechať bez zmeny** (Luk 31. 12.) — neotvárať znova.
+
 ## Hotové (súhrn)
+- **31. 12.:** ✅ téma PO SVIATKOCH 2027 živá: sekcie produktu, 10 šablón, Junior v „Populært“, „Få ukens tilbud på e-post“, hodnotenia pod blogom, Inbox chat zapnutý (Cwill vypnutý), Metricool kód v `theme.liquid` overený. Badepakken + Kjøkkenpakken: celoročné obrázky, „Fordelspakke“, vianočné texty preč (záloha `02_PRACA/zalohy/balicky_vianocne_texty_PRED_2026-12-31.md`); web 349 kr, obchod 249 kr.
 - 2026-12-15: „Isokor SW treimpregnering“ pridaný do kolekcie *Rengjøring av fasade, tak, belegningsstein og treverk* (menu „Fasade, tak, belegningsstein og treverk“, ručná kolekcia, teraz 8 produktov). SW EKO tam už bol.
 - **10. 12.:** Fera 1★ Muggfjerner (#1045, overená, nedá sa zmazať) → Luk poslal e-mail + verejná odpoveď obchodu na Fera (`POST /v3/private/reviews/<id>/reply`); karta Muggfjerner: pretrepať min. 5 s, FAQ silikón + tmavé škvrny (záloha `02_PRACA/zalohy/produkt_Muggfjerner_PRED_2026-12-10.json`).
 - **Okt 2026:** audit webu, nórske názvy a SEO produktov, nová doprava podľa výšky objednávky, Universalrens (ex Cleaner Home) s presmerovaním, 12 nórskych etikiet, bezpečnostné listy NO na webe, práva značky a licencie od výrobcu vybavené.
